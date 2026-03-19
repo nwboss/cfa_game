@@ -1,0 +1,1753 @@
+[
+  {
+    "source_subject": "职业道德",
+    "source_number": 1,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements most likely reflects one of the six components of the CFA Code of Ethics? Candidates must:",
+    "options": {
+      "A": "place the integrity of the investment profession above their own interests.",
+      "B": "promote the viability of the global capital markets for their employer's benefit.",
+      "C": "ignore unprofessional conduct displayed by others within the profession."
+    },
+    "answer": "A",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Correct. CFA charterholders and candidates must place the integrity of the investment profession and the interests of clients above their own personal interests. B. Incorrect. CFA charterholders and candidates must promote the integrity and viability of the global capital markets for the ultimate benefi"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 3,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Most societies would least likely consider ethical principles to include:",
+    "options": {
+      "A": "justice.",
+      "B": "duplicity.",
+      "C": "diligence."
+    },
+    "answer": "B",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect. Justice is often considered an ethical principle in most societies. B. Correct. Most societies acknowledge the ethical principles of honesty, fairmess or justice, diligence, and respect for the rights of others. Duplicity or deception would be in violation of most ethical principles. C. Incor"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 4,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Tibor Figeczky, CFA, is an equity trader at Global Investment Bank (GB). Figeczky traded the bank's investment portfolio profitably for the past three years and earned significant bonuses for his efforts. Subsequently, internal auditors of GB formally accused Figeczky of exceeding his trading authority and engaging in unauthorized trades. According to the CFA Institute Code of Ethics and Standards of Professional Conduct, Figeczky should most likely.",
+    "options": {
+      "A": "disclose the complaint to CFA Institute.",
+      "B": "refuse further bonuses until the issue is resolved.",
+      "C": "request a temporary suspension of his CFA Institute membership."
+    },
+    "answer": "A",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Correct as members and candidates must self-disclose on the annual Professional Conduct Statement all matters that question their professional conduct, such as involvement in civil litigation or a criminal investigation or being the subject of a written complaint. B. Incorrect as the Code and Standards "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 6,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Dennis Kim, CFA, works at Century Growth Partners (CGP) where he manages an investment account for his client Amelia Frost. Frost tells Kim to invest one percent of her portfolio in biotech stocks. Kim believes such an investment is inconsistent with Frost's investment policy statement. CGP has no policy regarding execution of unsolicited trading requests. Kim discusses his concerns with Frost, but she does not change her instruction. Without amending Frost's investment policy statement, Kim executes the trade afterward. Has Kim violated the Standards?",
+    "options": {
+      "A": "No",
+      "B": "Yes, because Kim executes an unsuitable trade for Frost",
+      "C": "Yes, because Kim does not change Frost's investment policy statement before executing the trade"
+    },
+    "answer": "A",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Correct because (1) Kim discusses his concerns with Frost before executing the trade, (2) Frost acknowledges this discussion and accepts the conditions of unsuitability, (3) Kim's firm does not require approval for unsuitable trades since it has no policy on the subject, and (4) the request does not hav"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 8,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standards, a member who is asked to produce an issuer-paid research report is required to:",
+    "options": {
+      "A": "avoid cash compensation.",
+      "B": "disclose the nature of their compensation in the report.",
+      "C": "decline to write the report if the member's firm provides investment banking services to the issuer."
+    },
+    "answer": "B",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because according to Standard | (B), Independence and Objectivity, authors of issuer-paid research can accept cash compensation but need to avoid compensation that could influence its research, such as equity. Independent analysts must also strictly limit the type of compensation that they acc"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 9,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Ann Jules, CFA, discovered that her employer, Plutus Investments Inc. (PII), inflates investment performance in PII' s marketing brochure. In accordance with firm policy, Jules uses PII' s marketing brochure to present to prospective clients. In addition, Jules emails stock recommendations to her clients in capsule form and offers additional information only upon request. Jules has most likely violated the Standards:",
+    "options": {
+      "A": "by emailing stock recommendations to her clients in capsule form.",
+      "B": "only by using PII' s marketing brochure to present to prospective clients.",
+      "C": "both by emailing stock recommendations to her clients in capsule form and by using PII' s marketing brochure to present to prospective clients."
+    },
+    "answer": "B",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Incorrect because according to Standard V(B), Communication with Clients and Prospective Clients, if recommendations are contained in capsule form (such as a recommended stock list), members and candidates should notify clients that additional information and analyses are available from the producer of "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 10,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Maria Jennings, CFA, overhears the CEO of United Retail saying that the quarterly report to be released next week will miss analysts' expectations. Jennings immediately calls her brother who owns the stock to tell him what she overheard. One week later, Jennings writes a report on another company, KTD retail. She uses public and non material nonpublic information for her analysis to issue a \"buy\" recommendation. Has Jennings most likely violated the Standards?",
+    "options": {
+      "A": "No",
+      "B": "Yes, by calling her brother to tell him what she overheard",
+      "C": "Yes, by using public and non material nonpublic information for her analysis to issue a \"buy\" recommendation"
+    },
+    "answer": "A",
+    "source_solution_page": 70,
+    "source_solution_number": 10,
+    "solution_preview": "Solution -10- A. Correct because according to Standard V (C), Record Retention, Local regulators often impose requirements on members, candidates, and their firms related to record retention that must be followed. Firms may also implement policies detailing the applicable time frame for retaining research and client co"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 11,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standards, which of the following is most likely considered material nonpublic information?",
+    "options": {
+      "A": "The recent execution of a large buy order from a hedge fund.",
+      "B": "Significant legal challenges revealed at an internal meeting of the company's management.",
+      "C": "Recent increases in a company's board remuneration discussed at the annual general meeting."
+    },
+    "answer": "B",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Incorrect because according to Standard I1(A) Material Nonpublic Information, information regarding orders before execution may be material, but not after execution. Material information may include, but is not limited to, information on the following: orders for large trades before they are executed. "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 13,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the recommended procedure for compliance with the Standard relating to fair dealing, a member who works in a large firm should:",
+    "options": {
+      "A": "offer different levels of service to clients selectively based on the clients' investment needs.",
+      "B": "disclose to clients and prospective clients how she selects accounts to participate in an order.",
+      "C": "inform all firm staff of the content of upcoming investment recommendations to assure that all clients' investment needs are met"
+    },
+    "answer": "B",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because according to Standard Ill (B), Fair Dealing, Members and candidates should disclose to all clients whether the organization offers different levels of service to clients for the same fee or different fees. Different levels of service should not be offered to clients selectively. B. Co"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 14,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements is accurate according to the Standards? Statement 1 A member, prior to leaving his current employer, may contact potential clients for purposes of soliciting1their business for their new employer. Statement 2 A member, while still employed, is free to make arrangements outside of normal working hours to apply for a license with the local regulator to set up a competing business.",
+    "options": {
+      "A": "Statement 1 only.",
+      "B": "Statement 2 only.",
+      "C": "Both Statement 1 and Statement 2."
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because according to Standard IV(A), Loyalty, a member or candidate who is contemplating seeking other employment must not contact existing clients or potential clients prior to leaving his or her employer for purposes of soliciting their business for the new employer. Therefore, Statement 1 "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 15,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to disclosure of conflicts, buy-side members should disclose to clients their:",
+    "options": {
+      "A": "beneficial ownership in any security.",
+      "B": "firm's procedures for reporting requirements for personal transactions.",
+      "C": "firm's policies on blackout periods during which the member cannot trade for clients."
+    },
+    "answer": "B",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because according to Standard VI(A), Disclosure of Conflicts, buy-side members and candidates should disclose their procedures for reporting requirements for personal transactions. Therefore, disclosing a beneficial ownership in any security is not a requirement. B. Correct because according "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 16,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Michael Mak, CFA, is a portfolio manager at an investment firm. After comprehensive research, Mak buys Advance One Tech's (AOT) stock for all his clients for whom the investment is suitable. He then buys AOT shares for his brother's fee-paying account, in which Mak has beneficial ownership. AOT' s stock price declines significantly after a month, resulting in substantial losses for all his clients. Are Mak' s actions consistent with the Standards?",
+    "options": {
+      "A": "Yes",
+      "B": "No, Mak' s actions are not consistent with the Standard relating to priority of transactions",
+      "C": "No, Mak' s actions are not consistent with the Standard relating to diligence and reasonable basis"
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because according to Standard VI(B), Priority of Transactions, family accounts that are client accounts should be treated like any other firm account and should neither be given special treatment nor be disadvantaged because of the family relationship. If a member or candidate has a beneficia"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 17,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to the GIPS standards, which of the following statements is most accurate? Verification:",
+    "options": {
+      "A": "of GIPS compliance is mandatory if the firm claims GIPS compliance.",
+      "B": "is performed by the firm when self-regulating and certifying its claim of compliance.",
+      "C": "tests whether the firm's processes are designed to present performance results in compliance with the GIPS standards."
+    },
+    "answer": "C",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because once a firm claims compliance with the Standards, they may voluntarily hire an independent third party to perform a verification in order to increase confidence in the firm's claim of compliance. Therefore, verification is voluntary, not mandatory. B. Incorrect because firms self-regu"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 18,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a violation of the Standard relating to conduct as participants in CFA Institute Programs? A candidate:",
+    "options": {
+      "A": "discusses broad topic areas covered in the curriculum in an online forum.",
+      "B": "tells her brother, after taking the exam, how glad she was that no questions about the binomial model were asked.",
+      "C": "publishes on a social media website her disappointment about what she thinks is an overly academic CFA Program."
+    },
+    "answer": "B",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because Standard VII (A), Conduct as Participants in CFA Institute Programs, does not prohibit candidates from discussing nonconfidential information or curriculum material with others or in study groups in preparation for the exam. Therefore, the candidate has not violated Standard VII (A) b"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 19,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Johny Lumunon, CFA, shows prospective clients the investment performance of an account with \"balanced\" investment objectives and highlights how account has outperformed the benchmark in the last 10 years. He does not disclose that this is the best performing account, and that half of the accounts with \"balanced\" investment objectives managed by his firm under performed the benchmark during the same period. Lumunon has most likely violated the Standard(s)relating to:",
+    "options": {
+      "A": "only misrepresentation.",
+      "B": "only performance presentation.",
+      "C": "both misrepresentation and performance presentation."
+    },
+    "answer": "C",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because Lumunon has violated not only Standard | (C), Misrepresentation, but also Standard Ill (D), Performance Presentation, as described in the rationale for the correct answer. B. Incorrect because Lumunon has violated not only Standard Ill (D), Performance Presentation, but also Standard "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 20,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Jordan Kope, CFA, is an analyst with a hedge fund and works closely with Deepa Bose who earned her CFA designation 15 years ago. Kope becomes aware that Bose uses her CFA designation even though she no longer pays her membership dues. During several meetings that Bose and Kope have with the firm's clients, Bose emphasizes that all her team members, including herself, are CFA charter holders. To be consistent with the Standards, Kope should:",
+    "options": {
+      "A": "only dissociate himself from activities involving Bose.",
+      "B": "only report Bose's conduct to the fund's compliance department.",
+      "C": "dissociate himself from activities involving Bose and report Bose's conduct to the fund's compliance department."
+    },
+    "answer": "C",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Incorrect because according to Standard I(A), Knowledge of the Law, Members and Candidates must not knowingly participate or assist in and must dissociate from any violation of such laws, rules, or regulations. In this case, by staying silent in a client meeting in which he knows false information is b"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 26,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Claus Holm, CFA, directs most of his clients' trades to RRT Company (RRT), despite RRT' s higher-than-average commissions. In return, RRT refers individual clients to Holm for asset management services. Holm does not disclose the arrangement to his clients or prospective clients. Holm has most likely violated the Standard(s)relating:",
+    "options": {
+      "A": "only to referral fees.",
+      "B": "only to loyalty, prudence, and care.",
+      "C": "both to referral fees and to loyalty, prudence, and care."
+    },
+    "answer": "C",
+    "source_solution_page": 26,
+    "source_solution_number": 26,
+    "solution_preview": "Solution -26- A. Incorrect because Holm violated both Standards Ill (A) and VI (C), as described in the Response Rationale for the correct answer. B. Incorrect because Holm violated both Standards Ill (A) and VI (C), as described in the Response Rationale for the correct answer. C. Correct because according to Standard"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 30,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the recommended procedures for compliance with the Standard relating to misconduct, members should encourage their firms to:",
+    "options": {
+      "A": "conduct background checks of all employees at least annually.",
+      "B": "develop and adopt a code of ethics to which every employee must subscribe.",
+      "C": "check references of potential clients to ensure that they are of good character."
+    },
+    "answer": "B",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because according to the recommended procedures for compliance with the Standard | (D), Misconduct, members should encourage their firms to check references of potential employees to ensure that they are of good character and not ineligible to work in the investment industry because of past i"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 31,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the guidance for the Standard relating to loyalty, prudence, and care, which of the following statements is most accurate?",
+    "options": {
+      "A": "Voting proxies is necessary in all instances.",
+      "B": "Members must maximize the economic value of proxies for clients.",
+      "C": "Consistent application of proxy policies includes voting with management on all nonroutine governance matters."
+    },
+    "answer": "B",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because according to Standard Ill (A), Loyalty, Prudence, and Care, a cost-benefit analysis may show that voting all proxies may not benefit the client, so voting proxies may not be necessary in all instances. B. Correct because according to Standard Ill (A), Loyalty, Prudence, and Care, prox"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 33,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member believes a colleague is participating in unethical activities at work. The member does not disassociate himself from the activities of his colleague. The member has most likely violated:",
+    "options": {
+      "A": "only the Standard relating to knowledge of the law.",
+      "B": "only the Standard relating to disclosure of conflicts.",
+      "C": "both the Standard relating to knowledge of the law and the Standard relating to disclosure of conflicts."
+    },
+    "answer": "A",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Correct because according to Standard 1(A) Knowledge of the Law, if a member or candidate has reasonable grounds to believe that imminent or ongoing client or employer activities are illegal or unethical, the member or candidate must disassociate, or separate, from the activity. Inaction combined with "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 34,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to loyalty, members must:",
+    "options": {
+      "A": "place their employer's interest above their personal interests in all matters.",
+      "B": "notify their employer before engaging in an independent practice while still employed.",
+      "C": "never act against their employer's interests when complying with their duties to clients."
+    },
+    "answer": "B",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Incorrect because according to Standard IV (A), Loyalty, this standard is not meant to be a blanket requirement to place employer interests ahead of personal interests in all matters. The standard does not require members and candidates to subordinate important personal and family obligations to their "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 35,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Andrew Milton, CFA, is an advisor working with individual clients. Milton is careful to recommend investments for his clients that are consistent with their overall objectives and risk tolerance. His firm gives its advisors a bonus for recommending the firm's proprietary products. If all other variables are equal in an investment choice, Milton uses the proprietary products. Milton does not inform the clients of this bonus. Has Milton most likely violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, the Standard relating to suitability.",
+      "C": "Yes, the Standard relating to loyalty, prudence, and care."
+    },
+    "answer": "C",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Incorrect because Milton must disclose that he receives a bonus for using the firm's proprietary funds to the client, so he is in violation of Standard Ill (A), Loyalty, Prudence, and Care, as described in the rationale for the correct answer. B. Incorrect because Standard Ill (C), Suitability, require"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 36,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following are among the recommended procedures for compliance with the Standard relating to independence and objectivity? Procedure 1 Impose limits on investment personnel acquiring securities in private placements. Procedure 2 Prohibit employees from receiving reimbursement from corporate issuers for air transportation when attending meetings at the issuers' headquarters. Procedure 3 Remove a company from the restricted list if the firm is unwilling to permit dissemination of adverse opinions about the company.",
+    "options": {
+      "A": "Procedure 1 and Procedure 2",
+      "B": "Procedure 1 and Procedure 3",
+      "C": "Procedure 2 and Procedure"
+    },
+    "answer": "A",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Correct because according to Standard 1(B), Independence and Objectivity, members and Candidates must use reasonable care and judgment to achieve and maintain independence and objectivity in their professional activities. As for Procedure 1, restrict investments: Members and candidates should encourage"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 37,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Vinod Shah, CFA, is a fund manager for the employee pension plan of Jupiter Corporation, a publicly traded company. Shah owes a primary duty of loyalty, prudence, and care to the:",
+    "options": {
+      "A": "shareholders of Jupiter.",
+      "B": "management of Jupiter.",
+      "C": "beneficiaries of the pension fund."
+    },
+    "answer": "C",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because according to Standard Ill (A), Loyalty, Prudence, and Care, the shareholders are not the beneficiaries of his fund. When the manager is responsible for the portfolios of pension plans or trusts, however, the client is not the person or entity who hires the manager but, rather, the ben"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 38,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Min Joon, CFA, works in the client services department at an investment firm. Joon has been short-selling stocks on his personal account in anticipation of a significant decline in the market. His transactions do not disadvantage his firm's clients. Following a dramatic rise in the markets, Joon is unable to cover his short positions and is forced to declare personal bankruptcy. Has Joon violated the Standards?",
+    "options": {
+      "A": "No",
+      "B": "Yes, the Standard relating to misconduct",
+      "C": "Yes, the Standard relating to loyalty, prudence, and care"
+    },
+    "answer": "A",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Correct because according to Standard 1(D), Misconduct, Members and Candidates must not engage in any professional conduct involving dishonesty, fraud, or deceit or commit any act that reflects adversely on their professional reputation, integrity, or competence. Joon’s actions do not result from fraud"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 39,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member secures a controlling, dominant position in an option on a stock in order to benefit from trading the stock. The option trades are reported by the exchange and the increased option trading volume leads other traders to take positions in the option and in the underlying stock. The member has violated the Standards:",
+    "options": {
+      "A": "by engaging in transaction-based manipulation only.",
+      "B": "by engaging in information-based manipulation only.",
+      "C": "by engaging in both transaction-based manipulation and information-based manipulation."
+    },
+    "answer": "A",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Correct because according to Standard Il (B), Market Manipulation, Transaction-based manipulation involves instances where a member or candidate knew or should have known that his or her actions could affect the pricing of a security. This type of manipulation includes, but is not limited to, the follo"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 41,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Mary Rein, CFA, makes a brief presentation about her firm's performance to a group of current and prospective clients. According to the Standard relating to performance presentation, is Rein required to make available the detailed information supporting her presentation to clients upon request?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, only to current clients.",
+      "C": "Yes, both to current clients and to prospective clients."
+    },
+    "answer": "C",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Incorrect because according to Standard Ill (D), Performance Presentation, information should be made available to both clients and prospects on request, as described in the response rationale for the correct answer. B. Incorrect because according to Standard Ill (D), Performance Presentation, informat"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 43,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Richard Hicks, CFA, is an investment advisor. A friend asks Hicks to share client contacts in order to solicit charitable donations. Hicks responds that he is unable to share current clients 'contact details and instead provides e-mail addresses of several former clients. The next day, Hicks finds out that one of his colleagues, Claudia Moll, a Level III candidate in the CFA Program, has failed to inform her supervisor about her personal bankruptcy resulting from large medical bills. Have the Standards most likely been violated?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, by Moll.",
+      "C": "Yes, by Hicks."
+    },
+    "answer": "C",
+    "source_solution_page": 43,
+    "source_solution_number": 43,
+    "solution_preview": "Solution -43- A. Incorrect because Hicks violated Standard Ill (E), Preservation of Confidentiality, by providing e-mails of his former clients to his friend, as described in the response rationale for the correct answer. B. Incorrect because according to Standard | (D), Misconduct, Personal bankruptcy may not reflect "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 44,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Tom Dixon, CFA, provides a brief summary of his investment performance to his clients. He indicates that further information is available upon request. He tells his clients they can expect a return of 5% in the next three years based on his strong track record. Has Dixon most likely violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, by indicating that further information is available upon request.",
+      "C": "Yes, by telling his clients they can expect a return of 5% in the next three years."
+    },
+    "answer": "C",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Incorrect because Dixon violates Standard 11I(D), Performance Presentation, by telling his clients they can expect a return of 5% in the next three years as described in the response rationale of the correct answer. B. Incorrect because Dixon violates Standard 1lI(D), Performance Presentation, by telli"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 45,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to additional compensation arrangements, a member who is offered additional compensation from a third party for services that conflict with his employer's interest:",
+    "options": {
+      "A": "is prohibited from accepting the additional compensation in all cases.",
+      "B": "is required to notify his employer about compensation from the third party immediately after receiving it.",
+      "C": "must obtain written consent from his employer and the third party offering fees to the member before accepting the compensation"
+    },
+    "answer": "C",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Incorrect because according to Standard IV (B), Additional Compensation Arrangements, compensation and benefits include direct compensation by the client and any indirect compensation or other benefits received from third parties. Thus a member may accept compensation from both existing clients and oth"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 46,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "John Run, CFA, manages client accounts for an investment firm. A client says to Run: \"For every year my portfolio beats the benchmark by 5%, you can use my beach home for a week.\" Run also serves on the board of Core Air Ltd. (Core). He does not receive cash payments from Core for board services but Core sends Run a family voucher for a flight. Run accepts both offers and does not inform his firm about the beach home offer or the flight voucher. Has Run most likely violated the Standard relating to additional compensation arrangements?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, only because Run accepts the beach home offer without informing his employer.",
+      "C": "Yes, both because Run accepts the beach home offer and the family flight voucher without informing his employer."
+    },
+    "answer": "C",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because Standard IV (B), Additional Compensation Arrangements, requires Run to obtain written consent from his employer before accepting both the beach home offer and the family flight voucher. By failing to obtain his employer's consent, Run has violated Standard IV (B), as described in the "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 47,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Johanna Ayers, CFA, is a portfolio manager. She has a new client and develops an investment policy statement (IPS) that addresses the client's risk and return objectives and constraints. The client does not disclose assets managed by other firms and Ayers agrees to only manage the portion of the client's assets disclosed to her. In a separate document, Ayers develops an investment program and strategic asset allocation for the portion of client assets she manages. Has Ayers most likely violated the Standard relating to suitability?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, by keeping the investment program and strategic asset allocation in a document that is separate from the IPS.",
+      "C": "Yes, by agreeing to manage a portion of the client's assets without knowledge of the client's assets managed by other firms."
+    },
+    "answer": "A",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Correct because according to Standard Ill (C), Suitability, suitability review can be done most effectively when the client fully discloses his or her complete financial portfolio, including those portions not managed by the member or candidate. If clients withhold information about their financial por"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 48,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member most likely violates the Standard relating to responsibilities of supervisors if she:",
+    "options": {
+      "A": "accepts supervisory duties before ensuring the firm has adopted a codes of ethics.",
+      "B": "delegates supervisory duties to subordinates who have no prior compliance experience.",
+      "C": "relies on a subordinate's statements without initiating an assessment about the extent of a potential violation of the Standards."
+    },
+    "answer": "C",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because Standard IV (C) Responsibilities of Supervisors encourages members and candidates to recommend that their employers to adopt a code of ethics, but it does not require the member to decline supervisory responsibilities if no code of ethics in place. A member or candidate with superviso"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 49,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to loyalty, in the absence of a non compete agreement and without employer consent, a member is permitted to:",
+    "options": {
+      "A": "email himself a list of his clients when leaving his employer.",
+      "B": "enter into an independent competitive business while still employed.",
+      "C": "contact clients from his previous employer using public information to solicit business at his new firm."
+    },
+    "answer": "C",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because according to Standard IV(A), Loyalty, in matters related to their employment, Members and Candidates must act for the benefit of their employer and not deprive their employer of the advantage of their skills and abilities, divulge confidential information, or otherwise cause harm to t"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 60,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following individuals can refer to themselves as a candidate in the CFA Program? Individual 1 Has passed Level II and expects to register for Level III in a couple of months Individual 2 Has failed Level I and expects to retake the exam in its next administration Individual 3 Is awaiting results of the Level III exam",
+    "options": {
+      "A": "Individual 1",
+      "B": "Individual 2",
+      "C": "Individual 3"
+    },
+    "answer": "C",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because according to Standard VII(B), Reference to CFA Institute, the CFA Designation, and the CFA Program, a person is a candidate in the CFA Program if the person's application for registration in the CFA Program has been accepted by CFA Institute, as evidenced by issuance of a notice of ac"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 62,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standards, which of the following statements relating to a member in a supervisory position is accurate? Statement 1 The member must make reasonable efforts to ensure that anyone subject to her supervision complies1with the Code and Standards. Statement 2 The member must adopt the CFA Institute Code of Ethics to substitute for lack of compliance procedures until the firm adopts reasonable procedures to allow adequate exercise of supervisory responsibility.",
+    "options": {
+      "A": "Statement 1 only",
+      "B": "Statement 2 only",
+      "C": "Both Statement 1 and Statement 2"
+    },
+    "answer": "A",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Correct because according to Standard IV(C), Responsibilities of Supervisors, Members and Candidates must make reasonable efforts to ensure that anyone subject to their supervision or authority complies with applicable laws, rules, regulations, and the Code and Standards. Therefore, Statement 1 is accu"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 68,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Hugh Matthew, CFA, covers several companies within a sector. After thorough analysis of each company, he issues \"buy\" recommendations for each company. In each report, Matthew discloses the assumptions, methodology and risk factors used in his research. Two weeks later, an unexpected event occurs that negatively impacts the sector. As a result, all the companies Matthew covers experience significant losses. Has Matthew most likely violated the Standards⁷",
+    "options": {
+      "A": "No",
+      "B": "Yes, the Standard relating to diligence and reasonable basis",
+      "C": "Yes, the Standard relating to communication with clients and prospective clients"
+    },
+    "answer": "A",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Correct because according to Standard V (B), Investment Analysis, Recommendations, and Actions - Communication with Clients and Prospective Clients, Members and candidates cannot be expected to disclose risks they are unaware of at the time recommendations or investment actions are made. In assessing c"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 69,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the recommended procedures for compliance with the Standard relating to diligence and reasonable basis, members should encourage their firms to:",
+    "options": {
+      "A": "evaluate the adequacy of external advisors by customizing the evaluation criteria for each advisor.",
+      "B": "establish maximum levels of scenario testing of all computer-based models used in evaluating financial instruments.",
+      "C": "appoint a supervisory analyst to determine whether research reports have a reasonable and adequate basis prior to external circulation."
+    },
+    "answer": "C",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Incorrect because according to the recommended procedures for compliance with Standard V (A), Diligence and Reasonable Basis, members and candidates should encourage their firms to adopt a standardized set of criteria for evaluating the adequacy of external advisers. Therefore, customizing the evaluati"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 81,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the GIPS standards, verification is:",
+    "options": {
+      "A": "performed with respect to an entire firm.",
+      "B": "performed by a firm's compliance department.",
+      "C": "mandatory for firms that claim compliance with the GIPS standards."
+    },
+    "answer": "A",
+    "source_solution_page": 81,
+    "source_solution_number": 81,
+    "solution_preview": "Solution -81- A. Correct because according to the GIPS standards, verification is performed with respect to an entire firm, not on specific composites or pooled funds. B. Incorrect because according to the GIPS standards, Verification is a process by which an independent verification firm (verifier) conducts testing of"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 83,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to recommended procedures for compliance with the Standard relating to material nonpublic information, firms should:",
+    "options": {
+      "A": "review employee trading through the maintenance of watch lists.",
+      "B": "prohibit all types of proprietary activity when a firm comes into possession of material nonpublic information.",
+      "C": "permit regular interdepartmental communication of nonpublic information between the corporate finance and equity research departments of a firm."
+    },
+    "answer": "A",
+    "source_solution_page": 83,
+    "source_solution_number": 83,
+    "solution_preview": "Solution -83- A. Correct because according to the recommended procedures for compliance with Standard II(A) Material Nonpublic Information the use of watch lists is a minimum element of such a system. The minimum elements of such a system include, but are not limited to, the review of employee trading through the maint"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 84,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Tim Howley, CFA, \"pumps up\" the price of a security by spreading misleading information and later \"dumps\" the security after the price reaches an artificially high level. Howley has most likely violated the Standard relating to:",
+    "options": {
+      "A": "market manipulation.",
+      "B": "independence and objectivity.",
+      "C": "material nonpublic information."
+    },
+    "answer": "A",
+    "source_solution_page": 84,
+    "source_solution_number": 84,
+    "solution_preview": "Solution -84- A. Correct because according to the Standard 1I(B), market manipulation includes (1) the dissemination of false or misleading information. Also, information-based manipulation includes, but is not limited to, spreading false rumors to induce trading by others. For example, members and candidates must refr"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 85,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following entities can claim compliance with the GIPS standards?",
+    "options": {
+      "A": "A pension fund that manages investments for its beneficiaries",
+      "B": "An investment consulting firm that focuses on enabling clients to self-manage their investments",
+      "C": "A vendor that offers software products designed to help firms achieve compliance with the GIPS standards"
+    },
+    "answer": "A",
+    "source_solution_page": 85,
+    "source_solution_number": 85,
+    "solution_preview": "Solution -85- A. Correct because according to the GIPS standards, only a firm managing assets can claim compliance once the firm has satisfied all applicable requirements of the GIPS standards. Further, asset owners may comply with the GIPS standards in the same way as firms if they compete for business. If they don't "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 86,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Timothy Charles, CFA, applies for a role as an investment analyst. In his resume he states, \"CFA charterholders achieve better performance results.\" He adds, \"As a CFA charterholder, I am the most qualified to manage client investments.\" Charles has most likely violated the Standards:",
+    "options": {
+      "A": "only by stating, \"CFA charterholders achieve better performance results.\"",
+      "B": "only by stating, \"As a CFA charterholder, I am the most qualified to manage client investments.\"",
+      "C": "both by stating, \"CFA charterholders achieve better performance results\" and by stating, \"As a CFA charterholder, I am the most qualified to manage client investments.\""
+    },
+    "answer": "C",
+    "source_solution_page": 86,
+    "source_solution_number": 86,
+    "solution_preview": "Solution -86- A. Incorrect because both statements violate Standard VII(B), Reference to CFA Institute, the CFA Designation, and the CFA Program as described in the correct response rationale. B. Incorrect because both statements violate Standard VII(B), Reference to CFA Institute, the CFA Designation, and the CFA Prog"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 87,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "David Bravoria, CFA, is an independent financial advisor for a high-net-worth client with whom he had not had contact in more than two years. During a recent brief telephone conversation, the client states that he wants to increase his risk exposure. Bravoria subsequently recommends and invests in several high-risk venture capital funds on behalf of the client. Bravoria continues, as he has done in the past, to send to his client monthly, detailed, itemized investment statements. Did Bravoria most likely violate any CFA Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, with regard to investment statements.",
+      "C": "Yes, with regard to purchasing venture capital funds."
+    },
+    "answer": "C",
+    "source_solution_page": 87,
+    "source_solution_number": 87,
+    "solution_preview": "Solution -87- A. Incorrect because Bravoria violated Standard Il1(A)-Loyalty, Prudence, and Care. B. Incorrect because Bravoria provided his client with investment statements more frequently than required, i.e, quarterly. C. Correct because Bravoria violated Standard 11I(A)-Loyalty, Prudence, and Care as he had not upd"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 88,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most accurate? GIPS compliance:",
+    "options": {
+      "A": "eliminates investors' need for in-depth due diligence of the GIPS -compliant firm only.",
+      "B": "enables the GIPS -compliant firm to participate in competitive bids against other GIPS -compliant firms only.",
+      "C": "both eliminates investors' need for in-depth due diligence of the GIPS -compliant firm and enables the GIPS -compliant firm to participate in competitive bids against other GIPS -compliant firms."
+    },
+    "answer": "B",
+    "source_solution_page": 88,
+    "source_solution_number": 88,
+    "solution_preview": "Solution -88- A. Incorrect because GIPS standards certainly do not eliminate the need for in-depth due diligence on the part of the investor. B. Correct because compliance enables the GIPS-compliant firm to participate in competitive bids against other compliant firms throughout the world. C. Incorrect because as descr"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 89,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements is most accurate? Compliance with the GIPS standards:",
+    "options": {
+      "A": "by firms eliminates the need for in-depth due diligence by investors.",
+      "B": "enables firms to participate in competitive bids against other GIPS -compliant firms.",
+      "C": "is mandatory for firms conducting business in countries that do not have regulations relating to investment performance presentation."
+    },
+    "answer": "B",
+    "source_solution_page": 89,
+    "source_solution_number": 89,
+    "solution_preview": "Solution -89- A. Incorrect because the GIPS standards certainly do not eliminate the need for in-depth due diligence on the part of the client or investor, but compliance with the Standards enhances the credibility of investment management firms that have chosen to undertake this responsibility. B. Correct because comp"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 90,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A firm claiming compliance with GIPS standards is required to:",
+    "options": {
+      "A": "perform verification of the firm's claim of compliance.",
+      "B": "maintain its compliance even after the firm has been verified by an independent third party.",
+      "C": "determine selection criteria regarding which existing portfolios to include in a composite at the end of the reporting period"
+    },
+    "answer": "B",
+    "source_solution_page": 90,
+    "source_solution_number": 90,
+    "solution_preview": "Solution -90- A. Incorrect because once a firm claims compliance with the Standards, they may voluntarily hire an independent third party to perform a verification in order to increase confidence in the firm's claim of compliance. Therefore, the firm is not required to but may elect an independent third party to perfor"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 91,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Anita Delgado is a candidate in the CFA Program. After taking the Level II examination, Delgado posts on a social networking website that she found the exam to be very difficult and that in her opinion, the CFA Program and CFA Institute were losing credibility with the public. Has Delgado most likely violated the Standards?",
+    "options": {
+      "A": "No",
+      "B": "Yes, by posting information about the exam on a public website",
+      "C": "Yes, by compromising the reputation or integrity of CFA Institute"
+    },
+    "answer": "A",
+    "source_solution_page": 91,
+    "source_solution_number": 91,
+    "solution_preview": "Solution -91- A. Correct because Delgado did not violate Standard VII (A), Responsibilities as a CFA Institute Member of CFA Candidate. Candidates are prohibited from disclosing confidential material gained during the exam process but are free to discuss the examination in a general manner, such as the fact that she fo"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 93,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following comments concerning composites meeting the requirements of the GIPS standards is correct?",
+    "options": {
+      "A": "A firm's claim of compliance requires all fee-paying accounts managed by the firm be included in at least one composite",
+      "B": "The requirement to create, use and maintain composites is designed to prevent firms using the best-performing accounts to represent an investment strategy.",
+      "C": "A composite must include all actual, fee-paying, discretionary and non-discretionary portfolios managed in accordance with the same investment mandate, objective, or strategy."
+    },
+    "answer": "B",
+    "source_solution_page": 93,
+    "source_solution_number": 93,
+    "solution_preview": "Solution -93- A. Incorrect because a claim of compliance requires that all fee-paying discretionary accounts be included in at least one composite. It does not include all accounts which could include non-discretionary accounts. B. Correct because one of the key concepts of the standards is the required use of composit"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 94,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member most likely violates the Standard relating to market manipulation if he:",
+    "options": {
+      "A": "secures a dominant position in a stock to win a proxy vote.",
+      "B": "exploits market inefficiencies in a thinly traded penny stock.",
+      "C": "places both buy and sell orders of a stock at the same price to increase trading volume."
+    },
+    "answer": "C",
+    "source_solution_page": 94,
+    "source_solution_number": 94,
+    "solution_preview": "Solution -94- A. Incorrect because securing a controlling, dominant position in a financial instrument to exploit and manipulate the price of a related derivative and/or the underlying asset is transaction-based manipulation, however, Standard 11(B) is not intended to preclude transactions undertaken on legitimate trad"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 95,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The objectives of the GIPS standards include:",
+    "options": {
+      "A": "promoting financial regulators' interests.",
+      "B": "promoting industry self-regulation on a global basis.",
+      "C": "obtaining acceptance of multiple local standards for accurate performance presentation."
+    },
+    "answer": "B",
+    "source_solution_page": 95,
+    "source_solution_number": 95,
+    "solution_preview": "Solution -95- A. Incorrect because one of the objectives of the GIPS standards is to promote investor interests and instill investor confidence, and not to promote financial regulator interests. B. Correct because one of the objectives of the GIPS standards is to promote industry self-regulation on a global basis. C. I"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 96,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a recommended procedure for compliance with the Standard relating to knowledge of the law? Members should encourage their firms to:",
+    "options": {
+      "A": "distribute summaries of applicable security laws to clients at least annually.",
+      "B": "provide written protocols for reporting suspected legal or regulatory violations.",
+      "C": "seek the advice of a regulatory agency when in doubt about which action to take regarding potential violations."
+    },
+    "answer": "B",
+    "source_solution_page": 96,
+    "source_solution_number": 96,
+    "solution_preview": "Solution -96- A. Incorrect because recommended procedures for compliance with Standard | (A), Knowledge of the Law, state that pertinent information that highlights applicable laws and regulations might be distributed to employees or made available in a central location. Thus, the recommended procedure is to provide su"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 97,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Stella Murphy, CFA, a portfolio manager, meets with a client who is concerned about a security recently added to the portfolio. Murphy reviews with the client the decision for buying the security and the risks associated with the company and stock. The following week, the company announces it is buying a company in a non-related industry and the stock falls sharply. The client accuses Murphy of not disclosing all the risks associated with holding the security. Murphy explains the company's acquisition was unexpected and not factored into the forecast. Has Murphy most likely violated the Standards?",
+    "options": {
+      "A": "No",
+      "B": "Yes, the Standard relating to communication with clients",
+      "C": "Yes, the Standard relating to diligence and reasonable basis"
+    },
+    "answer": "A",
+    "source_solution_page": 97,
+    "source_solution_number": 97,
+    "solution_preview": "Solution -97- A. Correct because Murphy has not violated any Standards. Standard V(B), Communication with Clients and Prospective Clients, requires members, use reasonable judgment in identifying which factors are important to their investment analyses, recommendations, or actions and include those factors in communica"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 98,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following member actions most likely violates the Standard relating to market manipulation?",
+    "options": {
+      "A": "Selling one security and buying another to minimize tax liability",
+      "B": "Writing misleading posts on social media about the development of a new product",
+      "C": "Dividing a large block order into a series of smaller orders to achieve better execution"
+    },
+    "answer": "B",
+    "source_solution_page": 98,
+    "source_solution_number": 98,
+    "solution_preview": "Solution -98- A. Incorrect because Standard 11(B), Market Manipulation, require members to uphold market integrity by prohibiting market manipulation. Market manipulation includes practices that distort security prices or trading volume with the intent to deceive people or entities that rely on information in the marke"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 99,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Elana Paralova, a Level I CFA candidate working at an asset management firm, wants to make a good impression on a prospective client. She tells the prospect: \"Getting the CFA Charter will show I am serious about protecting the interests of my clients and it will boost my reputation. Once I get the Charter, I also hope to make more money by getting promoted!\" Her colleague, Jacob Klemmer, CFA, tells Paralova: \"Study all subjects for each exam, you never know what will be included. The three exams will be the most difficult exams you will ever take. Any promotion and pay raise will reflect your enhanced skills.\" Did either Paralova or Klemmer violate the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Only Paralova violates the Standards.",
+      "C": "Only Klemmer violates the Standards."
+    },
+    "answer": "A",
+    "source_solution_page": 99,
+    "source_solution_number": 99,
+    "solution_preview": "Solution -99- A. Correct because neither Paralova or Klemmer violated CFA Standards through their statements. Paralova did not violate Standard VII(B) Reference to CFA Institute, the CFA Designation, and the CFA Program when she made her comments about what getting the Charter will reflect and the hope for a pay raise."
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 100,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Amanda Covington, CFA, works for McJan Investment Management. McJan employees must receive prior clearance of their personal investments in accordance with McJan's compliance procedures. To obtain prior clearance, McJan employees must provide a written request identifying the security, the quantity of the security to be purchased, and the name of the broker through which the transaction will be made. Pre -cleared transactions are approved only for that trading day. As indicated below, Covington received prior clearance. Security Quantity Broker Prior Clearance A Easy Trade Yes B Easy Trade Yes Two days after she received prior clearance, the price of Stock B had decreased, so Covington decided to purchase 250 shares of Stock B only. In her decision to purchase 250 shares of Stock B only, did Covington violate any CFA Institute Standards of Professional Conduct?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, relating to diligence and reasonable basis.",
+      "C": "Yes, relating to her employer's compliance procedures."
+    },
+    "answer": "C",
+    "source_solution_page": 100,
+    "source_solution_number": 100,
+    "solution_preview": "Solution -100- A. Incorrect because Covington did violate the Standards in that she did not follow her employer's compliance procedures, Standard VI(B). B. Incorrect as there is nothing to indicate she violated Standard V(A)-Diligence and Reasonable Basis. C. Correct because prior clearance processes guard against pote"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 101,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Cecilia Foster, CFA, starts a job as director of research for Sisyphus Investments (SI). In her new job, Foster oversees a small team analysts. Foster discovers the compliance system at SI is not up to her expectations and tells her supervisor the system needs improvement. The supervisor tells Foster that the firm will consider compliance system improvements in four months, at the start of the next fiscal year. To comply with the Standards, Foster most likely should initially:",
+    "options": {
+      "A": "resign her new position.",
+      "B": "decline in writing to accept supervisory responsibility.",
+      "C": "establish departmental procedures to ensure fellow Charterholders comply with applicable regulations."
+    },
+    "answer": "B",
+    "source_solution_page": 101,
+    "source_solution_number": 101,
+    "solution_preview": "Solution -101- A. Incorrect because Standard IV (C), Responsibilities of Supervisors, states that if a member cannot establish an adequate compliance system, the member or candidate should decline in writing to accept supervisory responsibility until the firm adopts reasonable procedures. The Standard does not indicate"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 102,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Wang Dazong, CFA, is a sole proprietor investment advisor. Dazong believes in putting his money at risk along with his clients and trades the same securities as his clients. In order to ensure fair treatment of all accounts, he rotates trade allocations so that each account has an equal likelihood of receiving a fill on their orders. This allocation procedure also applies to Dazong's own account. According to the CFA Institute Code of Ethics and Standards of Professional Conduct, the allocation procedure used by Dazong:",
+    "options": {
+      "A": "complies with the Standards.",
+      "B": "requires revision to ensure client trades take precedence.",
+      "C": "should be disclosed and written approval received from clients."
+    },
+    "answer": "B",
+    "source_solution_page": 102,
+    "source_solution_number": 102,
+    "solution_preview": "Solution -102- A. Incorrect because the trade allocation procedure does not meet the requirements of Standard VI(B), which requires client transactions to be given precedence over transactions made on behalf of the member's or candidate's firm or personal transactions. B. Correct because Standard VI(B)-requires client "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 103,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Ken Kawasaki, CFA, shares a building with a number of other professionals who are also involved in the investment management business. Kawasaki makes arrangements with several of these professionals, including accountants and lawyers, to refer clients to each other. An informal score is kept on the expectation the referrals will equal out over time, eliminating the need for any cash payments. Kawasaki never mentions this arrangement to clients or prospective clients. Does Kawasaki's agreement with the other building occupants most likely violate any CFA Institute Standards of Professional Conduct?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, related to referral fees.",
+      "C": "Yes, related to communication with clients."
+    },
+    "answer": "B",
+    "source_solution_page": 103,
+    "source_solution_number": 103,
+    "solution_preview": "Solution -103- A. Incorrect because Kawasaki has violated the Standards. B. Correct because Standard VI(C) requires disclosure of any compensation, consideration, or benefit received from or paid to others for the recommendation of products or services. Even without cash changing hands the arrangement provides for a qu"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 104,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "François Bemod, CFA, wrote questions for the Level I CFA exam for several years. After leaving the exam writing team, Bernod issues new marketing material for his investment firm, in which he states: \"As someone who helped write CFA exams, I have learned unique insights into portfolio management that will be valuable for my firm's clients.\" However, in his public blog, Bernod makes several negative statements about certain policies of CFA Institute. Bernod has most likely violated the Standards:",
+    "options": {
+      "A": "only by expressing negative opinions regarding CFA Institute policies.",
+      "B": "only by using an association with CFA Institute to further professional goals.",
+      "C": "both by expressing negative opinions regarding CFA Institute policies and by using an association with CFA Institute to further professional goals."
+    },
+    "answer": "B",
+    "source_solution_page": 104,
+    "source_solution_number": 104,
+    "solution_preview": "Solution -104- A. Incorrect because, according to Standard VII (A), Members and candidates are free to disagree and express their disagreement with CFA Institute on its policies, its procedures, or any advocacy position taken by the organization. When expressing a personal opinion, a candidate is prohibited from disclo"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 105,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Disclosure of confidential CFA exam information will most likely be detected by the Professional Conduct staff through:",
+    "options": {
+      "A": "monitoring online and social media.",
+      "B": "analysis of Proctor Reports.",
+      "C": "annual Professional Conduct Statements."
+    },
+    "answer": "A",
+    "source_solution_page": 105,
+    "source_solution_number": 105,
+    "solution_preview": "Solution -105- A. Correct because Professional Conduct inquiries come from a number of sources including the monitoring of online and social media to detect disclosure of confidential exam information. B. Incorrect because candidate conduct is monitored by exam proctors who complete reports on candidates suspected to h"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 106,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to independence and objectivity:",
+    "options": {
+      "A": "a gift from a client could be considered supplementary compensation.",
+      "B": "compensation arrangements should link analyst remuneration to investment banking assignments.",
+      "C": "portfolio managers may report sell-side analysts to covered companies if analysts 'changes in recommendation adversely affect client portfolios."
+    },
+    "answer": "A",
+    "source_solution_page": 106,
+    "source_solution_number": 106,
+    "solution_preview": "Solution -106- A. Correct because receiving a gift, benefit, or consideration from a client can be distinguished from gifts given by entities seeking to influence a member or candidate to the detriment of other clients. In a client relationship, the client has already entered some type of compensation arrangement with "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 107,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Shirin Regali, CFA, is a well-respected, sell-side analyst covering the biotech sector. While researching the market prospects for a drug being trialed by Bio Heal Inc., Regali interviews industry experts who are not affiliated with the trials or Bio Heal. These experts express confidence that the drug will pass the trials and be a market success. After thorough analysis and based on these experts 'insights, Regali issues a \"buy\" recommendation for Bio Heal and distributes it to her clients and not to the public. Has Regali most likely violated the Standard relating to material nonpublic information?",
+    "options": {
+      "A": "No",
+      "B": "Yes, by distributing the recommendation to her clients and not to the public",
+      "C": "Yes, by issuing a \"buy\" recommendation for Bio Heal based on insights from industry experts"
+    },
+    "answer": "A",
+    "source_solution_page": 107,
+    "source_solution_number": 107,
+    "solution_preview": "Solution -107- A. Correct because Regali did not violate Standard Il (A), Nonpublic Material Information. The Standards permit the use of industry experts. Members and candidates may provide compensation to individuals [industry experts] for their insights without violating this standard. In this case, the industry exp"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 108,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following member actions most likely violates the Standard relating to material nonpublic information? Action1 An analyst buys call options on a stock after learning from the company's CEO that the company will report earnings exceeding analyst expectations. Action2 n analyst buys an oil company stock after speaking to a well-known industry expert who believes oil prices will rise due to geopolitical risk.",
+    "options": {
+      "A": "Action 1 only",
+      "B": "Action 2 only",
+      "C": "both Action 1 and Action 2"
+    },
+    "answer": "A",
+    "source_solution_page": 108,
+    "source_solution_number": 108,
+    "solution_preview": "Solution -108- A. Correct because Standard II(A), Material Nonpublic Information, states that Members and Candidates who possess material nonpublic information that could affect the value of an investment must not act or cause others to act on the information. Also, Members and candidates must not use material nonpubli"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 109,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "David Andrews, CFA, is an investment manager with Aldona Investments. Aldona secures a block of stock in an oversubscribed initial public offering. Andrews decides to prorate the issue to all fee-paying accounts for which it is appropriate, including the fee-paying accounts of his immediate family members. Has Andrews violated the Standard relating to fair dealing?",
+    "options": {
+      "A": "No",
+      "B": "Yes, by prorating the issue to all subscribers.",
+      "C": "Yes, by including immediate family members in the transaction."
+    },
+    "answer": "A",
+    "source_solution_page": 109,
+    "source_solution_number": 109,
+    "solution_preview": "Solution -109- A. Correct because Standard Ill (B), Fair Dealing, states that if the issue is oversubscribed, then the issue should be prorated to all subscribers. In addition, if the investment professional's family-member accounts are managed similarly to the accounts of other clients of the firm, however, the family"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 110,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "John Lee, CFA, manages portfolios for several individuals, including his brother. All of Lee's clients are standard fee-paying clients. Lee subscribes to an IPO for only those clients for whom the IPO is suitable, which includes his brother. Lee does not receive the number of shares requested by his clients and allocates shares of the IPO pro-rata to those clients, including his brother. Are Lee's actions most likely consistent with the Standards?",
+    "options": {
+      "A": "Yes",
+      "B": "No, because he allocates the IPO shares to his brother",
+      "C": "No, because he fails to allocate the IPO shares to all of his clients"
+    },
+    "answer": "B",
+    "source_solution_page": 10,
+    "source_solution_number": 110,
+    "solution_preview": "Solution -110- A. Incorrect because Jennings violated Standard 11 (A), Material Nonpublic Information, by sharing what she overheard from United Retail CEO with her sister, as described in the response rationale for the correct answer. B. Correct because according to Standard Il (A), Material Nonpublic Information, Mem"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 111,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following most likely violates the Standard relating to preservation of confidentiality?",
+    "options": {
+      "A": "Recommending a former client as a potential donor for a local charity",
+      "B": "Disclosing details of client activity to the CFA Institute Professional Conduct Program",
+      "C": "Providing confidential information about a prospective client when permitted by the prospective client"
+    },
+    "answer": "A",
+    "source_solution_page": 111,
+    "source_solution_number": 111,
+    "solution_preview": "Solution -111- A. Correct because Standard Ill (E), Preservation of Confidentiality, requires Members and Candidates must keep information about current, former, and prospective clients confidential. Also, this standard protects the confidentiality of client information even if the person or entity is no longer a clien"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 112,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Linda Barr, CFA, a portfolio manager, receives an unsolicited stock order from a client. She discusses the order with her firm's analysts to determine how it will impact that client's portfolio. The analysts determine the stock to be highly undervalued and suitable for many of Barr's clients. Barr calls clients for whom the stock is suitable to recommend the stock. She then executes a single block trade for the original client as well as other clients for whom the stock is suitable. Barr most likely violated the Standards:",
+    "options": {
+      "A": "only by executing the single block trade.",
+      "B": "only by discussing unsolicited client orders with her analysts.",
+      "C": "both by executing the single block trade and by discussing unsolicited client orders with her analysts."
+    },
+    "answer": "A",
+    "source_solution_page": 112,
+    "source_solution_number": 112,
+    "solution_preview": "Solution -112- A. Correct because Standard Ill (E), Preservation of Confidentiality, requires that members and candidates preserve the confidentiality of information communicated to them by their clients, prospective clients, and former clients. Further, if a client or former client expressly authorizes the member or c"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 113,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member works for a large investment firm. CFA Institute contacts the member to request support for a professional conduct investigation. In his response, the member discloses the requested information regarding client activities. Applicable law requires to maintain client confidentiality. Has the member most likely violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, the Standard relating to fair dealing.",
+      "C": "Yes, the Standard relating to knowledge of the law."
+    },
+    "answer": "C",
+    "source_solution_page": 113,
+    "source_solution_number": 113,
+    "solution_preview": "Solution -113- A. Incorrect because the member violates Standard | (A), as described in the response rationale for the correct answer. B. Incorrect because Standard Ill (B), Fair Dealing, states that Members and Candidates must deal fairly and objectively with all clients when providing investment analysis, making inve"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 114,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Iris Hadid, CFA, works as an investment banking analyst. She builds a financial model to value Ski Mountain Lodge (SML). Hadid' s friend, Peter Jackson, CFA, works for a different advisory firm. Hadid shares with Jackson details about her analysis to receive his feedback on her valuation of SML. Based on this information, Jackson buys call options on SML. Who has violated the Standards?",
+    "options": {
+      "A": "Hadid only",
+      "B": "Jackson only",
+      "C": "Both Hadid and Jackson"
+    },
+    "answer": "C",
+    "source_solution_page": 114,
+    "source_solution_number": 114,
+    "solution_preview": "Solution -114- A. Incorrect because Standard 1I(A), Material Nonpublic Information, has been violated by both Hadid and Jackson as described in the response rationale of the correct answer. B. Incorrect because Standard 1I(A), Material Nonpublic Information, has been violated by both Hadid and Jackson as described in t"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 115,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which statement regarding market manipulation is consistent with the Standards? Members must refrain from:",
+    "options": {
+      "A": "inducing trading by disseminating verifiable information.",
+      "B": "engaging in practices which exploit perceived market inefficiencies.",
+      "C": "securing a dominant position in a financial instrument to exploit the price of the underlying asset."
+    },
+    "answer": "C",
+    "source_solution_page": 115,
+    "source_solution_number": 115,
+    "solution_preview": "Solution -115- A. Incorrect because according to Standard 11(B), Market Manipulation, members are prohibited from disseminating false, not verifiable, information to induce trading by others. Market manipulation includes the dissemination of false or misleading information and Information-based manipulation includes sp"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 116,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "To comply with the Standards, if applicable law requires members to maintain confidentiality of client information, confidentiality must be maintained unless:",
+    "options": {
+      "A": "the client has died.",
+      "B": "the client's information involves illegal activities.",
+      "C": "the client permits the disclosure of the information."
+    },
+    "answer": "C",
+    "source_solution_page": 116,
+    "source_solution_number": 116,
+    "solution_preview": "Solution -116- A. Incorrect because Standard Ill (E), Preservation of Confidentiality, states that this standard protects the confidentiality of client information even if the person or entity is no longer a client of the member or candidate. B. Incorrect because Standard Ill (E), Preservation of Confidentiality, state"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 117,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Grace Lee, CFA, is an investment advisor. The investment policy statement of one of her clients specifies an equal-weighted portfolio of consumer durables, clean energy, and technology stocks. Over time, the portfolio has become significantly over-weighted toward technology stocks due to their superior performance. Lee expects technology stocks to outperform for another year and decides not to rebalance the portfolio. Has Lee violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, only the Standard relating to suitability.",
+      "C": "Yes, both the Standard relating to suitability and the Standard relating to loyalty, prudence, and care."
+    },
+    "answer": "A",
+    "source_solution_page": 27,
+    "source_solution_number": 117,
+    "solution_preview": "Solution -117- A. Correct because according to Standard | (D), Misconduct, personal bankruptcy may not reflect on the integrity or trustworthiness of the person declaring bankruptcy, but if the circumstances of the bankruptcy involve fraudulent or deceitful business conduct, the bankruptcy may be a violation of this st"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 118,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standards, members are required to obtain permission from their employer before accepting additional compensation from:",
+    "options": {
+      "A": "clients only.",
+      "B": "third parties only.",
+      "C": "both clients and third parties."
+    },
+    "answer": "C",
+    "source_solution_page": 118,
+    "source_solution_number": 118,
+    "solution_preview": "Solution -118- A. Incorrect because Standard IV (B), Additional Compensation Arrangements, requires members and candidates to obtain permission from their employer before accepting compensation or other benefits from third parties for the services rendered to the employer or for any services that might create a conflic"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 119,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Frank Taylor, CFA, manages a portfolio for a football club. The club's chairman is pleased with Taylor's work and offers him a front-row ticket to an upcoming, sold-out match. Taylor accepts the ticket without informing his employer. The chairman also provides Taylor with a performance-based cash incentive for which he receives permission from his employer to accept. Has Taylor most likely violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, the Standard relating to loyalty, prudence, and care.",
+      "C": "Yes, the Standard relating to additional compensation arrangements."
+    },
+    "answer": "C",
+    "source_solution_page": 119,
+    "source_solution_number": 119,
+    "solution_preview": "Solution -119- A. Inorrect because Taylor violated Standard IV (B), Additional Compensation Arrangements. The standard states that Members and Candidates must not accept gifts, benefits, compensation, or consideration that competes with or might reasonably be expected to create a conflict of interest with their employe"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 120,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Applying standardized criteria for the selection of external managers is a requirement of the Standard relating to:",
+    "options": {
+      "A": "suitability",
+      "B": "independence and objectivity.",
+      "C": "diligence and reasonable basis."
+    },
+    "answer": "C",
+    "source_solution_page": 120,
+    "source_solution_number": 120,
+    "solution_preview": "Solution -120- A. Incorrect because Standard V (A), Diligence and Reasonable Basis, states members and candidates who are directly involved with the use of external advisers need to ensure that their firms have standardized criteria for reviewing these selected external advisers and managers. This is not a requirement "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 121,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The Standard relating to disclosure of conflicts requires a member to:",
+    "options": {
+      "A": "avoid all actual and potential conflicts of interest.",
+      "B": "treat all clients equally when disseminating investment recommendations or taking investment action.",
+      "C": "provide clients and prospective clients with information needed to evaluate the objectivity of investment advice given by the member"
+    },
+    "answer": "C",
+    "source_solution_page": 121,
+    "source_solution_number": 121,
+    "solution_preview": "Solution -121- A. Incorrect because Standard VI(A), Disclosure of Conflicts requires members and candidates to make full and fair disclosure of all matters that could reasonably be expected to impair their independence and objectivity or interfere with respective duties to their clients, prospective clients, and employ"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 122,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member uses his firm's composite to show performance to a prospective client. The member states \"Our composite shows that we have outperformed the benchmark over the last five years, gross of fees.\" Has the member most likely violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, the Standard relating to misrepresentation.",
+      "C": "Yes, the Standard relating to performance presentation."
+    },
+    "answer": "A",
+    "source_solution_page": 122,
+    "source_solution_number": 122,
+    "solution_preview": "Solution -122- A. Correct because the member has not violated either of the Standards. Standard | (C), Misrepresentation, prohibits members and candidates from guaranteeing clients any specific return on volatile investments. The member is not making a guarantee or implying a future return to the prospective client, an"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 123,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Belen Zapata, CFA, is the owner of Kawah Investments. Kawah promises investors returns of up to 12% per year and claims to achieve this by investing in non-investment-grade bonds and other fixed-income instruments. Over the next 12 months, bond market yields reach unprecedented lows, and Zapata finds it impossible to achieve the returns she expected. No investments are ever made by Kawah, and clients are completely paid back all of their original investment. Zapata most likely violated the CFA Institute Standards of Professional Conduct because of the:",
+    "options": {
+      "A": "return of capital.",
+      "B": "promised returns.",
+      "C": "investment mandate."
+    },
+    "answer": "B",
+    "source_solution_page": 123,
+    "source_solution_number": 123,
+    "solution_preview": "Solution -123- A. Incorrect because the member has returned investor capital, which is not a violation of the Code and Standards. However, the member has violated Standard I(C), which prohibits members and candidates from guaranteeing clients any specific return on volatile investments. With the return of their capital"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 124,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The GIPS standards:",
+    "options": {
+      "A": "allow the use of a representative account to present the firm's overall investment results.",
+      "B": "require firms to present performance history that only includes accounts remaining at the firm.",
+      "C": "establish a standardized approach to presenting historical investment results to prospective clients."
+    },
+    "answer": "C",
+    "source_solution_page": 124,
+    "source_solution_number": 124,
+    "solution_preview": "Solution -124- A. Incorrect because according to the GIPS standards misleading practices include Representative Accounts: Selecting a top-performing portfolio to represent the firm's overall investment results for a specific mandate. Therefore, the GIPS standards does not allow the use of a representative account to pr"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 125,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The GIPS standards were created to:",
+    "options": {
+      "A": "promote fair, global competition among investment firms.",
+      "B": "eliminate the need for costly in-depth due diligence by investors.",
+      "C": "serve as a mandatory performance standard for asset management firms in countries without investment performance regulation."
+    },
+    "answer": "A",
+    "source_solution_page": 125,
+    "source_solution_number": 125,
+    "solution_preview": "Solution -125- A. Correct because the objectives of the GIPS standards are as follows: Promote fair, global competition among investment firms. B. Incorrect because the GIPS standards certainly do not eliminate the need for in-depth due diligence on the part of the client or investor, but compliance with the Standards "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 126,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Jan Loots, CFA, quit his job as a portfolio manager at an investment firm with which he had a non -solicitation agreement he signed several years ago. Loots received permission to take his investment performance history with him and also took a copy of the firm's software-trading platform. Subsequently, Loots sent out messages on social media sites announcing he was looking for clients for his new investment management firm. Access to Loots' social media sites is restricted to friends, family, and former clients. Loots least likely violated the CFA Institute Standards of Professional Conduct concerning his:",
+    "options": {
+      "A": "trading software.",
+      "B": "non-solicitation agreement",
+      "C": "investment performance history."
+    },
+    "answer": "C",
+    "source_solution_page": 126,
+    "source_solution_number": 126,
+    "solution_preview": "Solution -126- A. Incorrect because the portfolio manager took property of his former employer, proprietary trading software, and violated Standard IV(A)-Loyalty. Although the manager created the software himself, it was during a period of time when the large money manager employed him and the software is not his prope"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 127,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a recommended procedure for compliance with the Standard relating to misrepresentation? Firms can help prevent misrepresentation by:",
+    "options": {
+      "A": "specifically designating which employees are authorized to speak on behalf of the firm.",
+      "B": "performing quarterly competence reviews of employees who deliver firm presentations to clients.",
+      "C": "ensuring that each employee develops procedures for verifying information of third-party firms provided to clients."
+    },
+    "answer": "A",
+    "source_solution_page": 127,
+    "source_solution_number": 127,
+    "solution_preview": "Solution -127- A. Correct because the recommended procedures for compliance with Standard | (C), Misrepresentation, state that firms can also help prevent misrepresentation by specifically designating which employees are authorized to speak on behalf of the firm. B. Incorrect because the recommended procedures for comp"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 128,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a recommended procedure for compliance with the Standard relating to priority of transactions? Investment personnel should:",
+    "options": {
+      "A": "examine all personal trades for possible conflicts immediately after execution of the trades.",
+      "B": "direct their brokers to supply their firms with duplicate confirmations of all their personal securities transactions.",
+      "C": "make a one-time disclosure of holdings in which they have a beneficial interest to their firm upon commencement of the employment relationship."
+    },
+    "answer": "B",
+    "source_solution_page": 128,
+    "source_solution_number": 128,
+    "solution_preview": "Solution -128- A. Incorrect because the recommended procedures for compliance with Standard VI (B), Priority of Transactions, recommend that investment personnel should examine all planned personal trades to identify possible conflicts prior to the execution of the trades. Therefore, a recommended procedure for complia"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 129,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a recommended procedure for compliance with the Standard relating to suitability? Procedure1 An investor's objectives and constraints should be reviewed annually unless there is a reason that1dictates more frequent review. Procedure2 A member in an investment advisory relationship with clients should take into consideration performance measurement benchmarks in formulating an investment policy statement.",
+    "options": {
+      "A": "Procedure 1 only.",
+      "B": "Procedure 2 only.",
+      "C": "Both Procedure 1 and Procedure 2."
+    },
+    "answer": "C",
+    "source_solution_page": 129,
+    "source_solution_number": 129,
+    "solution_preview": "Solution -129- A. Incorrect because, as described in the rationale for the correct answer, both Procedure 1 and Procedure 2 are recommended procedures. B. Incorrect because, as described in the rationale for the correct answer, both Procedure 2 and Procedure 1 are recommended procedures. C. Correct because the recommen"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 130,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard related to independence and objectivity, a member must:",
+    "options": {
+      "A": "refuse all business-related gifts.",
+      "B": "adhere to strict standards of conduct that govern how issuer-paid research is conducted.",
+      "C": "pay for transportation, hotel and meal expenses when attending meetings at an issuer's headquarters."
+    },
+    "answer": "B",
+    "source_solution_page": 130,
+    "source_solution_number": 130,
+    "solution_preview": "Solution -130- A. Incorrect because according to Standard I(B), Independence and Objectivity, members are permitted to accept token business-related gifts. Per the Standard, members and candidates must limit the acceptance of gratuities and/or gifts to token items. Firms should consider a strict value limit for accepta"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 131,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member most likely violates the Standard relating to knowledge of the law if she fails to:",
+    "options": {
+      "A": "dissociate from unethical conduct.",
+      "B": "report illegal activity to the appropriate regulatory organization.",
+      "C": "have detailed knowledge of all the laws potentially governing her professional activities."
+    },
+    "answer": "A",
+    "source_solution_page": 131,
+    "source_solution_number": 131,
+    "solution_preview": "Solution -131- A. Correct because under Standard I(A), Knowledge of the Law, members and candidates have a responsibility to step away and dissociate from the [unethical] activity. Inaction combined with continuing association with those involved in illegal or unethical conduct may be construed as participation or assi"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 132,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Recommended procedures for compliance with the Standard relating to responsibilities of supervisors include:",
+    "options": {
+      "A": "encouraging employers to provide a copy of the firm's code of ethics to clients.",
+      "B": "requiring firms to adopt the CFA Code of Ethics and Standards of Professional Conduct.",
+      "C": "consolidating a code of ethics and specific policies and procedures to ensure compliance."
+    },
+    "answer": "A",
+    "source_solution_page": 132,
+    "source_solution_number": 132,
+    "solution_preview": "Solution -132- A. Correct because under Standard IV(C), Responsibilities of Supervisors, members and candidates should encourage their employers to provide their codes to clients... the code of ethics will be effective in conveying that the firm is committed to conducting business in an ethical manner and in the best i"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 133,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the GIPS standards, verification must be performed:",
+    "options": {
+      "A": "with respect to an entire firm.",
+      "B": "on specific composites of a firm.",
+      "C": "by a firm's compliance department."
+    },
+    "answer": "A",
+    "source_solution_page": 133,
+    "source_solution_number": 133,
+    "solution_preview": "Solution -133- A. Correct because verification is performed with respect to an entire firm, not on specific composites or pooled funds. B. Incorrect because verification is performed with respect to an entire firm, not on specific composites or pooled funds. C. Incorrect because verification must be performed by an ind"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 134,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member leaves her employer to start at a new firm. According to the Standards, at her new firm, the member is permitted to recreate supporting records of her work at her previous employer from:",
+    "options": {
+      "A": "memory.",
+      "B": "sources obtained at the previous employer.",
+      "C": "information provided directly by the covered company."
+    },
+    "answer": "C",
+    "source_solution_page": 134,
+    "source_solution_number": 134,
+    "solution_preview": "Solution -134- A. Incorrect because this is not permitted by Standard V(C), Record Retention. For future use, the member or candidate must re-create the supporting records at the new firm with information gathered through public sources or directly from the covered company and not from memory or sources obtained at the"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 135,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the GIPS standards, verification:",
+    "options": {
+      "A": "is performed on a firm-wide basis.",
+      "B": "must be performed by a firm's compliance department.",
+      "C": "ensures the accuracy of specific composite presentations."
+    },
+    "answer": "A",
+    "source_solution_page": 135,
+    "source_solution_number": 135,
+    "solution_preview": "Solution -135- A. Correct because verification is performed with respect to an entire firm, not on specific composites. B. Incorrect because verification of GIPS standards must be conducted by a third party, not the firm itself: verification must be performed by an independent third party. A firm cannot perform its own"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 136,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Verification provides assurance that which of the following have been designed in compliance with the GIPS standards?",
+    "options": {
+      "A": "Only the calculation and presentation of the firm's performance.",
+      "B": "Only the firm's policies related to composite and pooled fund maintenance.",
+      "C": "Both the calculation and presentation of the firm's performance, and the firm's policies related to composite and pooled fund maintenance"
+    },
+    "answer": "C",
+    "source_solution_page": 136,
+    "source_solution_number": 136,
+    "solution_preview": "Solution -136- A. Incorrect because the design of both performance calculation and firm policies related to pooled fund maintenance are assured by a GIPS verifier: verification provides assurance on whether the firm's policies and procedures related to composite and pooled fund maintenance, as well as the calculation, "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 137,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Sue Yong, CFA, is an analyst at a large investment firm. After thorough research, she issues a \"buy\" rating on a company and submits her report to her firm's investment committee for review. The committee disagrees with Yong' s assumptions in the report. As a result, the report is changed to a \"neutral\" rating. The final report is issued and Yong agrees to leave her name on the report. Has Yong violated the Standards?",
+    "options": {
+      "A": "No.",
+      "B": "Yes, the Standard relating to loyalty, prudence, and care.",
+      "C": "Yes, the Standard relating to diligence and reasonable basis."
+    },
+    "answer": "A",
+    "source_solution_page": 137,
+    "source_solution_number": 137,
+    "solution_preview": "Solution -137- A. Correct because according to Standard V (A), Diligence and Reasonable basis, Members and Candidates must: 1. Exercise diligence, independence, and thoroughness in analyzing investments, making investment recommendations, and taking investment actions. 2. Have a reasonable and adequate basis, supported"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 138,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to independence and objectivity, which of the following is accurate? Statement 1 A member should encourage her firm to remove a covered company from a restricted list if the firm is unwilling to permit dissemination of an adverse opinion about the company. Statement 2 A member is prohibited from accepting benefits from corporate issuers in the form of allocation of shares in oversubscribed IPO s suitable for firm's clients.",
+    "options": {
+      "A": "Statement 1 only",
+      "B": "Statement 2 only",
+      "C": "Both Statement 1 and Statement 2"
+    },
+    "answer": "B",
+    "source_solution_page": 138,
+    "source_solution_number": 138,
+    "solution_preview": "Solution -138- A. Incorrect because according to the recommended procedures for compliance with Standard | (B), Independence and Objectivity, if the firm is unwilling to permit dissemination of adverse opinions about a corporate client, members and candidates should encourage the firm to remove the controversial compan"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 139,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Rita Melmo, CFA, is an analyst at a Green sky Investment (GI). On weekends, she works as a paid employee of a local charity where she negotiates purchase agreements. Melmo does not disclose the charity employment to GI. Melmo is asked to purchase a new truck for the charity and she negotiates a purchase agreement with a local truck dealership. In the purchase agreement, the charity is charged $500 more than the truck's normal sale price. In return, Melmo receives retail vouchers worth $500 from the dealership for her private use. Melmo has most likely violated the Standards:",
+    "options": {
+      "A": "only by failing to disclose the charity employment to GI.",
+      "B": "only by negotiating a purchase agreement in which the charity is charged more than the truck's normal sale price.",
+      "C": "both by failing to disclose the charity employment to GI and by negotiating a purchase agreement in which the charity is charged more than the truck's normal sale price."
+    },
+    "answer": "B",
+    "source_solution_page": 139,
+    "source_solution_number": 139,
+    "solution_preview": "Solution -139- A. Incorrect because according to Standard IV (A), Loyalty, in matters related to their employment, Members and Candidates must act for the benefit of their employer and not deprive their employer of the advantage of their skills and abilities, divulge confidential information, or otherwise cause harm to"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 140,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Standard relating to disclosure of conflicts, a member should:",
+    "options": {
+      "A": "reject a board position in a company on which the member's firm is planning to initiate a research report.",
+      "B": "ensure that her firm discloses to clients any rebates received from the service fee some classes of mutual funds charge to investors.",
+      "C": "place a company on a restricted list and issue factual information about the company if the member's firm holds options on the company's shares."
+    },
+    "answer": "B",
+    "source_solution_page": 140,
+    "source_solution_number": 140,
+    "solution_preview": "Solution -140- A. Incorrect because according to Standard VI(A), Disclosure of Conflicts, when members or candidates providing investment services also serve as directors, they should be isolated from those making investment decisions by the use of firewalls or similar restrictions. Standard VI(A) protects investors an"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 141,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a recommended procedure for compliance with the Standard relating to priority of transactions? Procedure 1 Members should disclose personal transactions relating to shares in their firm's research universe to clients upon request. Procedure 2 Members should establish blackout periods prior to trades for clients. Procedure 3 Members should treat fee-paying family accounts in which they have beneficial ownership in the same manner as they would treat their personal accounts.",
+    "options": {
+      "A": "Procedure 1",
+      "B": "Procedure 2",
+      "C": "Procedure 3"
+    },
+    "answer": "B",
+    "source_solution_page": 141,
+    "source_solution_number": 141,
+    "solution_preview": "Solution -141- A. Incorrect because according to Standard VI(B), Priority of Transactions, members and candidates should fully disclose to investors their firm's policies regarding personal investing. The information about employees’ personal investment activities and policies will foster an atmosphere of full and comp"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 142,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Susana Garcia, CFA, is a widely respected analyst covering the transportation sector. She completes a new recommendation for a company. The next morning, she emails the recommendation to her firm's largest client. After lunch, she emails the recommendation to all other firm clients. One hour later, she calls the largest client to discuss there commendation in detail. Garcia has violated the Standard relating to fair dealing:",
+    "options": {
+      "A": "only by calling the largest client to discuss the recommendation in detail.",
+      "B": "only by emailing the recommendation to the largest client prior to sending it to all other clients.",
+      "C": "both by calling the largest client to discuss the recommendation in detail and by emailing the recommendation to the largest client prior to sending it to all other clients."
+    },
+    "answer": "B",
+    "source_solution_page": 142,
+    "source_solution_number": 142,
+    "solution_preview": "Solution -142- A. Incorrect because Garcia has not violated Standard Ill (B), Fair Dealing, by calling her largest client, since she widely disseminated the recommendation and provided the information to all her clients prior to discussing it with her largest client. Members and candidates should establish procedures f"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 143,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "In the absence of regulatory guidance or firm policies, CFA Institute recommends maintaining records for at least:",
+    "options": {
+      "A": "three years",
+      "B": "five years.",
+      "C": "seven years"
+    },
+    "answer": "C",
+    "source_solution_page": 143,
+    "source_solution_number": 143,
+    "solution_preview": "Solution -143- A. Incorrect because according to Standard V (C), Investment Analysis, Recommendations, and Actions - Record Retention, Local regulators often impose requirements on members, candidates, and their firms related to record retention that must be followed. Firms may also implement policies detailing the app"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 144,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The Standards require a member to inform which of the following parties of any benefit received for referrals of clients?",
+    "options": {
+      "A": "Only his employer.",
+      "B": "Only his potential clients.",
+      "C": "Both his employer and his potential clients."
+    },
+    "answer": "C",
+    "source_solution_page": 144,
+    "source_solution_number": 144,
+    "solution_preview": "Solution -144- A. Incorrect because Standard VI (C), Referral Fees, states the responsibility of members and candidates to inform their employer, clients, and prospective clients of any benefit received for referrals of customers and clients. Therefore, a member has to inform his employer and his potential clients. B. "
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 145,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Asset managers are most likely required to do which of the following as part of their adherence to the GIPS standards?",
+    "options": {
+      "A": "Adhere to certain calculation methodologies",
+      "B": "Only follow the minimum GIPS requirements at the time of composite creation",
+      "C": "Include all non-discretionary funds in at least one composite reflecting the investment mandate"
+    },
+    "answer": "A",
+    "source_solution_page": 145,
+    "source_solution_number": 145,
+    "solution_preview": "Solution -145- A. Correct, because the GIPS standards rely on the integrity of input data, the quality of which is critical to creating accurate performance presentations. The underlying valuations of portfolio holdings drive performance. It is essential for these and other inputs to be accurate. The GIPS standards req"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 146,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A member employed by an investment firm carries out research at the request of a client. The records of that research are the property of the:",
+    "options": {
+      "A": "client.",
+      "B": "member",
+      "C": "investment firm."
+    },
+    "answer": "C",
+    "source_solution_page": 146,
+    "source_solution_number": 146,
+    "solution_preview": "Solution -146- A. Incorrect because, according to Standard V (C), Record Retention, records created as part of a member's or candidate’s professional activity on behalf of his or her employer are the property of the firm, not the client. B. Incorrect because, according to Standard V (C), Record Retention, records creat"
+  },
+  {
+    "source_subject": "职业道德",
+    "source_number": 147,
+    "subject": "Ethics",
+    "concept": "Ethics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Ann Macharia, CFA, is an independent consultant hired by MK Investment (MKI)to review its proposal to manage a large pension fund. While reviewing a draft of the document, Macharia notices a large section of material has been added to the proposal by MKI' s CIO. The additional material looks exactly like what Macharai wrote for a previous client, describing the client's proprietary investment process. Macharia is most likely required to:",
+    "options": {
+      "A": "remove the added material and report her suspicions to MKI.",
+      "B": "wait to say anything until the proposal is submitted to meet the conditions of her consulting contract.",
+      "C": "confirm her client uses the same thorough investment process as described in the added material, and make a few minor changes"
+    },
+    "answer": "A",
+    "source_solution_page": 147,
+    "source_solution_number": 147,
+    "solution_preview": "Solution -147- A. Correct, because the identical material reflected in her previous client's proposal belongs to that client, even though she wrote it on their behalf as their consultant. To use it in its identical format would be considered plagiarism. In addition, the description also identifies a proprietary process"
+  }
+]

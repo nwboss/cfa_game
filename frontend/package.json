@@ -1,0 +1,27 @@
+{
+  "name": "cfa-ai-learner-miniapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:h5": "vite --host 0.0.0.0 --port 8509",
+    "build:h5": "vite build"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0",
+    "vue": "3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.28",
+    "@dcloudio/uni-app": "3.0.0-alpha-5000320260310001",
+    "@dcloudio/uni-app-vite": "3.0.0-alpha-5000320260310001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5000320260310001",
+    "@vitejs/plugin-vue": "5.2.4",
+    "@vue/compiler-sfc": "3.4.21",
+    "@vue/server-renderer": "3.4.21",
+    "@vue/shared": "3.4.21",
+    "playwright": "^1.58.2",
+    "sass": "^1.77.8",
+    "typescript": "^5.4.0",
+    "vite": "5.2.8"
+  }
+}

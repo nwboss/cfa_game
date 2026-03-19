@@ -1,0 +1,1073 @@
+[
+  {
+    "source_subject": "固定收益",
+    "source_number": 1,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "If an issuer is required to retire a specified portion of the bond's principal each year, the bond most likely:",
+    "options": {
+      "A": "is callable.",
+      "B": "is a step-up note.",
+      "C": "has a sinking fund provision."
+    },
+    "answer": "C",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Incorrect because a bond that is currently callable may be retired by the issuer, but the issuer is not required to do so. B. Incorrect because a step-up note has a coupon rate that increases over time according to a predetermined schedule. C. Correct. A sinking fund provision requires retirement of a p"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 3,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The key rate duration best measures a bond's sensitivity to a change in the:",
+    "options": {
+      "A": "level of the yield-to-maturity.",
+      "B": "slope of the yield-to-worst curve.",
+      "C": "shape of the benchmark yield curve."
+    },
+    "answer": "C",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because this describes modified duration. Modified duration provides an estimate of the percentage price change for a bond given a change in its yield-to-maturity. B. Incorrect because the duration of a callable bond is not the sensitivity of the bond price to a change in the yield- to-worst ("
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 4,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A bond priced at 99.4 has a modified duration of 6.9 and an annual convexity statistic of-212.If the market yield increases by 75 basis points, the price of this bond is closest to:",
+    "options": {
+      "A": "93.7.",
+      "B": "94.3.",
+      "C": "94.9."
+    },
+    "answer": "A",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Correct because %APV = (~AnnModDur x AYield) + [(0.5 x AnnConvexity x A(Yield)Z]= (-6.9 x 0.0075) + (0.5 x —212 x 0.00752) = 0.05175 — 0.0059625 = 0.0577125, rounded to 5.77%. The percentage decline in price =—0.0577125 x 99 4 = -5.7366, and the bond price = 99.4 — 5.7366 = 93.6634, rounded to 93.66. B."
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 8,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "In the securitization process, the trustee most likely:",
+    "options": {
+      "A": "sells the underlying collateral.",
+      "B": "owns the underlying collateral.",
+      "C": "holds the underlying collateral."
+    },
+    "answer": "C",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because the seller of the collateral, sometimes called the depositor is the corporation that originated the loans. They are sold to an SPE and held by the trustee. B. Incorrect because the SPE purchases the loans or receivables and uses them as collateral to issue the ABS. After the sale is co"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 9,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The coupon of a residential mortgage-backed security is the:",
+    "options": {
+      "A": "pass-through rate.",
+      "B": "weighted average coupon rate.",
+      "C": "rate on the underlying pool of mortgages."
+    },
+    "answer": "A",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Correct because a mortgage pass-through security’s coupon rate is called the pass- through rate. The pass- through rate is lower than the mortgage rate on the underlying pool of mortgages by an amount equal to the servicing and other administrative fees. The pass-through rate that the investor receives "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 10,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The stated annual yield to maturity on a semiannual bond basis is 3.66%. The effective annual yield is closest to:",
+    "options": {
+      "A": "3.63%.",
+      "B": "3.69%.",
+      "C": "7.45%."
+    },
+    "answer": "B",
+    "source_solution_page": 10,
+    "source_solution_number": 10,
+    "solution_preview": "Solution -10- A. Incorrect because the formula converts from an effective annual yield to a semiannual-pay yield: #((1 + yield)®5 — 1) x 2 = ((1 + 0.0366)%5— 1) x 2= (1.018136 — 1) x 2 = 036272 =~ 3.63%. B. Correct because an effective annual rate has a periodicity of one because there is just one compounding period in"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 11,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a securitization, the purchase agreement between the seller of the collateral and the special purpose entity most likely provides:",
+    "options": {
+      "A": "a description of the transaction structure.",
+      "B": "representations about the quality of the assets.",
+      "C": "documentation of enhancements used to reduce credit risk."
+    },
+    "answer": "B",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Incorrect because this is part of the prospectus. Another important legal document is the prospectus, which describes the structure of the securitization. B. Correct because an important legal document is the purchase agreement between the seller of the collateral and the SPE, which sets forth the repr"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 12,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a bond: Price 96.00 Price with yield to maturity 10 basis points higher 95.80 Price with yield to maturity 10 basis points lower 96.30 The approximate convexity of this bond is closest to:",
+    "options": {
+      "A": "521.",
+      "B": "1,042.",
+      "C": "2,604."
+    },
+    "answer": "B",
+    "source_solution_page": 12,
+    "source_solution_number": 12,
+    "solution_preview": "Solution -12- A. Incorrect because the denominator is incorrectly multiplied by 2, as happens in the calculation of approximate duration: [96.3+95.8] -[2x96] 2x(0.001) 2x (96) =521. B. Correct because ApproxCon = (PV_)+(PV,)—[2x(PV,)] (avield) 2x (PV,) . Therefore the approximate convexity of this bond = [96.3+95.8] -["
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 13,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A break-even reinvestment rate is most likely equivalent to a(n):",
+    "options": {
+      "A": "par rate.",
+      "B": "spot rate.",
+      "C": "implied forward rate."
+    },
+    "answer": "C",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because a par curve is a sequence of yields-to-maturity such that each bond is priced at par value. Par rates are not break-even reinvestment rates. B. Incorrect because the spot rate is a sequence of yields-to-maturity on zero-coupon bonds. A forward rate links one spot rate to another and f"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 14,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A bond trading at its no-arbitrage value is priced at a premium. The sum of the present value of the bond's cash flows discounted at spot rates is:",
+    "options": {
+      "A": "less than the sum of the present values of the bond's cash flows discounted at its yield to maturity.",
+      "B": "equal to the sum of the present values of the bond's cash flows discounted at its yield to maturity.",
+      "C": "greater than the sum of the present values of the bond's cash flows discounted at its yield to maturity."
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because the bond price (or value) determined using the spot rates is sometimes referred to as the bond's 'no-arbitrage value’. If the current market price equals the no-arbitrage value, discounting the cash flows by either spot rates or yield to maturity arrives to the same price. The level o"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 15,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company that only has senior unsecured debt: Type Total Amount Outstanding Time to Maturity Floating-rate note (FRN) $50 million 12 years Fixed-rate bond $10 million 2 years In a bankruptcy scenario, if the priority of claims is enforced, it is most likely that:",
+    "options": {
+      "A": "fixed-rate bond is repaid first because it matures earlier.",
+      "B": "both bondholders are repaid proportionally to the amount owed.",
+      "C": "FRN is repaid first because it has the highest amount outstanding."
+    },
+    "answer": "B",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because all creditors at the same level of the capital structure are treated as one class; thus, a senior unsecured bondholder whose debt is due in 30 years has the same pro rata claim in bankruptcy as one whose debt matures in six months. This provision is referred to as bonds ranking pari p"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 16,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, reinvestment risk is greatest for:",
+    "options": {
+      "A": "putable bonds.",
+      "B": "callable bonds.",
+      "C": "non-callable convertible bonds."
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because putable bonds are beneficial for the bondholder by guaranteeing a pre-specified selling price at the redemption dates. If interest rates rise after the issue date, thus depressing the bond's price, the bondholders can put the bond back to the issuer and get cash. This cash can be rein"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 17,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst is concerned that a bond might be downgraded one category by Standard &Poor's and become non-investment grade. The current rating of this bond is most likely.",
+    "options": {
+      "A": "A-.",
+      "B": "BB-.",
+      "C": "BBB-."
+    },
+    "answer": "C",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because a bond rated A— can be downgraded one category (to BBB-) and still be an investment grade bond. B. Incorrect because a bond rated BB is already below investment grade before any downgrade. C. Correct because BBB- is the lowest rating for investment grade bonds. A one-category downgrad"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 18,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A corporation with a holding company structure has debt at both its parent holding company and operating subsidiaries. Debt at the operating level must be serviced before funds can be upstreamed to pay debt at the holding company. This arrangement best describes:",
+    "options": {
+      "A": "structural subordination.",
+      "B": "a cross-default provision.",
+      "C": "the corporate family rating."
+    },
+    "answer": "A",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Correct because another factor considered by rating agencies is structural subordination, which can arise when a corporation with a holding company structure has debt at both its parent holding company and operating subsidiaries. Debt at the operating subsidiaries will get serviced by the cash flow and"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 19,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "For an option-free fixed-rate bond trading at a premium, as the coupon payment date approaches, Macaulay duration most likely.",
+    "options": {
+      "A": "decreases",
+      "B": "remains constant.",
+      "C": "increases."
+    },
+    "answer": "A",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Correct because as times passes during the coupon period (moving from right to left in the diagram), the Macaulay duration declines smoothly and then jumps upward after the coupon is paid. The usual pattern is that longer times-to-maturity correspond to higher Macaulay duration statistics. This pattern"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 20,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Using the rating scale from Standard &Poor's or Fitch, the lowest rating for an investment-grade bond is:",
+    "options": {
+      "A": "BBB-.",
+      "B": "BBB.",
+      "C": "BBB+."
+    },
+    "answer": "A",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Correct because bonds rated Baa3 or higher by Moody's and BBB— or higher by Standard & Poor's and Fitch are considered investment grade. B. Incorrect because bonds rated Baa3 or higher by Moody's and BBB— or higher by Standard & Poor's and Fitch are considered investment grade. C. Incorrect because bon"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 30,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, expected loss for a debt instrument:",
+    "options": {
+      "A": "is independent of the recovery rate.",
+      "B": "decreases as the recovery rate increases.",
+      "C": "changes proportionally to the recovery rate."
+    },
+    "answer": "B",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because Expected loss = Default probability x (1 — Recovery rate). Since expected loss is affected by changes in the recovery rate, it is not independent of the recovery rate. B. Correct because Expected loss = Default probability x Loss severity given default, where loss severity is often ex"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 31,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Matrix pricing is most likely used to estimate the price of a bond that:",
+    "options": {
+      "A": "is highly liquid.",
+      "B": "is not yet issued.",
+      "C": "has unknown credit quality."
+    },
+    "answer": "B",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because some fixed-rate bonds are not actively traded it is common to estimate the market discount rate and price based on the quoted or flat prices of more frequently traded comparable bonds. These comparable bonds have similar times-to-maturity, coupon rates, and credit quality. This estima"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 33,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "For bonds with embedded options, the most appropriate measure of price sensitivity to interest rate changes is:",
+    "options": {
+      "A": "effective duration.",
+      "B": "modified duration.",
+      "C": "Macaulay duration."
+    },
+    "answer": "A",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Correct because effective duration is essential to the measurement of the interest rate risk of a complex bond, such as a bond that contains an embedded call option. In brief, a callable bond does not have a well-defined internal rate of return (yield-to-maturity). Therefore, yield duration statistics,"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 34,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a bond with an embedded option, effective duration is the most appropriate measure of interest rate risk because the bond's:",
+    "options": {
+      "A": "future cash flows are uncertain.",
+      "B": "internal rate of return is well-defined.",
+      "C": "pricing is sensitive to changes in credit spreads."
+    },
+    "answer": "A",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Correct because effective duration is essential to the measurement of the interest rate risk of a complex bond, such as a bond that contains an embedded call option. The problem is that future cash flows are uncertain because they are contingent on future interest rates. The issuer's decision to call t"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 36,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The price of an option-free bond increases by 7% when the yield to maturity decreases by 100 basis points. If the price of this bond decreases by 7%,the yield to maturity most likely increases by:",
+    "options": {
+      "A": "less than 100 basis points.",
+      "B": "100 basis points.",
+      "C": "more than 100 basis points."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because for the same coupon rate and time-to-maturity, the percentage price change is greater (in absolute value, meaning without regard to the sign of the change) when the market discount rate goes down than when it goes up (the convexity effect). B. Incorrect because for the same coupon rat"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 37,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, the absolute value of the percentage price change for an option-free bond is most likely:",
+    "options": {
+      "A": "less when the market discount rate decreases than when it increases by the same amount.",
+      "B": "the same whether the market discount rate decreases or increases by the same amount.",
+      "C": "greater when the market discount rate decreases than when it increases by the same amount."
+    },
+    "answer": "C",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because the opposite is true due to the convexity effect. For the same coupon rate and time-to- maturity, the percentage price change is greater (in absolute value, meaning without regard to the sign of the change) when the market discount rate goes down than when it goes up (the convexity ef"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 38,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about three option-free bonds: Bond 1 Bond 2 Bond 3 Coupon rate 5% 3% 3% Maturity (years) All else being equal, if the market discount rate decreases by 50 basis points, the bond most likely to experience the greatest percentage price change is:",
+    "options": {
+      "A": "Bond 1.",
+      "B": "Bond 2.",
+      "C": "Bond 3."
+    },
+    "answer": "C",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because for the same time-to-maturity, a lower-coupon bond has a greater percentage price change than a higher-coupon bond when their market discount rates change by the same amount (the coupon effect). Bond 1 has the same time-to-maturity as Bond 3 but a higher coupon, thus Bond 1 would expe"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 39,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Implied forward rates are best defined as the:",
+    "options": {
+      "A": "geometric average of spot rates.",
+      "B": "breakeven reinvestment rates between zero-coupon bonds.",
+      "C": "current yield to maturity on zero-coupon bonds of different maturities."
+    },
+    "answer": "B",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because the spot curve can be calculated as the geometric average of the forward rates. B. Correct because implied forward rates (also known as forward yields) are calculated from spot rates. An implied forward rate is a break-even reinvestment rate. When the market is in equilibrium (no arbi"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 41,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "When interest rates increase, mortgage-backed securities most likely exhibit increased:",
+    "options": {
+      "A": "extension risk.",
+      "B": "contraction risk",
+      "C": "reinvestment risk."
+    },
+    "answer": "A",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Correct because extension risk is the risk that when interest rates rise, prepayments will be lower than forecasted because homeowners are reluctant to give up the benefits of a contractual interest rate that now looks low. As a result, a security backed by mortgages will typically have a longer maturi"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 43,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a repurchase agreement:",
+    "options": {
+      "A": "only the lender of funds is exposed to credit risk.",
+      "B": "credit risk is eliminated by using highly rated sovereign bonds as collateral.",
+      "C": "the initial margin offers partial protection against changes in the market value of the collateral."
+    },
+    "answer": "C",
+    "source_solution_page": 43,
+    "source_solution_number": 43,
+    "solution_preview": "Solution -43- A. Incorrect because each repo contract participant is exposed to the risk that the other party is unable to meet its obligations. B. Incorrect because each repo contract participant is exposed to the risk that the other party is unable to meet its obligations, regardless of the quality of the collateral "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 44,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to a bond with an embedded option, for parallel shifts in the benchmark yield curve, effective duration most likely indicates the same interest rate sensitivity as:",
+    "options": {
+      "A": "key rate durations.",
+      "B": "modified duration.",
+      "C": "Macaulay duration."
+    },
+    "answer": "A",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Correct because for parallel shifts in the benchmark yield curve, key rate durations will indicate the same interest rate sensitivity as effective duration. B. Incorrect because the difference between approximate modified duration and effective duration is in the denominator. Modified duration is a >yi"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 45,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a securitization, a senior/subordinated structure is most likely a form of:",
+    "options": {
+      "A": "time tranching.",
+      "B": "credit tranching.",
+      "C": "prepayment risk management."
+    },
+    "answer": "B",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Incorrect because the creation of bond classes that possess different expected maturities is referred to as time tranching. Subordination is a form of credit tranching, not time tranching. B. Correct because it is common for securitizations to include a form of internal credit enhancement called subord"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 46,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Modified duration is the most appropriate measure of interest rate risk for which of the following securities?",
+    "options": {
+      "A": "Callable bond",
+      "B": "US Treasury bond",
+      "C": "Mortgage-backed bond"
+    },
+    "answer": "B",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because a callable bond does not have a well-defined internal rate of return (yield-to-maturity). Therefore, yield duration statistics, such as modified and Macaulay durations, do not apply; effective duration is the appropriate duration measure. B. Correct because modified duration can be us"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 47,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The percentage price change for a bond, given a change in its yield to maturity, is best estimated by:",
+    "options": {
+      "A": "effective duration.",
+      "B": "modified duration.",
+      "C": "Macaulay duration."
+    },
+    "answer": "B",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Incorrect because the effective duration of a bond is the sensitivity of the bond's price to a change in a benchmark yield curve, not to a change in the bond's yield to maturity. B. Correct because modified duration is a yield duration statistic in that it measures interest rate risk in terms of a chan"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 48,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about an annual-pay bond: Coupon rate 6.0% Yield to maturity 4.5% Macaulay duration 10.0 If the yield to maturity decreases by 100 basis points, the expected percentage change in the bond's price is closest to:",
+    "options": {
+      "A": "9.43%",
+      "B": "9.57%",
+      "C": "10.00%."
+    },
+    "answer": "B",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because it calculates modified duration using the coupon rather than YTM. MacDur / (1 + coupon) = 10/1.06 = 9.43. B. Correct because modified duration provides an estimate of the percentage price change for a bond given a change in its yield-to-maturity [YTM]. Modified duration = Macaulay Dur"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 49,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a negative covenant?",
+    "options": {
+      "A": "The issuer must comply with all laws and regulations.",
+      "B": "The issuance of new debt must be junior to existing bondholder debt.",
+      "C": "New debt obligations are treated the same as the borrower's other senior debt instruments."
+    },
+    "answer": "B",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because affirmative covenants are typically administrative in nature. For example, frequently used affirmative covenants include what the issuer will do with the proceeds from the bond issue and the promise of making the contractual payments. The issuer may also promise to comply with all law"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 60,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information: Time to Maturity Yield to Maturity Bond 1 Three years 3.4% Bond 2 Eight years 5.4% Based only on this information, the estimated market discount rate for a 5-year bond with similar credit quality is:",
+    "options": {
+      "A": "4.2%.",
+      "B": "4.4%.",
+      "C": "4.6%."
+    },
+    "answer": "A",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Correct because some fixed-rate bonds are not actively traded. Therefore, there is no market price available to calculate the rate of return required by investors. In these situations, it is common to estimate the market discount rate and price based on the quoted or flat prices of more frequently trad"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 62,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The price of a bond issued in the United Kingdom by a US-based company and denominated in British pounds most likely changes when:",
+    "options": {
+      "A": "US interest rates change only.",
+      "B": "British interest rates change only.",
+      "C": "both US and British interest rates change."
+    },
+    "answer": "B",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Incorrect because the currency denomination of a bond's cash flows influences which country’s interest rates affect a bond's price. The price of a bond issued by a US-based company and denominated in British pounds will be affected by British interest rates. B. Correct because the currency denomination"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 63,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A floating-rate note makes semiannual interest payments and has a coupon rate equal to the six-month market reference rate plus 45 basis points. The interest payments are made in June and December. If the six-month market reference rate was 1.95% in June and 2.25% in December of the same year, the coupon rate paid in December of that year was closest to:",
+    "options": {
+      "A": "2.40%.",
+      "B": "2.55%.",
+      "C": "2.70%."
+    },
+    "answer": "B",
+    "source_solution_page": 65,
+    "source_solution_number": 63,
+    "solution_preview": "Solution -63- A. Incorrect because the effective duration is incorrectly calculated as EffDur = [(PVp) — (PV.)]/ [(A Curve) x (PV,)] = (95.35 — 92.25) / (0.005 x 95.35) = 6.50. B. Correct because the effective duration of a bond is the sensitivity of the bond's price to a change in a benchmark yield curve. EffDur = [(P"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 68,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following does not depend on the market discount rate? A bond's:",
+    "options": {
+      "A": "flat price",
+      "B": "full price",
+      "C": "accrued interest"
+    },
+    "answer": "C",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Incorrect because it is the flat price that is affected by a market discount rate change. B. Incorrect because it is the flat price that is affected by a market discount rate change, and if the flat price is affected by the market discount rate so is the full price (as full price equals flat price plus"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 69,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor determines the following information about the price sensitivity of an option-free bond: Rate Change Price 75 basis point increase 104.0 75 basis point decrease 108.5 If the current price is 106, the duration of this bond is closest to:",
+    "options": {
+      "A": "2.1.",
+      "B": "2.8.",
+      "C": "3.0."
+    },
+    "answer": "B",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Incorrect because it uses 100 bps instead of 75bps in the denominator. Duration # 108.5 — 104 2x106 x 0.0100 £2.12, or 2.1 B. Correct because the following formula estimates the approximate percentage price change for a 100 basis point change in yield (duration) is: Duration = Price if yield declines —"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 81,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "For an option-free fixed-rate corporate bond, the duration and convexity statistics are most likely relevant for a change in:",
+    "options": {
+      "A": "the credit spread only.",
+      "B": "the benchmark yield only.",
+      "C": "both the credit spread and the benchmark yield."
+    },
+    "answer": "C",
+    "source_solution_page": 81,
+    "source_solution_number": 81,
+    "solution_preview": "Solution -81- A. Incorrect because the yield-to-maturity on a corporate bond consists of a government benchmark yield and a spread, a change in the bond's yield-to-maturity can originate in either component or a combination of the two. The key point is that for an option-free fixed-rate bond, the same duration and conv"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 82,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a callable bond that pays interest annually: Current price 105 per 100 of par value Time-to-maturity 4 years Coupon rate 4% Call price at year 2 103 per 100 of par value Call price at year 3 101 per 100 of par value This bond's yield to worst is the:",
+    "options": {
+      "A": "yield to maturity.",
+      "B": "yield to first call.",
+      "C": "yield to second call."
+    },
+    "answer": "C",
+    "source_solution_page": 82,
+    "source_solution_number": 82,
+    "solution_preview": "Solution -82- A. Incorrect because the yield-to-maturity, r,, is: 105 = 4/(1 + Ty)\" + 411 + 1)? + A/(1 + 1y3)% + 104/(1 + 1p)? Using a financial calculator with N = 4, PV =—105, FV = 100, PMT = 4 and solving for I, rytm = 2.6656% = 2.7%. Although less than the yield to first call of 2.9%, the YTM is greater (better) th"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 83,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about three option-free bonds, each trading at a premium: Coupon Yield To Maturity Time to Maturity Bond 1 4% 4% 10 years Bond 2 4% 5% 11 years Bond 3 5% 5% 9 years All else being equal, the bond with the lowest Macaulay duration is most likely:",
+    "options": {
+      "A": "Bond 1.",
+      "B": "Bond 2.",
+      "C": "Bond 3."
+    },
+    "answer": "C",
+    "source_solution_page": 83,
+    "source_solution_number": 83,
+    "solution_preview": "Solution -83- A. Incorrect because the Macaulay and modified duration statistics for a fixed-rate bond depend primarily on the coupon rate, yield-to-maturity, and time-to-maturity. A higher coupon rate or a higher yield-to-maturity reduces the duration measures. A longer time-to-maturity usually leads to a higher durat"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 84,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a bond: Clean price (per 100 of par value) 114.75 Annual modified duration 4.8250 Macaulay duration (years) 4.9469 Accrued interest (per 100 of par value) 1.6250 The bond's money duration (per 100 of par value) is closest to:",
+    "options": {
+      "A": "553.67.",
+      "B": "561.51.",
+      "C": "575.70."
+    },
+    "answer": "B",
+    "source_solution_page": 84,
+    "source_solution_number": 84,
+    "solution_preview": "Solution -84- A. Incorrect because it multiplies the modified duration with the clean price instead of the full price. 4.8250 x 114.75 = 553.6688 = 553.67. B. Correct because the money duration equals the product of modified duration and full price. Full price = Clean price + Accrued interest = 114.75 + 1.625 = 116.375"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 85,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Effective duration is:",
+    "options": {
+      "A": "a useful interest rate risk measure only for bonds with embedded options.",
+      "B": "an accurate estimate of interest rate risk only when the assumed benchmark rate change is small.",
+      "C": "the same as the modified duration of an option-free bond only when the yield curve is perfectly flat."
+    },
+    "answer": "C",
+    "source_solution_page": 85,
+    "source_solution_number": 85,
+    "solution_preview": "Solution -85- A. Incorrect because although effective duration is the most appropriate interest rate risk measure for bonds with embedded options, it also is useful with traditional bonds to supplement the information provided by the Macaulay and modified yield durations. B. Incorrect because a practical consideration "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 86,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor gathers the following information about a bond portfolio comprised of two option-free bonds: Bond Par Value Market Value Duration $100,000 $120,000 $200,000 $180,000 The duration of the portfolio is closest to:",
+    "options": {
+      "A": "4.33.",
+      "B": "4.40.",
+      "C": "4.55."
+    },
+    "answer": "B",
+    "source_solution_page": 86,
+    "source_solution_number": 86,
+    "solution_preview": "Solution -86- A. Incorrect because it weights the bonds by par value. DP= [(100,000 = 300,000) x 5] + [(200,000 = 300,000) x 4] =(0.333 x 5) + (0.667 x 4) = 1.665 + 2.668 =4333=433 B. Correct because the portfolio's duration is the weighted average (by market value) of the duration of the bonds in the portfolio. Durati"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 87,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a bond that pays interest annually: Coupon rate 4% Time-to-maturity 3 years Par value $100,000 If the market discount rate is 5%, the market value of this bond is closest to:",
+    "options": {
+      "A": "$89,839.",
+      "B": "$97,277.",
+      "C": "$102,775."
+    },
+    "answer": "B",
+    "source_solution_page": 87,
+    "source_solution_number": 87,
+    "solution_preview": "Solution -87- A. Incorrect because as per the justification for the correct answer, the price of the bond is closest to $97,277. This incorrect answer is arrived at by ignoring the coupon payments for year 1 & 2: Price of bond # 104,000/(1+5%)? = 89,839.11025 =~ 89,839. B. Correct because the price of the bond is the p"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 88,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following mortgage features most likely benefits the lender?",
+    "options": {
+      "A": "Non-recourse loan",
+      "B": "Prepayment option",
+      "C": "Prepayment penalty"
+    },
+    "answer": "C",
+    "source_solution_page": 88,
+    "source_solution_number": 88,
+    "solution_preview": "Solution -88- A. Incorrect because in a recourse loan, the lender has a claim against the borrower for the shortfall between the amount of the outstanding mortgage balance and the proceeds received from the sale of the property. In a non- recourse loan, the lender does not have such a claim and thus can look only to th"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 89,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to the notching process adopted by credit rating agencies, a corporate's subordinated debt is most likely.",
+    "options": {
+      "A": "notched up from the corporate's junior subordinated debt.",
+      "B": "subject to a smaller notching adjustment the higher the corporate's issuer rating.",
+      "C": "notched down from the corporate's issuer rating due to higher probability of default."
+    },
+    "answer": "B",
+    "source_solution_page": 89,
+    "source_solution_number": 89,
+    "solution_preview": "Solution -89- A. Incorrect because recognizing these different payment priorities, and thus the potential for higher (or lower) loss severity in the event of default, the rating agencies have adopted a notching process whereby their credit ratings on issues can be moved up or down from the issuer rating, which is usual"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 90,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Money market yields are:",
+    "options": {
+      "A": "annualized and compounded.",
+      "B": "stated for a common periodicity.",
+      "C": "stated on a simple interest basis."
+    },
+    "answer": "C",
+    "source_solution_page": 90,
+    "source_solution_number": 90,
+    "solution_preview": "Solution -90- A. Incorrect because bond yields-to-maturity are annualized and compounded. Yield measures in the money market are annualized but not compounded. B. Incorrect because money market instruments having different times-to-maturity have different periodicities for the annual rate. C. Correct because the rate o"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 91,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A portfolio manager gathers the following information about an option-free bond that was held to maturity: Realized horizon yield 4.2% Reinvestment rate 4.1% The yield to maturity at purchase was most likely:",
+    "options": {
+      "A": "less than 4.2%.",
+      "B": "equal to 4.2%.",
+      "C": "greater than 4.2%."
+    },
+    "answer": "C",
+    "source_solution_page": 91,
+    "source_solution_number": 91,
+    "solution_preview": "Solution -91- A. Incorrect because, since the reinvestment rate is less than the horizon yield, the yield-to-maturity is greater than the horizon yield of 4.2%. B. Incorrect because, since the reinvestment rate is less than the horizon yield, the yield-to-maturity is greater than the horizon yield of 4.2%. C. Correct b"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 92,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A three-year, semiannual-pay bond with a $100 par value and a 5% coupon rate is purchased for $108. One year later, if the yield to maturity has decreased by 100 basis points, the change in the value of this bond is closest to:",
+    "options": {
+      "A": "$0.57.",
+      "B": "$1.52.",
+      "C": "$3.08."
+    },
+    "answer": "A",
+    "source_solution_page": 92,
+    "source_solution_number": 92,
+    "solution_preview": "Solution -92- A. Correct because the value of a bond is calculated as: PV = [PMT = (1+1)\"] + [PMT =(1+r7] ++ [(PMT + FV) +(1+n)\") where: PV = present value, or the price of the bond PMT = coupon payment per period FV = future value paid at maturity, or the par value of the bond r= market discount rate, or required rate"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 93,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The yield spread of a specific bond over the standard swap rate in that currency of the same tenor best describes the:",
+    "options": {
+      "A": "I-spread.",
+      "B": "Z-spread.",
+      "C": "option-adjusted spread."
+    },
+    "answer": "A",
+    "source_solution_page": 93,
+    "source_solution_number": 93,
+    "solution_preview": "Solution -93- A. Correct because the yield spread of a specific bond over the standard swap rate in that currency of the same tenor is known as the I-spread or interpolated spread to the swap curve. B. Incorrect because another approach is to calculate a constant yield spread over a government (or interest rate swap) s"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 94,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a fixed-rate bond, when interest rates decrease, the future value of reinvested coupon payments most likely:",
+    "options": {
+      "A": "decreases and the market price of the bond increases.",
+      "B": "increases and the market price of the bond decreases.",
+      "C": "increases and the market price of the bond increases."
+    },
+    "answer": "A",
+    "source_solution_page": 94,
+    "source_solution_number": 94,
+    "solution_preview": "Solution -94- A. Correct because there are two offsetting types of interest rate risk that affect the bond investor: coupon reinvestment risk and market price risk. The future value of reinvested coupon payments (and in a portfolio, the principal on bonds that mature before the horizon date) increases when interest rat"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 95,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following debt categories has the highest ranking in terms of priority of payment?",
+    "options": {
+      "A": "Second lien debt",
+      "B": "Subordinated debt",
+      "C": "Senior unsecured debt"
+    },
+    "answer": "A",
+    "source_solution_page": 95,
+    "source_solution_number": 95,
+    "solution_preview": "Solution -95- A. Correct because this is a secured debt and therefore has higher priority than any unsecured debt. In the event of default, unsecured debtholders’ claims rank below (i.e., get paid after) those of secured creditors under what's known as the priority of claims. First lien debt or loan refers to a pledge "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 96,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "The yield spread over an interpolated sovereign bond is best described as a(n):",
+    "options": {
+      "A": "I-spread.",
+      "B": "G-spread.",
+      "C": ""
+    },
+    "answer": "B",
+    "source_solution_page": 96,
+    "source_solution_number": 96,
+    "solution_preview": "Solution -96- A. Incorrect because the yield spread of a specific bond over the standard swap rate in that currency of the same tenor is known as the |- spread. B. Correct because the yield spread in basis points over an actual or interpolated government bond is known as the G-spread. The spread over a government bond "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 97,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a securitization, time tranching most likely refers to differences in:",
+    "options": {
+      "A": "default risk.",
+      "B": "expected maturities.",
+      "C": "underlying collateral."
+    },
+    "answer": "B",
+    "source_solution_page": 97,
+    "source_solution_number": 97,
+    "solution_preview": "Solution -97- A. Incorrect because this relates to credit tranching, not time tranching. In credit tranching, there is more than one bond class or tranche, and the share classes differ as to how they will share losses resulting from defaults of the borrowers whose loans are in the collateral. B. Correct because the cre"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 98,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a floating-rate note, the specified yield spread over the reference rate best defines the:",
+    "options": {
+      "A": "coupon",
+      "B": "quoted margin.",
+      "C": "required margin."
+    },
+    "answer": "B",
+    "source_solution_page": 98,
+    "source_solution_number": 98,
+    "solution_preview": "Solution -98- A. Incorrect because a specified yield spread is added to, or subtracted from, the reference rate which results in the coupon. For example, the floater might reset its interest rate quarterly at three-month Libor plus 0.50%. This is not the quoted margin, it is the reference rate plus the quoted margin. B"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 99,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor holds a bond with the following characteristics: Yield to maturity 9% Modified duration 7.4 If the duration gap is zero, the investment horizon is closest to:",
+    "options": {
+      "A": "6.8 years.",
+      "B": "7.4 years.",
+      "C": "8.1 years."
+    },
+    "answer": "C",
+    "source_solution_page": 99,
+    "source_solution_number": 99,
+    "solution_preview": "Solution -99- A. Incorrect because the candidate calculates the Macaulay duration incorrectly: MacDur # 7.4 / (1 + 9%) = 6.8. Because the duration gap is equal to the bond's Macaulay duration minus the investment horizon the investment horizon is incorrectly stated as 6.8 years. B. Incorrect because the candidate confu"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 100,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, when the market interest rate falls below a bond's coupon rate, potential price appreciation is most limited for a:",
+    "options": {
+      "A": "putable bond.",
+      "B": "callable bond.",
+      "C": "option-free bond."
+    },
+    "answer": "B",
+    "source_solution_page": 100,
+    "source_solution_number": 100,
+    "solution_preview": "Solution -100- A. Incorrect because if interest rates are low compared with the coupon rate, the value of the put option is low and the impact of a change in the benchmark yield on the [putable] bond's price is very similar to the impact on the price of a non-putable bond, e.g., not limited. Furthermore, a rational inv"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 101,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Callable bonds exhibit:",
+    "options": {
+      "A": "positive convexity only.",
+      "B": "negative convexity only.",
+      "C": "either positive or negative convexity."
+    },
+    "answer": "C",
+    "source_solution_page": 101,
+    "source_solution_number": 101,
+    "solution_preview": "Solution -101- A. Incorrect because when the benchmark yield is high and the value of the embedded call option is low, the callable and the non-callable bonds experience very similar effects from interest rate changes. They both have positive convexity. But as the benchmark yield is reduced, the curves diverge. At some"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 102,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investors sells a fixed-rate bond originally purchased at a discount. The resulting capital gain or loss should be measured by comparing the bond's selling price with its:",
+    "options": {
+      "A": "par value.",
+      "B": "carrying value.",
+      "C": "purchase price."
+    },
+    "answer": "B",
+    "source_solution_page": 102,
+    "source_solution_number": 102,
+    "solution_preview": "Solution -102- A. Incorrect because capital gains and losses are measured from the carrying value of the bond and not from the purchase price or par value. B. Correct because capital gains arise if a bond is sold at a price above its constant-yield price trajectory and capital losses occur if a bond is sold at a price "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 103,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor gathers the following information about an investment in a bond with a 10-year tenor: Purchase price 95.27 Sale price 102.06 Sum of reinvested coupon payments 24.28 If the holding period was seven years, the horizon yield is closest to:",
+    "options": {
+      "A": "2.29%.",
+      "B": "2.86%.",
+      "C": "4.11%."
+    },
+    "answer": "C",
+    "source_solution_page": 103,
+    "source_solution_number": 103,
+    "solution_preview": "Solution -103- A. Incorrect because the sale and purchase price are accidentally swapped in the formula: 102.06 = (95.27 + 24.28) / (1 + \"7 => = 0.022853 = 2.29%. Calculator solution: N = 7; PV =—102.06; FV = 95.27 + 24 28; CPT I/Y = 2.29%. B. Incorrect because holding period and tenor of bond are accidentally swapped "
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 104,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A commercial paper has the following characteristics: Redemption value $5,000,000 Interest earned $140,500 Days to maturity For a 365-day year, the discount rate is closest to:",
+    "options": {
+      "A": "6.2%.",
+      "B": "6.4%.",
+      "C": "6.6%."
+    },
+    "answer": "B",
+    "source_solution_page": 104,
+    "source_solution_number": 104,
+    "solution_preview": "Solution -104- A. Incorrect because candidates confuse the redemption value with the present value and thereby add the interest earned to the redemption value as part of the calculation. DR # (365/160) x (140,500/(5,000,000 + 140,500)) = 0.0624 = 6.2%. B. Correct because the discount rate, DR = (Year/Days) x ((FV — PV)"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 105,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "Two par bonds have the same duration but different convexity. All else being equal, if yields to maturity increase by 10 basis points, it is most likely that.",
+    "options": {
+      "A": "the more convex bond underperforms the less convex bond.",
+      "B": "both bond prices decrease by the same amount.",
+      "C": "the more convex bond outperforms the less convex bond."
+    },
+    "answer": "C",
+    "source_solution_page": 105,
+    "source_solution_number": 105,
+    "solution_preview": "Solution -105- A. Incorrect because the two bonds are assumed to have the same price, yield-to-maturity, and modified duration. The benefit of greater convexity occurs when their yields-to-maturity change. For the same decrease in yield-to-maturity, the more convex bond appreciates more in price. And for the same incre"
+  },
+  {
+    "source_subject": "固定收益",
+    "source_number": 106,
+    "subject": "Fixed Income",
+    "concept": "Fixed Income Imported Bank",
+    "difficulty": "Medium",
+    "content": "A bond has the following characteristics: Time to maturity 3 years Coupon rate 12% Payment period Semiannual For a yield to maturity of 4%, the price of the bond per 100 of par value is closest to:",
+    "options": {
+      "A": "122.20.",
+      "B": "122.41.",
+      "C": "122.53."
+    },
+    "answer": "B",
+    "source_solution_page": 106,
+    "source_solution_number": 106,
+    "solution_preview": "Solution -106- A. Incorrect because both the coupon payment and discount rate used are annual: PV = 12 12 12 +100 (1+0.04)* = (1+0.04)2 + (1+0.04)% = 122.2007 ¥ 122.20 B. Correct because PV = 6 [3 6 6 [3 6+100 (1+0.02)* * (140.02) + (1+0.02)% + (1+0.02)4 t (140.02) 5 + (1+0.02)¢ = 122.4057 ¥ 122.41 C. Incorrect because"
+  }
+]

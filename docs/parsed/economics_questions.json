@@ -1,0 +1,580 @@
+[
+  {
+    "source_subject": "经济学",
+    "source_number": 3,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following economic policies is most likely directed toward influencing the quantity of credit in an economy?",
+    "options": {
+      "A": "Fiscal policy only.",
+      "B": "Monetary policy only.",
+      "C": "Both fiscal policy and monetary policy."
+    },
+    "answer": "B",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because fiscal policy refers to the government's decisions about taxation and spending and it is not directly related to the quantity of credit in an economy. B. Correct because monetary policy refers to central bank activities that are directed toward influencing the quantity of money and cre"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 4,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information: USD/AUD spot rate 0.8027 AUD 1-year interest rate 3.30% USD 1-year interest rate 2.42% USD/AUD is the amount of USD per 1 AUD. The USD/AUD 1-year forward rate is closest to:",
+    "options": {
+      "A": "0.7959.",
+      "B": "0.8096.",
+      "C": "0.8292."
+    },
+    "answer": "A",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Correct because Fy = Spy ((1+i)/(1+i4)). Substituting the values, Fy = 0.8027 x ((1+0.0242)/(1+0.033)) = 0.7959. B. Incorrect because it uses the incorrect formula Fy = Sy ((1+5)/(1+i7)). Substituting the values, Fy = 0.8027 x ((1+0.033)/(1+0.0242)) = 0.8096. C. Incorrect because it uses the incorrect f"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 6,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following economic conditions for a country best supports a well-functioning currency board exchange rate system?",
+    "options": {
+      "A": "Flexible domestic prices and wages.",
+      "B": "Rapid growth in supply of the global reserve asset.",
+      "C": "Large non-traded sectors of the domestic economy."
+    },
+    "answer": "A",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Correct because a currency board system works best if domestic prices and wages are very flexible. B. Incorrect because a currency board system works best when the global supply of the reserve asset grows at a slow, steady rate consistent with long-run real growth with stable prices. C. Incorrect becaus"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 8,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Independence, credibility, and transparency are most likely:",
+    "options": {
+      "A": "key objectives of fiscal policy.",
+      "B": "properties of the monetary transmission mechanism.",
+      "C": "qualities that determine the success of an inflation-targeting central bank."
+    },
+    "answer": "C",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because these are qualities of a central bank. A primary aim for fiscal policy is to help manage the economy through its influence on aggregate national output, that is, real GDP. B. Incorrect because these are qualities of a successful inflation-targeting central bank. The monetary transmissi"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 9,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to geopolitics, setting standards for the size and shape of containers used for shipping is most likely an example of:",
+    "options": {
+      "A": "regulatory cooperation.",
+      "B": "process standardization.",
+      "C": "operational synchronization."
+    },
+    "answer": "C",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Incorrect because regulatory cooperation includes setting up regulatory bodies such as Basel Committee on Banking Supervision (BCBS) rather than setting standards for container size and shape. B. Incorrect because process standardization includes establishing processes like Society for Worldwide Interba"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 11,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The inflation target of an effective central bank is most likely.",
+    "options": {
+      "A": "equal to zero to avoid the risk of deflation.",
+      "B": "sufficiently below zero to maintain high credibility.",
+      "C": "low enough to ensure a significant degree of price stability."
+    },
+    "answer": "C",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Incorrect because an inflation-targeting framework normally has a clear, symmetric and forward-looking medium- term inflation target, sufficiently above 0 percent to avoid the risk of deflation but low enough to ensure a significant degree of price stability B. Incorrect because an inflation-targeting "
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 13,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Cyber threats most likely fall into the category of",
+    "options": {
+      "A": "event risk.",
+      "B": "thematic risk.",
+      "C": "exogenous risk."
+    },
+    "answer": "B",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because event risk evolves around set dates, such as elections, new legislation, or other date-driven milestones, such as holidays or political anniversaries, known in advance, whilst thematic risks are known risks that evolve and expand over a period of time and cyber threats are an example "
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 14,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Fiat money:",
+    "options": {
+      "A": "is not currently used in any major economy.",
+      "B": "can be exchanged for a precious metal at the country's central bank.",
+      "C": "derives its value via government decree and because people accept it for payment."
+    },
+    "answer": "C",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because money in all major economies today is not convertible by law into anything else, but it is, in law, legal tender. Money that is not convertible into any other commodity is known as fiat money. B. Incorrect because money that is not convertible into any other commodity is known as fiat"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 15,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "An objective of fiscal policy is to:",
+    "options": {
+      "A": "supervise the banking system.",
+      "B": "influence the quantity of credit in an economy.",
+      "C": "distribute income among different segments of the population."
+    },
+    "answer": "C",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because monetary policy, not fiscal policy, refers to central bank activities such as supervising the banking system. B. Incorrect because monetary policy refers to central bank activities that are directed toward influencing the quantity of money and credit in an economy. By contrast, fiscal"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 16,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A decrease in taxes and an increase in interest rates most likely reflect",
+    "options": {
+      "A": "easy fiscal policy and tight monetary policy.",
+      "B": "tight fiscal policy and easy monetary policy.",
+      "C": "tight fiscal policy and tight monetary policy."
+    },
+    "answer": "A",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Correct because decreasing taxes reflects easy fiscal policy. If taxes are cut the expansionary fiscal policy will lead to a rise in aggregate output. Increasing interest rates reflects tight monetary policy. If this is accompanied by a reduction in money supply to offset the fiscal expansion, then int"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 17,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to conventional monetary policy, combating inflation is most likely:",
+    "options": {
+      "A": "less difficult than combating deflation.",
+      "B": "equally difficult as combating deflation.",
+      "C": "more difficult than combating deflation."
+    },
+    "answer": "A",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Correct because deflation is more difficult for conventional monetary policy to deal with than inflation. This is because once the monetary authority has cut nominal interest rates to zero to stimulate the economy, it cannot cut them any further. B. Incorrect because deflation is more difficult for con"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 18,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to the foreign exchange market, an arbitrage relationship involving countries' relative interest rates serves as the basis for:",
+    "options": {
+      "A": "real exchange rates.",
+      "B": "forward exchange rates.",
+      "C": "nominal exchange rates."
+    },
+    "answer": "B",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because real exchange rates are indexes often constructed by economists and other market analysts to assess changes in the relative purchasing power of one currency compared with another, and are therefore not based on an arbitrage relationship. B. Correct because forward exchange rates are b"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 19,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following would most likely lead to an increase in globalization? A decrease in:",
+    "options": {
+      "A": "soft power.",
+      "B": "nationalism.",
+      "C": "standardization."
+    },
+    "answer": "B",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because soft power has a positive effect on globalization. Soft power is a means of influencing another country's decisions without force or coercion. Soft power can be built over time through such actions as cultural programs, advertisement, travel grants, and university exchange. And global"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 20,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following organizations was founded with the goal of assisting in the reconstruction of the international payment system?",
+    "options": {
+      "A": "The World Trade Organization.",
+      "B": "The International Monetary Fund.",
+      "C": "The International Bank for Reconstruction and Development."
+    },
+    "answer": "B",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Incorrect because WTO provides the legal and institutional foundation of the multinational trading system. It is the only international organization that regulates cross-border trade relationships among nations on a global scale. B. Correct because IMF was founded with the goal to stabilize exchange ra"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 30,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under monopolistic competition, a firm's supply curve is represented by:",
+    "options": {
+      "A": "average cost.",
+      "B": "marginal cost.",
+      "C": "neither average cost nor marginal cost"
+    },
+    "answer": "C",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because in perfect competition, the firm's supply schedule is represented by the marginal cost schedule. In monopolistic competition, there is no well-defined supply function. The information used to determine the appropriate level of output is based on the intersection of MC and MR. However,"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 31,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "During the slowdown phase of the business cycle:",
+    "options": {
+      "A": "inflation decelerates.",
+      "B": "business halts new orders.",
+      "C": "business slows its rate of hiring."
+    },
+    "answer": "C",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because in the slowdown phase inflation further accelerates [not decelerates]. B. Incorrect because in the slowdown phase companies continue to place new orders as they operate at or near capacity. C. Correct because in the slowdown phase business continue hiring but at a slower rate. The une"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 33,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following monetary policy actions is most likely considered expansionary? The central bank.",
+    "options": {
+      "A": "acts as the lender in a repurchase agreement.",
+      "B": "sells government bonds to commercial banks.",
+      "C": "raises reserve requirements of commercial banks."
+    },
+    "answer": "A",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Correct because if the central bank wishes to increase the supply of money, it might buy bonds (usually government bonds) from the banks, with an agreement to sell them back at some time in the future. This transaction is known as a repurchase agreement. The lender in a repurchase agreement is the part"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 34,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Dollarization is best described as an exchange rate regime whereby a country:",
+    "options": {
+      "A": "uses the currency of another nation as its medium of exchange.",
+      "B": "participates in a monetary union whose members share the same legal tender.",
+      "C": "makes a commitment to exchange domestic currency for a specified foreign currency at a fixed exchange rate."
+    },
+    "answer": "A",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Correct because in case of dollarization the country uses the currency of another nation as its medium of exchange and unit of account. B. Incorrect because the IMF identifies two types of arrangements in which a country does not have its own legal tender. In the first, known as dollarization, the coun"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 35,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following fiscal policy actions is most likely contractionary?",
+    "options": {
+      "A": "Increasing taxes and decreasing spending",
+      "B": "Decreasing taxes and increasing spending",
+      "C": "Decreasing taxes and decreasing spending"
+    },
+    "answer": "A",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Correct because increasing taxes and decreasing spending are indicative of a contractionary fiscal policy. When an economy has full employment and wages and prices are rising too fast—then government spending may be reduced and taxes raised (contractionary fiscal policy). B. Incorrect because decreasin"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 36,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "A fiscal policy tool that can immediately influence spending is most likely.",
+    "options": {
+      "A": "indirect taxes.",
+      "B": "exchange rate targeting.",
+      "C": "capital expenditure plans."
+    },
+    "answer": "A",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Correct because indirect taxes can be adjusted almost immediately after they are announced and can influence spending behaviour instantly and generate revenue for the government at little or no cost to the government. B. Incorrect because exchange rate targeting is a monetary policy tool, not a fiscal "
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 37,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a lagging economic indicator?",
+    "options": {
+      "A": "Inventory-sales ratio.",
+      "B": "S&P 500 Stock Index.",
+      "C": "Manufacturers' new orders for consumer goods and materials."
+    },
+    "answer": "A",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Correct because inventories accumulate as sales initially decline and then, once a business adjusts its ordering, become depleted as sales pick up, so this ratio tends to lag the cycle. B. Incorrect because this is a leading economic indicator. Stock prices anticipate economic turning points, both up a"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 38,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "As an economy moves from the gold standard to a system of fiat currency, the role of the central bank most likely:",
+    "options": {
+      "A": "becomes less crucial.",
+      "B": "remains unchanged.",
+      "C": "becomes more crucial."
+    },
+    "answer": "C",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because once an economy has moved to a system of fiat money, the role of the supplier of that money (the central bank) becomes even more crucial because they could, for example, expand the supply of this money indefinitely should they wish to do so. Central banks therefore play a crucial role"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 39,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a coincident indicator of economic activity?",
+    "options": {
+      "A": "Average duration of unemployment.",
+      "B": "Average weekly hours, manufacturing.",
+      "C": "Employees on non-agricultural payrolls."
+    },
+    "answer": "C",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because businesses wait until downturns look genuine to lay off, and wait until recoveries look secure to rehire, this measure is important because it lags the cycle on both the way down and the way up. Thus, average duration of unemployment is a lagging economic indicator. B. Incorrect becau"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 40,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following foreign exchange rate information: CAD/USD JPY/USD Beginning of period 1.3216 105.42 1.2944 104.74 CAD/USD is the amount of CAD per 1 USD. JPYIUSD is the amount of JPY per 1 USD. The percentage change in the JPY/CAD cross-rate for the period is closest to:",
+    "options": {
+      "A": "-2.7%.",
+      "B": "1.4%.",
+      "C": "2.8%."
+    },
+    "answer": "B",
+    "source_solution_page": 40,
+    "source_solution_number": 40,
+    "solution_preview": "Solution -40- A. Incorrect because the CAD/USD exchange rate was not inverted, as required in the correct calculation: Beginning of period JPY/CAD rate = 1.3216 x 105.42 = 139.32 End of period JPY/CAD exchange rate = 1.2944 x 104.74 = 135.58 Therefore the percentage change in JPY/CAD was calculated incorrectly as 135.5"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 41,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about spot rates: USD/GBP 1.2604 Beginning of period USD/EUR 1.1786 USD/GBP is the amount of USD per 1 GBP. USD/EUR is the amount of USD per 1 EUR. The spot EUR/GBP cross rate is closest to:",
+    "options": {
+      "A": "0.9351.",
+      "B": "1.0694.",
+      "C": "1.4855."
+    },
+    "answer": "B",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Incorrect because sometimes it is necessary to invert one of the quotes in order to get the intermediary currency to cancel out in the equation to get the cross-rate. The formula for the EUR/GBP cross rate is USD/GBP x (USD/EUR)-' = USD/GBP x EUR/USD. This answer inverts the wrong exchange rate and rev"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 44,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "An argument against free trade is that:",
+    "options": {
+      "A": "it has the potential to lead to greater income inequality.",
+      "B": "it increases average production costs in goods and services.",
+      "C": "it discourages foreign research and development in an economy"
+    },
+    "answer": "A",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Correct because opponents of free trade point to the potential for greater income inequality and the loss of jobs in developed countries as a result of import competition. B. Incorrect because firms benefit from greater economies of scale. Hence, scale economies allow firms to benefit from the larger m"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 46,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Price levels increase by 2% in the US and by 6% in the Eurozone. If the nominal spot exchange rate of the USD/EUR (amount of US dollars per 1 euro) decreases by 4%, the absolute change in the real exchange rate is closest to:",
+    "options": {
+      "A": "0%.",
+      "B": "4%.",
+      "C": "8%."
+    },
+    "answer": "A",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Correct because the change in the real exchange rate is if == (1200) 7) _,, Sa /f (13 ) 1+6% a (1— 4%) x (B2)- 1% 0%. Thus, the change in the real exchange rate is approximately zero percent. The rough calculation is: -4% + 6% — 2% = 0%. B. Incorrect because the price increase in the U.S. is assumed to"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 47,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following market structures has high barriers to entry?",
+    "options": {
+      "A": "An oligopoly.",
+      "B": "Perfect competition.",
+      "C": "Monopolistic competition."
+    },
+    "answer": "A",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Correct because the characteristics of oligopoly markets include: entry into the market is difficult, with fairly high costs and significant barriers to competition. B. Incorrect because perfect competition has very low barriers to entry. C. Incorrect because monopolistic competition has low barriers t"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 48,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to trading blocs, a common market most likely incorporates all aspects of a(n):",
+    "options": {
+      "A": "customs union.",
+      "B": "monetary union.",
+      "C": "economic union."
+    },
+    "answer": "A",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Correct because the common market is the next level of economic integration that incorporates all aspects of the customs union and extends it by allowing free movement of factors of production among members. B. Incorrect because the common market is the customs union plus the free movement of factors o"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 49,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, in an efficient market a forward exchange rate will decrease as a result of an increase in the:",
+    "options": {
+      "A": "spot exchange rate.",
+      "B": "foreign risk-free interest rate.",
+      "C": "domestic risk-free interest rate."
+    },
+    "answer": "C",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because the forward exchange rate will increase, rather than decrease, as a result of an increase in the spot exchange rate. B. Incorrect because the forward exchange rate will increase, rather than decrease, as a result of an increase in the foreign risk-free interest rate. C. Correct becaus"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 60,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a limitation of monetary policy?",
+    "options": {
+      "A": "The presence of automatic stabilizers in the economy.",
+      "B": "The ineffectiveness of interest rate adjustments in deflationary environments.",
+      "C": "The uneven distribution of income and wealth among different segments of the population."
+    },
+    "answer": "B",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because this is not a limitation of monetary policy. Automatic stabilizers are features which reduce output fluctuations in the economy and impact fiscal policy. B. Correct because this is a limitation of monetary policy. The limitations of monetary policy include problems in the transmission"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 61,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "The main objective of the World Bank Group is to:",
+    "options": {
+      "A": "support exchange rate stability and an open system of international payments.",
+      "B": "provide the legal and institutional foundation of the multinational trading system.",
+      "C": "help developing countries fight poverty and enhance environmentally sound economic growth."
+    },
+    "answer": "C",
+    "source_solution_page": 62,
+    "source_solution_number": 61,
+    "solution_preview": "Solution -61- A. Incorrect because expansionary [fiscal] policy could take one or more of the following forms: ... Cuts in sales (indirect) taxes to lower prices which raises real incomes with the objective of raising consumer demand. Thus, an increase in sales taxes would be contractionary, not expansionary. B. Incorr"
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 68,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in $millions) about a firm operating in a perfectly competitive market: Total variable costs 700 Total fixed costs If the firm's total revenue is $1,000 million, the firm should:",
+    "options": {
+      "A": "stay in the market in both the short run and long run.",
+      "B": "stay in the market in the short run and exit the market in the long run.",
+      "C": "shutdown production in the short run and exit the market in the long run."
+    },
+    "answer": "B",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Incorrect because TR > TVC but < TC. As such the firm will stay in the market in the short run and exit the market in the long run. B. Correct because when TR total revenue is enough to cover TVC (total variable costs) but not all of TFC total fixed costs, the firm can continue to produce in the short "
+  },
+  {
+    "source_subject": "经济学",
+    "source_number": 69,
+    "subject": "Economics",
+    "concept": "Economics Imported Bank",
+    "difficulty": "Medium",
+    "content": "To be effective in targeting inflation a central bank is least likely to need:",
+    "options": {
+      "A": "government oversight.",
+      "B": "transparency of decisions.",
+      "C": "credibility with market participants."
+    },
+    "answer": "A",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Correct because an inflation-targeting framework normally has the following set of features — An independent and credible central bank. B. Incorrect because by explaining their views on the economy and by being transparent in decision making, the independent, inflation-targeting central banks seek to g"
+  }
+]

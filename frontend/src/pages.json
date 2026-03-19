@@ -1,0 +1,28 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "CFA 修行路"
+      }
+    },
+    {
+      "path": "pages/quiz/index",
+      "style": {
+        "navigationBarTitleText": "副本挑战"
+      }
+    },
+    {
+      "path": "pages/explain/index",
+      "style": {
+        "navigationBarTitleText": "导师复盘"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "CFA 修行路",
+    "navigationBarBackgroundColor": "#04112A",
+    "backgroundColor": "#F4F6FA"
+  }
+}

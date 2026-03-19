@@ -1,0 +1,16 @@
+{
+  "name": "CFA AI 学习助手",
+  "appid": "__UNI__CFA_LEARNER",
+  "description": "CFA AI 智能学习助手小程序 MVP",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "h5": {
+    "title": "CFA AI 学习助手"
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    }
+  }
+}

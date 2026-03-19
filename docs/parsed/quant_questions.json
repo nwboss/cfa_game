@@ -1,0 +1,784 @@
+[
+  {
+    "source_subject": "数量分析",
+    "source_number": 1,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following factors is not used in the calculation of a confidence interval?",
+    "options": {
+      "A": "Point estimate.",
+      "B": "Sampling error.",
+      "C": "Reliability factor."
+    },
+    "answer": "B",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Incorrect because a point estimate is used to calculate a confidence interval; Point estimate + Reliability factor x Standard error = confidence interval. B. Correct because a confidence interval for a parameter is calculated as: Point estimate + Reliability factor x Standard error, where standard error"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 3,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor purchases a stock for $100. Immediately after receiving a dividend of $7, the investor sells the stock for $107. The holding period return of the investment is closest to:",
+    "options": {
+      "A": "0%.",
+      "B": "7%.",
+      "C": "14%."
+    },
+    "answer": "C",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because it incorrectly subtracts the dividend instead of adding it, and thus calculates HPR = ($107 — $100 — $7)/$100 = $0/$100 = 0%. The same result is obtained if the holding period return is calculated as R = ($100 — $107 + $7)/$107 = $0/$107 = 0%. B. Incorrect because it omits the dividend"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 4,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a sample of 50 observations, in which of the following situations is a nonparametric test least likely to be appropriate? The data:",
+    "options": {
+      "A": "contain outliers.",
+      "B": "are given in ranks.",
+      "C": "come from a population with a log normal distribution."
+    },
+    "answer": "C",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Incorrect because we primarily use nonparametric procedures in four situations: (1) when the data we use do not meet distributional assumptions, (2) when there are outliers, (3) when the data are given in ranks or use an ordinal scale, or (4) when the hypotheses we are addressing do not concern a parame"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 6,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An asset earns 13.1% over a 16-month period. The asset's annualized compound rate of return is closest to:",
+    "options": {
+      "A": "9.3%.",
+      "B": "9.7%.",
+      "C": "9.8%."
+    },
+    "answer": "B",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Incorrect because it is the compound rate of return per month times 12; [(1 + 0.13100)(\"16) — 1] x 12 = 0.0077236 x 12 = 0.09268 = 9.3%. This is also the geometric mean return per month times 12. B. Correct because a general equation to annualize returns is given, where c is the number of periods in a y"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 8,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company estimates its revenue will be 50% higher than today in four years' time. The compound annual growth rate is closest to:",
+    "options": {
+      "A": "10.7%.",
+      "B": "11.8%.",
+      "C": "12.5%."
+    },
+    "answer": "A",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Correct because a growth rate (g) is calculated as g = (FVPv)\"N —1, where FV is the future value, PV is the present value and N is the number of periods. Here, g = (1.5/1)\"# — 1 = 0.10668 = 10.7%. B. Incorrect because it is calculated as In(1 + 0.5/4) —1=1In(1.125)-1=0.11778 = 11.8%. C. Incorrect becaus"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 9,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor purchased a stock for $450 and then sold the stock immediately after receiving a dividend of $2. If the holding period return is a loss of 10.2%, the investor sold the stock at a price closest to:",
+    "options": {
+      "A": "$402.",
+      "B": "$404.",
+      "C": "$406."
+    },
+    "answer": "A",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Correct because a holding period return is the return earned from holding an asset for a single specified period of time. __. This return can be generalized and shown as a mathematical expression in which P is the price and / is the income: R = [(P; — Py) + 41J/P,. The subscript indicates the time of th"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 10,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor considers the following certificates of deposit (CDs) available for purchase at face value: CD Interest Rate 2.2% 3.3% 4.4% If each CD has the same maturity and default risk, the opportunity cost of investing in CD 1 is closest to:",
+    "options": {
+      "A": "0.0%.",
+      "B": "1.1%.",
+      "C": "2.2%."
+    },
+    "answer": "C",
+    "source_solution_page": 10,
+    "source_solution_number": 10,
+    "solution_preview": "Solution -10- A. Incorrect because the investor is foregoing higher rates of return by investing in the security with the lowest return. B. Incorrect because 1.1% is not the most the investor is foregoing; however, it is the difference if incorrectly using the average return of the three securities. C. Correct because "
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 11,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements is most accurate with respect to the widespread adoption of algorithmic trading in financial markets?",
+    "options": {
+      "A": "The need for low-latency networks has grown.",
+      "B": "Markets have become less fragmented in terms of trading venues.",
+      "C": "Average trade size has increased as algorithmic trading is used to execute large institutional orders."
+    },
+    "answer": "A",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Correct because algorithmic trading requires access to low-latency networks, and with the wide-spread adoption of algorithmic trading, the need for low-latency networks has grown. Low-latency systems—systems that operate on networks that communicate high volumes of data with minimal delay (latency)—are"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 13,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investment pays $1,000 annually for five years, with the first payment occurring three years from today. If the discount rate is 6% compounded annually, the present value of the investment today is closest to:",
+    "options": {
+      "A": "$3,537.",
+      "B": "$3,749.",
+      "C": "$4,212."
+    },
+    "answer": "B",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because it recognizes the investment as a delayed annuity, but it wrongly assumes that the first annuity payment for an ordinary annuity starts immediately instead of one period away. Thus, it computes the present value of an ordinary annuity at t = 3 as PV3 = A[1 — 1/(1 + n™ /r=$1,000 x [1 —"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 14,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely an advantage of traditional financial advisers over fully automated digital wealth managers?",
+    "options": {
+      "A": "Lower account minimums.",
+      "B": "Dividend reinvestment options.",
+      "C": "Solutions that better address the needs of complex portfolios."
+    },
+    "answer": "C",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because robo-advisers typically have low fees and low account minimums, implementing their recommendations with low-cost, diversified index mutual funds or exchange-traded funds (ETFs). Fully automated digital wealth managers are one type of service in the robo-advice sector. The fully automa"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 15,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "To test whether a population's mean, μ, is greater than zero, the alternative hypothesis should be formulated as:",
+    "options": {
+      "A": "μ≤0.",
+      "B": "μ≥0.",
+      "C": "μ>0."
+    },
+    "answer": "C",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because p <= 0 is the null and not the alternative hypothesis in this test. We state the null and alternative hypotheses such that they account for all possible values of the parameter. Since the alternative hypothesis is formulated using the “suspected” condition p > 0, the null hypothesis s"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 16,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "A test of independence is based on the data in a contingency table with 5 rows and 4 columns. Using a nonparametric test statistic that is chi-square distributed, the number of degrees of freedom is:",
+    "options": {
+      "A": "7.",
+      "B": "12.",
+      "C": "20."
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because this is the result if the candidate uses r+ c—2 =5 +4 —-2 =7, instead of the correct (r— 1)(c — 1). The incorrect formula is similar to the degrees of freedom for a test of the difference in means, which is n; + np—2. B. Correct because for a contingency table we can perform a test of"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 17,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a parametric test of the correlation between two variables with a sample size of 51 and sample correlation of 0.6, the t-statistic is closest to:",
+    "options": {
+      "A": "0.07.",
+      "B": "5.25.",
+      "C": "6.64."
+    },
+    "answer": "B",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because this is the result if the positions of (1 — r2) and (n — 2) are swapped, i.e. the formula used is nN —r2) 1 ¥(n—2) = (0.6)V(1— 0.36) / ¥(51 — 2) = (0.6)(0.8)/7 = 0.06857 = 0.07. B. Correct because for a Parametric Test of a Correlation if the two variables are normally distributed, we"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 18,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a unimodal return distribution is negatively skewed, which of the following most likely has the highest value?",
+    "options": {
+      "A": "Mean",
+      "B": "Mode",
+      "C": "Median"
+    },
+    "answer": "B",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because the mode, not the mean, is the measure with the highest value for a continuous negatively skewed unimodal distribution. B. Correct because for the continuous negatively skewed unimodal distribution, the mean is less than the median, which is less than the mode. Therefore, the mode has"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 19,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "A portfolio manager will invest $100,000 and is presented with the following information about three portfolios with normally distributed returns: Expected Annual Return Standard Deviation of Returns Portfolio 23% Portfolio 12% Portfolio 15% If the manager wants to withdraw $5,000 in one year without invading initial capital, the safety-first optimal portfolio is:",
+    "options": {
+      "A": "Portfolio 1.",
+      "B": "Portfolio 2.",
+      "C": "Portfolio 3."
+    },
+    "answer": "C",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because Portfolio 1 has the highest expected return and the highest difference between expected return and standard deviation, but not the highest safety-first ratio. B. Incorrect because Portfolio 2 has the lowest standard deviation of returns, but not the highest safety-first ratio. Portfol"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 20,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following best describes when a transformation of the data may be needed to enable the use of a simple linear regression model? When the:",
+    "options": {
+      "A": "dependent variable is non-normally distributed.",
+      "B": "pairs of the dependent and independent variables are uncorrelated with one another.",
+      "C": "relationship between the independent variable and the dependent variable is non-linear."
+    },
+    "answer": "C",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Incorrect because the assumption of normality requires that the residuals be normally distributed. This does not mean that the dependent and independent variables must be normally distributed. B. Incorrect because for simple linear regression we assume that the observations (Y and X pairs) are uncorrel"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 26,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor records the following information and transactions for a stock: Year Share at Beginning of Year Cash Flow at Beginning of Year $100 $100 used to purchase one share $100 $9 received in dividends and not reinvested $100 $100 received from selling one share The investor's money-weighted rate of return is closest to:",
+    "options": {
+      "A": "4.4%.",
+      "B": "4.5%.",
+      "C": "4.6%."
+    },
+    "answer": "C",
+    "source_solution_page": 26,
+    "source_solution_number": 26,
+    "solution_preview": "Solution -26- A. Incorrect because it is the money-weighted return when the dividend is reinvested. Calculator solution: CFO = -100, CF1=0, CF2 = 109, compute IRR = 4.403% = 4.4%. The answer is also the geometric mean return; [(1 + 0.09)(1 + 0.00)]°5 — 1 = 0.04403 = 4 4%. B. Incorrect because it is the arithmetic mean "
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 30,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following visualizations is most appropriate for interpreting the correlation between two variables?",
+    "options": {
+      "A": "Tree-map.",
+      "B": "Scatter plot.",
+      "C": "Clustered bar chart."
+    },
+    "answer": "B",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because a tree-map is useful for displaying a frequency distribution, not correlation. In addition to bar charts and grouped bar charts, another graphical tool for displaying categorical data is a tree-map._ It consists of a set of colored rectangles to represent distinct groups, and the area"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 31,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor has three options for receiving payments from an investment: ·Option 1:a single payment of $136,000 today, ·Option 2:30 annual payments of $12,000,beginning one year from today, ·Option 3:20 annual payments of $13,000,beginning today. If the annual discount rate is 8%, the option with the highest present value is:",
+    "options": {
+      "A": "Option 1.",
+      "B": "Option 2.",
+      "C": "Option 3."
+    },
+    "answer": "C",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because Option 3 (annuity due with 20 payments of $13,000 each) has the highest present value of $137,847. The PV of Option 1 is $136,000. If a candidate incorrectly calculated the present value of Option 3 as an ordinary annuity, the lump sum of $136,000 would have the highest present value."
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 33,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, when compared to non-probability sampling, probability sampling most likely yields:",
+    "options": {
+      "A": "a less representative sample.",
+      "B": "an equally representative sample.",
+      "C": "a more representative sample."
+    },
+    "answer": "C",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Incorrect because probability sampling gives every member of the population an equal chance of being selected. Hence it can create a sample that is representative of the population. In contrast, non-probability sampling depends on factors other than probability considerations, such as a sampler's judgm"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 34,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst examines 30 paired monthly returns for two stock indexes. To determine if the mean difference of the returns is zero, the number of degrees of freedom of the t-test is.",
+    "options": {
+      "A": "28.",
+      "B": "29.",
+      "C": "58."
+    },
+    "answer": "B",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Incorrect because the t-statistic for a paired comparisons test has n— 1 degrees of freedom, not n — 2 degrees of freedom, where n is the number of pairs of observations. When n = 30, the number of degrees of freedom is 30-1=29,not30-2=28. B. Correct because the t-statistic for a paired comparisons tes"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 35,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst calculates the following statistics for a sample with 100 observations: Value First quartile Second quartile Third quartile Fourth quartile The interquartile range of the sample is equal to:",
+    "options": {
+      "A": "31.",
+      "B": "82.",
+      "C": "348."
+    },
+    "answer": "B",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Incorrect because it is the difference between the third quartile and the second quartile, Q3 - Q, = 93 - 62 = 31. The interquartile range (IQR) is the difference between the third quartile and the first quartile. B. Correct because the interquartile range (IQR) is the difference between the third quar"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 36,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "The probability of correctly rejecting a null hypothesis is best defined as the:",
+    "options": {
+      "A": "p-value.",
+      "B": "power of the test.",
+      "C": "level of significance."
+    },
+    "answer": "B",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because the p-value is the smallest level of significance at which the null hypothesis can be rejected. B. Correct because the power of a test is the probability of Correct ly rejecting the null—that is, the probability of rejecting the null when it is false. C. Incorrect because the signific"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 37,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor summarizes end-of-year cash outlays and proceeds from a two-year investment in a company's shares below. Year Outlays Proceeds $100 to purchase the --first share $110 to purchase the $10 dividend received from first share (not second share reinvested) $230 received from selling two shares at $115 --per share The annualized time-weighted rate of return of the investment over the two-year period is closest to:",
+    "options": {
+      "A": "9.7%.",
+      "B": "12.0%.",
+      "C": "12.3%."
+    },
+    "answer": "B",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because it is the money-weighted rate of return of the investment. The money-weighted return and its calculation are similar to the internal rate of return. The internal rate of return is the discount rate at which the sum of present values of these cash flows will equal zero. Calculator solu"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 38,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Ranked in ascending order, the 19h observation in a sample of 75 is in the second:",
+    "options": {
+      "A": "decile.",
+      "B": "quintile.",
+      "C": "quartile."
+    },
+    "answer": "B",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because the second decile includes observations that are above the 10 percentile and at or below the 20'™ percentile. The 19 observation is in the second group of ten observations, but it is not in the second decile because there are only 75 observations in the sample. B. Correct because the "
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 39,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a given dataset with different non-negative observations, which of the following will have the largest value?",
+    "options": {
+      "A": "Harmonic mean.",
+      "B": "Arithmetic mean.",
+      "C": "Geometric mean."
+    },
+    "answer": "B",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because for a given dataset with different observations, the harmonic mean has the smallest value among harmonic, geometric, and arithmetic means. Unless all the observations in a dataset have the same value, the harmonic mean is less than the geometric mean, which, in turn, is less than the "
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 41,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "The central limit theorem:",
+    "options": {
+      "A": "requires that the population be approximately normally distributed.",
+      "B": "implies that the sample mean is a consistent estimator of the population mean.",
+      "C": "states that the product of independent random variables is normally distributed."
+    },
+    "answer": "B",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Incorrect because the central limit theorem allows us to make quite precise probability statements about the population mean by using the sample mean, whatever the distribution of the population (so long as it has finite variance), because the sample mean follows an approximate normal distribution for "
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 44,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "The standard error of the estimate in a simple linear regression is best described as:",
+    "options": {
+      "A": "a relative measure off it for the regression.",
+      "B": "the percentage of the variation of the dependent variable that is explained by the independent variable.",
+      "C": "a measure of the distance between the observed values of the dependent variable and those predicted from the estimated regression."
+    },
+    "answer": "C",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Incorrect because unlike the coefficient of determination and the F-statistic, which are relative measures of fit, the standard error of the estimate is an absolute measure of the distance of the observed dependent variable from the regression line. B. Incorrect because it is the coefficient of determi"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 46,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following measures best quantifies the amount of risk per unit of mean return?",
+    "options": {
+      "A": "Sharpe ratio",
+      "B": "Standard deviation",
+      "C": "Coefficient of variation"
+    },
+    "answer": "C",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because the Sharpe ratio is the average return in excess of the risk-free rate divided by the standard deviation of returns. This ratio measures the excess return earned per unit of standard deviation of return. Therefore, the Sharpe ratio does not quantify the amount of risk per unit of mean"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 47,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following returns for seven funds: 12% 7% 5% 4% 8% 3% 3% The second quartile return is:",
+    "options": {
+      "A": "4%.",
+      "B": "5%.",
+      "C": "6%."
+    },
+    "answer": "B",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Incorrect because it confuses the location of the second quartile, which is calculated as L, = (7 + 1) x 50/100 = 4, with the value of the second quartile, which is the return of the 4t fund after placing the funds’ returns in ascending order. 4% also corresponds to the return of the 4! fund (the middl"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 48,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "The correlation coefficient:",
+    "options": {
+      "A": "ranges from 0 to 1.",
+      "B": "is not affected by outliers.",
+      "C": "indicates the strength of the linear relationship between two random variables."
+    },
+    "answer": "C",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because correlation ranges from —1 and +1 for two random variables, X and Y. B. Incorrect because correlation may also be an unreliable measure when outliers are present in one or both of the variables. As we have seen, outliers are small numbers of observations at either extreme (small or la"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 49,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "If the covariance between two positively correlated random variables remains the same but the variance of both variables increases, the correlation between the two variables.",
+    "options": {
+      "A": "decreases.",
+      "B": "stays the same.",
+      "C": "increases."
+    },
+    "answer": "A",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Correct because the correlation between two random variables, R; and R;, is defined as p(R,R)) = Cov(R;,R)/[o(R)o(R))], where Cov denotes the covariance and o the standard deviation. Since the standard deviation of each asset occurs in the denominator of the correlation formula, it is clear that, all e"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 60,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements is most accurate? The money-weighted return:",
+    "options": {
+      "A": "ignores cash withdrawals and additional cash investments.",
+      "B": "measures what the investor actually earned on the funds invested.",
+      "C": "should be used to compare the performance of different investment managers."
+    },
+    "answer": "B",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because the money-weighted return and its calculation are similar to the internal rate of return and the yield to maturity. Just like the internal rate of return, amounts invested are cash outflows from the investor's perspective and amounts returned or withdrawn by the investor, or the money"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 62,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An equally weighted portfolio consists of two securities, each with a standard deviation of 3%. If the two securities' returns are uncorrelated, the portfolio's standard deviation is closest to:",
+    "options": {
+      "A": "0.0%.",
+      "B": "2.1%.",
+      "C": "3.0%."
+    },
+    "answer": "B",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Incorrect because \"uncorrelated” is misinterpreted as having a correlation value of —1 (i.e., perfect negative correlation is used instead of zero) when calculating the portfolio standard deviation; Op = J053)? = (0.5)3(3)% = 2(0.3)(0.5)3)(3)(-1) = +f0 = 0% B. Correct because the portfolio standard dev"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 67,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An annuity makes seven annual payments of $10,000 each, with the first payment occurring five years from today. If the discount rate is 6% per year, the value of the annuity today is closest to:",
+    "options": {
+      "A": "$41,715.",
+      "B": "$44,218.",
+      "C": "$55,824."
+    },
+    "answer": "B",
+    "source_solution_page": 67,
+    "source_solution_number": 67,
+    "solution_preview": "Solution -67- A. Incorrect because it assumes the ordinary annuity starts in Year 5 instead of Year 4. The present value of an ordinary annuity with 7 payments of $10,000 at a 6% discount rate is calculated as follows: PV =A[1 —1/(1 + Mir PV, = $10,000 x [1 —1/(1 + 0.06)7]/0.06 PV, = $55,823.81 Then the PV of the inves"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 68,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to simple linear regression, a residual is best described as the difference between the observed value of a dependent variable and:",
+    "options": {
+      "A": "its mean.",
+      "B": "its estimated value using a fitted regression line based on the sample.",
+      "C": "its expected value based on the true underlying population relationship."
+    },
+    "answer": "B",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Incorrect because we look at the sum of squared deviations of the observations from the mean to capture [the variation of the dependent variable]. Our goal is to understand what explains the variation of Y. The variation of Y'is often referred to as the sum of squares total (SST), or the total sum of s"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 69,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "The time preference of individuals for current instead of future real consumption is captured by the:",
+    "options": {
+      "A": "liquidity premium.",
+      "B": "maturity premium.",
+      "C": "real risk-free interest rate."
+    },
+    "answer": "C",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Incorrect because the liquidity premium compensates investors for the risk of loss relative to an investment’s fair value if the investment needs to be converted to cash quickly. US T-bills, for example, do not bear a liquidity premium because large amounts can be bought and sold without affecting thei"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 81,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a set of return observations, the coefficient of variation is best described as a measure of.",
+    "options": {
+      "A": "risk per unit of mean return.",
+      "B": "mean excess return earned per unit of risk.",
+      "C": "average absolute deviation around the mean return."
+    },
+    "answer": "A",
+    "source_solution_page": 81,
+    "source_solution_number": 81,
+    "solution_preview": "Solution -81- A. Correct because when the observations are returns, the coefficient of variation measures the amount of risk (standard deviation) per unit of mean return. B. Incorrect because it describes the Sharpe ratio, not the coefficient of variation. The Sharpe ratio measures the reward, in terms of mean excess r"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 84,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst runs a simple linear regression to test whether the variation in the demand for corn explains the variation in the supply of wheat. In this model, the supply of wheat is a(n):",
+    "options": {
+      "A": "indicator variable.",
+      "B": "explained variable.",
+      "C": "independent variable."
+    },
+    "answer": "B",
+    "source_solution_page": 84,
+    "source_solution_number": 84,
+    "solution_preview": "Solution -84- A. Incorrect because variation in the supply of wheat is a dependent variable not limited to values of 0 or 1. Suppose we want to examine whether a company's quarterly earnings announcements influence its monthly stock retumns. In this case, we could use an indicator variable, or dummy variable, that take"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 85,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "A return distribution with negative skew and a mean of zero most likely has:",
+    "options": {
+      "A": "frequent small gains and a few extreme losses.",
+      "B": "frequent small losses and a few extreme gains.",
+      "C": "frequent extreme losses and a few small gains."
+    },
+    "answer": "A",
+    "source_solution_page": 85,
+    "source_solution_number": 85,
+    "solution_preview": "Solution -85- A. Correct because a return distribution with negative skew has frequent small gains and a few extreme losses. B. Incorrect because a return distribution with positive skew has frequent small losses and a few extreme gains. A return distribution with negative skew has frequent small gains and a few extrem"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 86,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "If the relationship between the dependent variable and independent variable is linear, the regression residuals when plotted against the independent value should appear to:",
+    "options": {
+      "A": "be linear.",
+      "B": "be random.",
+      "C": "follow a pattern."
+    },
+    "answer": "B",
+    "source_solution_page": 86,
+    "source_solution_number": 86,
+    "solution_preview": "Solution -86- A. Incorrect because when we look at the residuals of a model, what we would like to see is that the residuals are random. The residuals should not exhibit a pattern when plotted against the independent variable. B. Correct because when we look at the residuals of a model, what we would like to see is tha"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 87,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "In which of the following cases is cluster sampling most likely used? When:",
+    "options": {
+      "A": "conducting a market survey.",
+      "B": "auditing financial statements.",
+      "C": "creating a bond portfolio to mirror the performance of a specified index."
+    },
+    "answer": "A",
+    "source_solution_page": 87,
+    "source_solution_number": 87,
+    "solution_preview": "Solution -87- A. Correct because, in cluster sampling, the population is divided into clusters, each of which is essentially a mini- representation of the entire populations. Then certain clusters are chosen as a whole using simple random sampling. Cluster sampling is commonly used for market surveys, and the most popu"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 88,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "Samples are drawn from a population that follows a binomial distribution with a probability of success on a trial of 0.3. According to the central limit theorem, as the sample size increases, the distribution of the sample mean approaches a",
+    "options": {
+      "A": "negatively skewed distribution.",
+      "B": "Symmetric distribution.",
+      "C": "positively skewed distribution."
+    },
+    "answer": "B",
+    "source_solution_page": 88,
+    "source_solution_number": 88,
+    "solution_preview": "Solution -88- A. Incorrect because it is the underlying binomial distribution that exhibits skewness when p # 0.5, not the sampling distribution of the sample mean. Since the sample size is large, the distribution of the sample mean will be approximately normal according to the central limit theorem, and therefore symm"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 89,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "A graphical depiction of a continuous distribution shows the left tail to be longer than the right tail. The distribution is best described as having:",
+    "options": {
+      "A": "negative skewness.",
+      "B": "leptokurtosis.",
+      "C": "Positive skewness."
+    },
+    "answer": "A",
+    "source_solution_page": 89,
+    "source_solution_number": 89,
+    "solution_preview": "Solution -89- A. Correct. A negatively skewed distribution appears as if the left tail has been pulled away from the mean. The average magnitude of negative deviations from the mean is larger than the average magnitude of positive deviations. B. Incorrect. Kurtosis refers to relative peakedness of a distribution; lepto"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 90,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "A nonparametric test is most appropriate when:",
+    "options": {
+      "A": "comparing differences between means.",
+      "B": "data are given in ranks.",
+      "C": "data meet distributional assumptions."
+    },
+    "answer": "B",
+    "source_solution_page": 90,
+    "source_solution_number": 90,
+    "solution_preview": "Solution -90- A. Incorrect. Tests related to differences between means concern a parameter. Nonparametric tests are used when the data do not concern a parameter or the data do not meet distributional assumptions. B. Correct. A nonparametric test is used under three circumstances: 1) when the data do not meet distribut"
+  },
+  {
+    "source_subject": "数量分析",
+    "source_number": 91,
+    "subject": "Quant",
+    "concept": "Quantitative Methods Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a client controls the timing of cash flows into and out of a portfolio, which of the following is most appropriate when evaluating the performance of the portfolio manager?",
+    "options": {
+      "A": "Time-weighted rate of return.",
+      "B": "Arithmetic mean rate of return.",
+      "C": "Money-weighted rate of return."
+    },
+    "answer": "A",
+    "source_solution_page": 52,
+    "source_solution_number": 91,
+    "solution_preview": "Solution -91- A. Correct because the expected value E(X) = Zi.{\"P(X)X; = (0.20 x 35) + (0.30 x 50) + (0.50 x 80) = 62. The variance 04(X) = E{[X — E(X)]3 = Z\"POGIX — E(X)]2 = 0.20 x (35-62)? + 0.30 x (50 —62)2 + 0.50 x (80 — 62)2 = 351. Standard deviation is the positive square root of variance: 0 = 351\"2 = 18.73. B. I"
+  }
+]

@@ -1,0 +1,1430 @@
+[
+  {
+    "source_subject": "财务报表",
+    "source_number": 1,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following companies would most likely be considered to have the lowest financial reporting quality, other things equal?",
+    "options": {
+      "A": "A company that provides high quality, decision-useful information under GAAP but delays its reports.",
+      "B": "A company that reports significant profits due to a favorable exchange rate movement.",
+      "C": "A company that reports the results from two different segments as a combined entity."
+    },
+    "answer": "C",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Incorrect. The company's reports are high quality, but the delay in reporting impairs their usefulness somewhat. The reporting is still better than biased reporting. B. Incorrect. This is an example of decision-useful information about a result that may not be sustainable. Reporting is not of the highes"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 3,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst would most likely conduct additional analysis when faced with which of the following financial presentations?",
+    "options": {
+      "A": "A non-GAAP financial measure that excludes an expense that is likely to recur",
+      "B": "Reporting a non-GAAP financial measure in an SEC filing",
+      "C": "A change from LIFO inventory accounting to FIFO"
+    },
+    "answer": "A",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Correct. The exclusion of recurring items from non-GAAP financial measures is strictly prohibited by the SEC and should raise concerns that additional analysis is needed. B. Incorrect. If a company uses non-GAAP measures in its SEC filings, it must display the comparable GAAP measure with equal prominen"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 4,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under International Financial Reporting Standards (IFRS), reported operating cash flows are most likely to be increased by the classification choice made for.",
+    "options": {
+      "A": "impairment losses on fixed assets.",
+      "B": "dividends paid.",
+      "C": "interest expense."
+    },
+    "answer": "C",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Incorrect. IFRS does not allow classification of impairment losses as anything other than an operating cash flow. B. Incorrect. IFRS allows classification of dividends paid as either an operating or a financing cash flow. However, when dividends paid is shown as an operating cash flow, reported operatin"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 6,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following conditions conducive to issuing low-quality financial reports is most likely a result of poor internal controls?",
+    "options": {
+      "A": "Rationalization",
+      "B": "Opportunity",
+      "C": "Motivation"
+    },
+    "answer": "B",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Incorrect. Rationalization takes place after the low-quality reporting act has taken place and is a psychological process used by individuals to justify their actions. Poor internal controls are not a psychological process. B. Correct. Poor internal controls provide opportunities for errors or fraud to "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 8,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a company in a cyclical industry, normalized earnings are best described as:",
+    "options": {
+      "A": "current earnings that include the impact of acquisitions.",
+      "B": "mid-cycle earnings in the absence of temporary factors.",
+      "C": "earnings from the peak years excluding temporary factors."
+    },
+    "answer": "B",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because normalized earnings remove the impact of temporary factors and unusual events such as acquisitions. B. Correct because normalized earnings are the expected level of mid-cycle earnings for a company in the absence of any unusual or temporary factors that affect profitability. C. Incorre"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 9,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Porter's five forces analysis is used to estimate a company's future profit margin relative to:",
+    "options": {
+      "A": "only its competitors.",
+      "B": "only its historic margins.",
+      "C": "both its competitors and its historic margins."
+    },
+    "answer": "C",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Incorrect because Porter’s five forces framework and similar analytical tools can help analysts assess the relative profit potential of a company by helping analysts estimate whether profit margins are likely to be relatively high or low (relative to historical profit margins and relative to competing c"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 11,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "If the price elasticity of demand for a product is 0.8 and its unit cost remains constant, a 10% increase in its selling price will most likely result in:",
+    "options": {
+      "A": "no change in cost of sales.",
+      "B": "a decrease in volume of 8%.",
+      "C": "an increase in revenue of 8%."
+    },
+    "answer": "B",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Incorrect because the impact of higher prices on volume depends on the price elasticity of demand (i.e, how the quantity demanded varies with price). Since volumes will decline, cost of goods sold will also decline. B. Correct because the impact of higher prices on volume depends on the price elasticit"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 13,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € millions) relating to a company's merchandise inventory as of 31 December of Year 1: Cost Net realizable value Current replacement cost On 31 December of Year 2, the net realizable value of the inventory is € 7 million higher than its carrying value. Under US GAAP, the amount (in € millions) of the reversal of the prior write-down is:",
+    "options": {
+      "A": "0.",
+      "B": "5.",
+      "C": "7."
+    },
+    "answer": "A",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Correct as U.S. GAAP prohibit the reversal of write-downs. B. Incorrect because this is the reversal under IFRS. Inventories shall be measured (and carried on the balance sheet) at the lower of cost and net realizable value. Reversal (limited to the amount of the original write-down) is required for a "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 14,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following year-end information from a company's financial statements: Year 2 Year 1 Accounts receivable ￡3 million ￡1 million Accounts payable ￡2 million ￡5 million Based only on this information, if Year 2 net income is ￡3 million and the Year 1 ending cash balance is ￡10 million, the Year 2 ending cash balance is:",
+    "options": {
+      "A": "￡8 million.",
+      "B": "￡12 million.",
+      "C": "￡18 million."
+    },
+    "answer": "A",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Correct because £3,000,000 net income would need to be adjusted for accrued income/expense derived from the change in accounts receivable and accounts payable. The increase in accounts receivable is subtracted from net income and the decrease in accounts payable is also subtracted from net income. Chan"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 15,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company incurred the following expenditures (in € millions) to internally develop intangible asset: Costs incurred during the research phase Costs incurred during the development phase If the recognition criteria for an intangible asset have been met, the maximum amount of capitalized costs (in € millions) is:",
+    "options": {
+      "A": "600.",
+      "B": "900.",
+      "C": "1,500."
+    },
+    "answer": "A",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Correct because €600 million represents the costs incurred during the development phase which should be capitalized. Costs incurred in the development stage can be capitalized as intangible assets if certain criteria are met, including technological feasibility, the ability to use or sell the resulting"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 16,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to the industry average, which of the following financial ratios most likely indicates a company has a highly efficient credit and collection process? A relatively low:",
+    "options": {
+      "A": "receivables turnover ratio",
+      "B": "number of days sales outstanding",
+      "C": "number of days of inventory on hand"
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because a relatively high receivables turnover ratio (and commensurately low DSO) might indicate highly efficient credit and collection. B. Correct because a relatively high receivables turnover ratio (and commensurately low DSO) might indicate highly efficient credit and collection. C. Incor"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 17,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under the indirect method of reporting cash flow from operating activities, a decrease in deferred income tax liabilities is:",
+    "options": {
+      "A": "ignored.",
+      "B": "added back to net income.",
+      "C": "subtracted from net income."
+    },
+    "answer": "C",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because regardless of the originating source of the deferred tax liability, all changes in deferred tax liabilities will either be added back or subtracted from net income under the indirect method of reporting cash flow from operations. B. Incorrect because an increase in deferred tax liabil"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 18,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to company analysis, measures of inventory management are best described as:",
+    "options": {
+      "A": "activity ratios",
+      "B": "solvency ratios",
+      "C": "profitability ratios"
+    },
+    "answer": "A",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Correct because activity ratios measure how efficiently a company performs day-to-day tasks, such as the collection of receivables and management of inventory. B. Incorrect because solvency ratios measure a company’s ability to meet long-term obligations. Subsets of these ratios are also known as “leve"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 19,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A disclaimer of opinion is issued when an auditor:",
+    "options": {
+      "A": "is unable to issue an opinion.",
+      "B": "notes an exception to accounting standards.",
+      "C": "finds a material departure from accounting standards."
+    },
+    "answer": "A",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Correct because a disclaimer of opinion occurs when auditors are unable to issue an opinion. B. Incorrect because a qualified opinion (rather than a disclaimer of opinion) would be appropriate in the case of some scope limitation or an exception to accounting standards. C. Incorrect because an adverse "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 20,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following most likely indicates improved efficiency of a company's credit and collection policy? An increase in:",
+    "options": {
+      "A": "receivables turnover ratio",
+      "B": "days of sales outstanding",
+      "C": "number of days of payables"
+    },
+    "answer": "A",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Correct because a relatively high receivables turnover ratio (and commensurately low DSO) might indicate highly efficient credit and collection. B. Incorrect because a relatively high receivables turnover ratio (and commensurately low DSO) might indicate highly efficient credit and collection. C. Incor"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 30,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following may be reported using the modified retrospective method?",
+    "options": {
+      "A": "Corrections of prior period errors",
+      "B": "Changes in estimated useful life of PP&E",
+      "C": "Changes in accounting policies based on the new revenue recognition standard"
+    },
+    "answer": "C",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because correction of an error for a prior period is handled by restating the financial statements (including the balance sheet, statement of owners’ equity, and cash flow statement) for the prior periods presented in the current financial statements. Thus, it uses the “full retrospective met"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 31,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € millions) about a company before any revaluations: Average total assets Average total liabilities Average total equity An initial revaluation increases the carrying value of the asset valued under the revaluation model ignoring taxes, the financial leverage ratio most likely.",
+    "options": {
+      "A": "decreases.",
+      "B": "remains the same.",
+      "C": "increases."
+    },
+    "answer": "A",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Correct because an upward revaluation is treated the same as the amount in excess of the reversal amount. In other words, if a revaluation initially increases the carrying amount of the asset class, the increase in the carrying amount of the asset class bypasses the income statement and goes directly t"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 33,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under US GAAP and all else being equal, in a period of stable inventory quantities and rising inventory unit costs, which inventory valuation method is least likely to incur inventory write-downs?",
+    "options": {
+      "A": "FIFO",
+      "B": "LIFO",
+      "C": "Weighted average cost"
+    },
+    "answer": "B",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Incorrect because companies that use specific identification, weighted average cost, or FIFO methods are more likely to incur inventory write-downs than companies that use the LIFO method. B. Correct because companies that use specific identification, weighted average cost, or FIFO methods are more lik"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 34,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following analyses can be used to compare a company's financial ratios with those of its major competitors?",
+    "options": {
+      "A": "Trend only",
+      "B": "Cross-sectional only",
+      "C": "Both trend and cross-sectional"
+    },
+    "answer": "C",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Incorrect because both trend and cross-sectional analyses are used to compare a company’s financial ratios with those of its competitors. In general, the financial ratios of a company are compared with those of its major competitors (cross-sectional and trend analysis) and to the company’s prior period"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 35,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's fiscal year ended 31 December. Net income $210.000 Common shares outstanding on 1 January 50,000 Common shares repurchased on 1 April 20,000 If a 2-for-1 stock split took effect on 1 July, basic EPS for the year is:",
+    "options": {
+      "A": "$3.00.",
+      "B": "$3.50.",
+      "C": "$4.20."
+    },
+    "answer": "A",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Correct because Basic EPS = (Net income — Preferred dividends) / Weighted average number of shares outstanding = ($210,000 — $0) / [[(50,000 x 3/12) + (50,000 — 20,000) x 9/12)] x 2] = $210,000 / [(12,500 + 22,500) x 2] = $210,000 / 70,000 = $3.00. If the number of shares of common stock increases as a"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 36,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about two companies (in ¥ thousands): Company 1 Company 2 Revenue 7,586,000 9,445,000 Cost of goods sold 3,413,700 4,533,600 Research and development expense 1,800,000 1,800,000 Advertising expense 531,020 755,600 Based only on the companies' common-size income statements, it appears that.",
+    "options": {
+      "A": "Company 1 spent more on advertising than Company 2.",
+      "B": "both companies spent equally on research and development.",
+      "C": "Company 1 has a higher gross profit margin than Company 2."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because common-size analysis of the income statement is performed by stating each line item on the income statement as a percentage of revenue. Company 1 spent 7% of its revenue for advertising expenses (being 531,020 / 7,586,000 = 0.07) while Company 2 spent 8% of its revenue for advertising"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 37,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A deferred tax liability could arise when:",
+    "options": {
+      "A": "the tax base of an asset is greater than its carrying amount.",
+      "B": "the carrying amount of a liability is greater than its tax base.",
+      "C": "financial accounting income tax expense exceeds income taxes payable."
+    },
+    "answer": "C",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because deferred tax assets, rather than deferred tax liabilities arise when the tax base of an asset is greater than its carrying amount. B. Incorrect because deferred tax assets, rather than deferred tax liabilities arise when the carrying amount of a liability is greater than its tax base."
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 38,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in￡millions)about a company's fiscal year. Cost of goods sold 6,000 Increase in inventory 3,000 Increase in accounts payable 2,500 Cash paid to suppliers (in￡millions)is:",
+    "options": {
+      "A": "6,500.",
+      "B": "9,000.",
+      "C": "11,500."
+    },
+    "answer": "A",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Correct because Cash paid to suppliers = Cost of goods sold + Increase in inventory — Increase in accounts payable = 6,000 + 3,000 — 2,500 = 6,500. B. Incorrect because it excluded the Increase in accounts payable and calculated Purchases from suppliers instead of Cash paid to suppliers. The calculatio"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 39,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company for its fiscal year ended 31 December. Net income €3,000,000 Common shares outstanding,1 January 3,500,000 Common shares issued,1 April 1,000,000 Common shares outstanding,31 December 4,500,000 Convertible preferred shares outstanding 400,000 Convertible preferred dividend per share €1.00 Each convertible preferred share is convertible into two common shares. If there are no other potentially dilutive securities outstanding, reported diluted EPS is closest to:",
+    "options": {
+      "A": "€0.51.",
+      "B": "€0.57.",
+      "C": "€0.59."
+    },
+    "answer": "C",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because the preferred dividends are subtracted from the numerator. Diluted EPS # (Net income — Preferred dividends) / (Weighted average number of common shares + New common shares issued at conversion) = (€3,000,000 — €400,000) / (4,250,000 + 800,000) = €0.5149 = €0.51. B. Incorrect because t"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 41,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A qualified audit opinion is most likely issued when financial statements are prepared:",
+    "options": {
+      "A": "in compliance with accounting standards.",
+      "B": "with material departures from accounting standards.",
+      "C": "with some limitation or exception to accounting standards."
+    },
+    "answer": "C",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Incorrect because financial statements that are in compliance will earn an unqualified opinion. B. Incorrect because material departures from accounting standards will earn an adverse opinion. C. Correct because financial statements showing “scope limitation or exception to accounting standards” will e"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 42,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Common-size statements are most likely the output of which of the following phases of the financial statement analysis framework?",
+    "options": {
+      "A": "Process data",
+      "B": "Analyze/interpret the processed data",
+      "C": "Develop and communicate conclusions and recommendations"
+    },
+    "answer": "A",
+    "source_solution_page": 42,
+    "source_solution_number": 42,
+    "solution_preview": "Solution -42- A. Correct because common-size statements are an output of the “process data” phase of the financial statement analysis framework. B. Incorrect because analytical results, not common-size statements, are the output of the “analyze/interpret the processed data” phase. C. Incorrect because analytical report"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 44,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in￡thousands) about a company. FCFF 2,500 FCFE 1,300 Interest paid If interest paid is classified as a cash flow from operating activities and the income tax rate is 40%,net debt repayment (in￡thousands) is closest to:",
+    "options": {
+      "A": "940.",
+      "B": "1,044.",
+      "C": "1,200."
+    },
+    "answer": "B",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Incorrect because it subtracts out the entire interest portion as opposed to the net-of-tax interest amount: FCFF — Interest paid = FCFE + Net debt repayment. Therefore, 2,500 — 260 = 1,300 + Net debt repayment; or Net debt repayment = 940. B. Correct because FCFF = Cash flow from operating activities "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 45,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Deferred tax assets could arise when:",
+    "options": {
+      "A": "Taxable income exceeds accounting profit.",
+      "B": "the carrying amount of assets exceeds their tax base.",
+      "C": "Accounting income tax expense exceeds income taxes payable."
+    },
+    "answer": "A",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Correct because deferred tax assets, which appear on the balance sheet, arise when an excess amount is paid for income taxes (taxable income higher than accounting profit). B. Incorrect because a deferred tax asset arises when the tax base of an asset exceeds its carrying amount. Differences between th"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 46,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under US GAAP, in the second year of a multi-year lease, a lessee with an operating lease most likely reports a:",
+    "options": {
+      "A": "higher interest expense than it would if the lease were a finance lease.",
+      "B": "lower depreciation expense than it would if the lease were a finance lease.",
+      "C": "greater financing cash outflow than it would if the lease were a finance lease."
+    },
+    "answer": "B",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because the interest expense for a lessee with an operating lease is lower compared to a finance lease (there is no interest expense under an operating lease). Under IFRS, there is a single accounting model for both finance and operating leases for lessees. At lease inception, the lessee reco"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 47,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a common-size analysis of the cash flow statement, each line item of cash inflow may be stated as a percentage of:",
+    "options": {
+      "A": "total assets.",
+      "B": "net revenue.",
+      "C": "net cash flow."
+    },
+    "answer": "B",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Incorrect because for the common-size cash flow statement, there are two alternative approaches. The first approach is to express each line item of cash inflow (outflow) as a percentage of total inflows (outflows) of cash, and the second approach is to express each line item as a percentage of net reve"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 48,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under US GAAP, which of the following is a required financial statement disclosure concerning inventory?",
+    "options": {
+      "A": "Only the material amount of income resulting from the liquidation of LIFO inventory",
+      "B": "Only the amount of any reversal of any write-down that is recognized as a reduction in cost of goods sold in the period",
+      "C": "Both the material amount of income resulting from the liquidation of LIFO inventory, and the amount of any reversal of any write-down that is recognized as a reduction in cost of goods sold in the period"
+    },
+    "answer": "A",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Correct because disclosures are useful when analyzing a company. IFRS requires eight financial statement disclosures concerning inventory, three of which are: « the accounting policies adopted in measuring inventories, including the cost formula (inventory valuation method) used; « the amount of any re"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 49,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's non-depreciable asset reported under the revaluation model Original cost €25,000 Reported value after initial revaluation €27,50 Reported value after second revaluation €22,50 The revaluation surplus after the second revaluation is:",
+    "options": {
+      "A": "-€2,500.",
+      "B": "€0.",
+      "C": "€2,500."
+    },
+    "answer": "B",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because as a result of the revaluations, the €2,500 (= €27,500 —- €25,000) increase in the value of the asset during the first year is recorded in the revaluation surplus account in equity, and the —€5,000 (= €22,500 — €27 500) decrease in fair value recorded in the second year is assumed to "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 60,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "For leases with a term of twelve months or less, the lessee:",
+    "options": {
+      "A": "may recognize lease payments on a straight-line basis.",
+      "B": "must report at lease inception a \"right-of-use\" asset and a lease liability, which are both equal to the present value of future lease payments.",
+      "C": "must report at lease inception a right-of-use\" asset and a lease liability, which are both equal to the undiscounted value of future lease payments."
+    },
+    "answer": "A",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Correct because for lessees, there are lease accounting exemptions for certain lease contracts: If its term is 12 months or less (IFRS and US GAAP) or it is for a “low-value asset,” up to $5,000 in sales price (IFRS only), then the lessee can elect to simply expense the lease payments on a straight-lin"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 62,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's equipment: Carrying value prior to impairment €20,000 Undiscounted expected future cash flows €22,000 Value in use €17,400 Fair value if sold €19,100 Costs to sell €1,900 The carrying value of the equipment should be:",
+    "options": {
+      "A": "€17,200.",
+      "B": "€17,400.",
+      "C": "€20,000."
+    },
+    "answer": "B",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Incorrect because it is the fair value of the asset if sold less costs to sell, which is the lower, not higher, of its fair value less costs to sell and its value in use. Under IFRS, the company would compare the carrying value (€20,000) with the higher of its fair value less costs to sell (€19,100 —€1"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 63,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following ratios would most likely be positively affected by an inventory write-down compared to its value absent the write-down?",
+    "options": {
+      "A": "Activity",
+      "B": "Liquidity",
+      "C": "Solvency"
+    },
+    "answer": "A",
+    "source_solution_page": 65,
+    "source_solution_number": 63,
+    "solution_preview": "Solution -63- A. Correct because if revenue reported using accrual accounting is higher than the cash actually collected, the result will typically be an increase in accounts receivable. Also, Beginning accounts receivable Plus: Revenues Minus: Cash collected from customers Equals: Ending accounts receivable restated a"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 68,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "The adjustments related to changes in the estimated residual value of a long-lived asset should be:",
+    "options": {
+      "A": "handled prospectively.",
+      "B": "shown separately on the income statement.",
+      "C": "handled retrospectively unless impractical to do so."
+    },
+    "answer": "A",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Correct because in contrast to changes in accounting policies (such as whether to expense the cost of employee stock options), companies sometimes make changes in accounting estimates (such as the useful life of a depreciable asset). Changes in accounting estimates are handled prospectively, with the c"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 69,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following might indicate that a company uses aggressive accounting choices to increase its reported performance and financial position in the current period?",
+    "options": {
+      "A": "Increasing the estimated salvage values of PP&E",
+      "B": "Changing the depreciation method from straight-line to double-declining balance",
+      "C": "Changing from weighted average to FIFO inventory valuation method in a period of declining inventory prices and constant inventory quantities"
+    },
+    "answer": "A",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Correct because increasing the estimated salvage values is an example of a non-conservative (or aggressive) accounting policy. Depreciation expense is affected by another set of choices and estimates regarding the salvage value of the assets being depreciated. A salvage value of zero will always increa"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 81,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company incurred research costs which were all expensed in the current fiscal year for financial reporting purposes. Applicable tax laws require research costs to be expensed over a 5-year period. If taxable profit will be available against which the deductible temporary differences can be utilized, in the current fiscal year the company will most likely record:",
+    "options": {
+      "A": "a deferred tax asset.",
+      "B": "a deferred tax liability.",
+      "C": "neither a deferred tax asset nor a deferred tax liability."
+    },
+    "answer": "A",
+    "source_solution_page": 81,
+    "source_solution_number": 81,
+    "solution_preview": "Solution -81- A. Correct because the carrying amount is zero due to the full amount having been expensed for financial accounting, while the tax base of the asset was only reduced by one-fifth of the total cost in the first year. In addition, taxable profit will be available against which the deductible temporary diffe"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 83,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "On the statement of cash flows, interest payments may be classified as a financing cash flow under",
+    "options": {
+      "A": "IFRS only",
+      "B": "US GAAP only",
+      "C": "both IFRS and US GAAP."
+    },
+    "answer": "A",
+    "source_solution_page": 83,
+    "source_solution_number": 83,
+    "solution_preview": "Solution -83- A. Correct because the cash paid for interest is included in operating cash flows under US GAAP and may be included in operating or financing cash flows under IFRS. and US GAAP classify interest expense as an operating activity, even though the principal amount of the debt issued is classified as a financ"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 84,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a company whose fiscal year ends on 31 December: Earnings for the six months ended 30 June of Year 1 2,000 Earnings for the year ended 31 December of Year 1 1,500 Earnings for the six months ended 30 June of Year 2 2,200 The company's trailing 12 month earnings (in € thousands) for the period ended 30 June of Year 2 is:",
+    "options": {
+      "A": "1,700.",
+      "B": "3,700.",
+      "C": "4,200."
+    },
+    "answer": "A",
+    "source_solution_page": 84,
+    "source_solution_number": 84,
+    "solution_preview": "Solution -84- A. Correct because the company’s trailing 12 months earnings for the period ended 30 June of Year 2 are calculated as (Earnings as of 31 December of Year 1 — Earnings as of 30 June of Year 1) + Earnings as of 30 June of Year 2 = (1.500 — 2,000) + 2,200 = -500 + 2,200 = 1,700. B. Incorrect because the comp"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 85,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about three companies (in $ millions): Company 1 Company 2 Company 3 Total assets Total debt Total equity Earnings before interest and taxes (EBIT) Interest payments Based on this information, which company is most solvent?",
+    "options": {
+      "A": "Company 1",
+      "B": "Company 2",
+      "C": "Company 3"
+    },
+    "answer": "C",
+    "source_solution_page": 85,
+    "source_solution_number": 85,
+    "solution_preview": "Solution -85- A. Incorrect because although Company 1 has the lowest leverage ratio among the three (tied with Company 3), it has a lower interest coverage ratio than Company 3, indicating that it is not the most solvent. B. Incorrect because Company 2 has higher leverage ratios than Company 1 and Company 3 and a lower"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 86,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "The carrying amount of an asset being higher than its tax base may be considered a:",
+    "options": {
+      "A": "temporary difference resulting in a deferred tax asset.",
+      "B": "permanent difference resulting in a deferred tax asset.",
+      "C": "temporary difference resulting in a deferred tax liability"
+    },
+    "answer": "C",
+    "source_solution_page": 86,
+    "source_solution_number": 86,
+    "solution_preview": "Solution -86- A. Incorrect because the carrying amount of an asset being higher than its tax base is considered to be a temporary difference that results in a deferred tax liability. B. Incorrect because the carrying amount of an asset being higher than its tax base is considered to be a temporary difference that resul"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 87,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A debt-to-equity ratio of 1.0 most likely results in a debt-to-capital ratio of.",
+    "options": {
+      "A": "0.5.",
+      "B": "1.0.",
+      "C": "2.0."
+    },
+    "answer": "A",
+    "source_solution_page": 87,
+    "source_solution_number": 87,
+    "solution_preview": "Solution -87- A. Correct because the debt-to-equity ratio measures the amount of debt financing relative to equity financing. A debt-to-equity ratio of 1.0 indicates equal amounts of debt and equity, which is the same as a debt-to-capital ratio of 50 percent. Debt-to-equity ratio = Total debt / Total shareholder's equi"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 88,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following financial statement disclosures concerning PP&E is required under US GAAP?",
+    "options": {
+      "A": "The balances of major classes of depreciable assets",
+      "B": "The date of revaluation under the revaluation model",
+      "C": "A reconciliation of carrying amount at the beginning and end of the period"
+    },
+    "answer": "A",
+    "source_solution_page": 88,
+    "source_solution_number": 88,
+    "solution_preview": "Solution -88- A. Correct because the disclosure requirements under US GAAP are less exhaustive. A company must disclose the depreciation expense for the period, the balances of major classes of depreciable assets, accumulated depreciation by major classes or in total, and a general description of the depreciation metho"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 89,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, a company with older assets has a fixed asset turnover ratio that is:",
+    "options": {
+      "A": "lower compared to a company with newer assets.",
+      "B": "the same compared to a company with newer assets.",
+      "C": "higher compared to a company with newer assets."
+    },
+    "answer": "C",
+    "source_solution_page": 89,
+    "source_solution_number": 89,
+    "solution_preview": "Solution -89- A. Incorrect because the fixed asset turnover ratio would be lower for a company whose assets are newer (and, therefore, less depreciated and so reflected in the financial statements at a higher carrying value) than the ratio for a company with older assets (that are thus more depreciated and so reflected"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 90,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a manufacturing company: Year 2 Year 1 Average total assets Average total liabilities Average total shareholders' equity EBIT Interest payments Based only on this information, which of the following ratio (s) may indicate improved solvency from Year 1 to Year 2?",
+    "options": {
+      "A": "Interest coverage ratio only",
+      "B": "Financial leverage ratio only",
+      "C": "Both interest coverage ratio and financial leverage ratio"
+    },
+    "answer": "A",
+    "source_solution_page": 90,
+    "source_solution_number": 90,
+    "solution_preview": "Solution -90- A. Correct because the interest coverage ratio measures the number of times a company’s EBIT could cover its interest payments. A higher interest coverage ratio indicates stronger solvency, offering greater assurance that the company can service its debt from operating earnings. Accordingly, Interest cove"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 91,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a company sold PP&E with a carrying amount of￡75,000 and reported a gain of￡2,000,cash flow from investing activities is:",
+    "options": {
+      "A": "￡0.",
+      "B": "￡73,000.",
+      "C": "￡77,000."
+    },
+    "answer": "C",
+    "source_solution_page": 91,
+    "source_solution_number": 91,
+    "solution_preview": "Solution -91- A. Incorrect because it assumes the cash proceeds from the sale of PP&E went towards either cash flow from operating or cash flow from financing, and not cash flow from investing. B. Incorrect because it incorrectly subtracts the gain from the carrying amount to calculate the sales proceeds. Thus, sales p"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 93,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a company's sale of equipment. Selling price Historical cost Accumulated depreciation The gain on the sale (in € thousands) is:",
+    "options": {
+      "A": "3.",
+      "B": "8.",
+      "C": "13."
+    },
+    "answer": "C",
+    "source_solution_page": 93,
+    "source_solution_number": 93,
+    "solution_preview": "Solution -93- A. Incorrect because it calculates the carrying amount of the equipment = historical cost + accumulated depreciation = 50 + 5 = 55. Consequently, the gain on the sale = selling price — carrying amount = 58 — 55 = 3. B. Incorrect because it calculates the gain on the sale = selling price — historical cost "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 94,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a manufacturing company's inventory: Cost of ending inventory Estimated selling price in the ordinary course of business 1,100 Estimated costs necessary to sell the inventory Estimated costs to get the inventory in condition for sale The net realizable value of the inventory (in € thousands) is:",
+    "options": {
+      "A": "750.",
+      "B": "850.",
+      "C": "1,000."
+    },
+    "answer": "C",
+    "source_solution_page": 94,
+    "source_solution_number": 94,
+    "solution_preview": "Solution -94- A. Incorrect because it is the carrying amount of the inventory, being Min(Cost; Net realizable value) = Min(750; 1,100 — 50 — 50) = 750 (which is also equal to the cost of the inventory). IFRS state that inventories shall be measured (and carried on the balance sheet) at the lower of cost and net realiza"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 95,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a measure of a company's ability to meet its short-term obligations?",
+    "options": {
+      "A": "Quick ratio",
+      "B": "Operating profit margin",
+      "C": "Days of payables outstanding"
+    },
+    "answer": "A",
+    "source_solution_page": 95,
+    "source_solution_number": 95,
+    "solution_preview": "Solution -95- A. Correct because the quick ratio is a liquidity ratio which measures a company’s ability to meet its short-term obligations. B. Incorrect because the operating profit margin is a profitability ratio which measures a company’s ability to generate profits from its resources (assets). C. Incorrect because "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 96,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in￡thousands) about a company's current assets and liabilities: Cash and equivalents Short-term marketable securities Inventory Accounts receivable 2,000 Current liabilities 10,000 The company's quick ratio is:",
+    "options": {
+      "A": "0.13.",
+      "B": "0.33.",
+      "C": "0.40"
+    },
+    "answer": "B",
+    "source_solution_page": 96,
+    "source_solution_number": 96,
+    "solution_preview": "Solution -96- A. Incorrect because it is the Cash ratio. The Cash ratio = (Cash and equivalents + Short-term marketable securities) / Current liabilities. The calculation is (800 + 500) / 10,000 = 1,300 / 10,000 = 0.13 or 13%. B. Correct because the Quick ratio = (Cash and equivalents + Short-term marketable securities"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 97,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in￡millions) about a company: Total assets Total liabilities Total debt Total equity The total debt ratio is:",
+    "options": {
+      "A": "0.25.",
+      "B": "0.50.",
+      "C": "2.00."
+    },
+    "answer": "A",
+    "source_solution_page": 97,
+    "source_solution_number": 97,
+    "solution_preview": "Solution -97- A. Correct because the total debt ratio = total debt / total assets = 100 / 400 = 0.25. B. Incorrect because it calculates total debt ratio = total debt / total equity, which is the debt-to-equity ratio = 100 / 200 = 0.50. This ratio may also be incorrectly calculated by dividing total liabilities by tota"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 98,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a mature company, the primary source of cash flows is most likely from",
+    "options": {
+      "A": "operating activities.",
+      "B": "investing activities.",
+      "C": "financing activities."
+    },
+    "answer": "A",
+    "source_solution_page": 98,
+    "source_solution_number": 98,
+    "solution_preview": "Solution -98- A. Correct because the major sources of cash for a company can vary with its stage of growth. For a mature company, it is expected and desirable that operating activities are the primary source of cash flows. Over the long term, a company must generate cash from its operating activities. If operating cash"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 99,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company entered into a 5-year construction contract with a total sales price of ￡3,000,000.The estimated total costs are￡2,000,000 and the company incurred ￡500,000 actual costs in the first year. The company has extensive experience with similar types of contracts. Costs incurred provide an appropriate measure of progress toward completing the contract. Assuming it is highly probable that revenue will not be subsequently reversed, revenue recognized under the contract in Year 1 is most likely:",
+    "options": {
+      "A": "￡500,000.",
+      "B": "￡600,000.",
+      "C": "￡750,000."
+    },
+    "answer": "C",
+    "source_solution_page": 99,
+    "source_solution_number": 99,
+    "solution_preview": "Solution -99- A. Incorrect because it assumes only the incurred actual costs as being recognized as revenue = £0.5m. The standard states that for performance obligations satisfied over time (e.g., where there is a long-term contract), revenue is recognized over time by measuring progress toward satisfying the obligatio"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 100,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following could motivate a lessee to lease a high-value, long-lived asset rather than to purchase it? Lease contracts:",
+    "options": {
+      "A": "usually require little, if any, down payment.",
+      "B": "are reported as off-balance sheet financing structures.",
+      "C": "do not require the recognition of a liability on the balance sheet."
+    },
+    "answer": "A",
+    "source_solution_page": 100,
+    "source_solution_number": 100,
+    "solution_preview": "Solution -100- A. Correct because there are several advantages to leasing an asset compared with purchasing it: Less cash is needed up front. Leases typically require little, if any, down payment. B. Incorrect because under IFRS, there is a single accounting model for both finance and operating leases for lessees. At l"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 101,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in $ millions) about a company: Other operating expenses 4,500 Decrease in prepaid expenses Increase in other accrued liabilities Cash paid for other operating expenses (in $ millions) is:",
+    "options": {
+      "A": "4,000.",
+      "B": "4,400.",
+      "C": "4,600."
+    },
+    "answer": "A",
+    "source_solution_page": 101,
+    "source_solution_number": 101,
+    "solution_preview": "Solution -101- A. Correct because to determine the cash paid for other operating expenses, it is necessary to adjust the other operating expenses amount on the income statement by the net changes in prepaid expenses and accrued expense liabilities for the year. Accordingly, Cash paid for other operating expenses = Othe"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 102,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a company's equipment: Purchase price of the equipment 1,000 Accumulated depreciation Gain on sale of the equipment Ignoring taxes, proceeds from sale of the equipment (in € thousands) is:",
+    "options": {
+      "A": "750",
+      "B": "1,150.",
+      "C": "1,400."
+    },
+    "answer": "B",
+    "source_solution_page": 102,
+    "source_solution_number": 102,
+    "solution_preview": "Solution -102- A. Incorrect because it calculates the carrying amount of the equipment = purchase price of the equipment — accumulated depreciation = 1,000 — 250 = 750. B. Correct because the gain or loss on the sale of long-lived assets is computed as the sales proceeds minus the carrying amount of the asset at the ti"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 103,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a company reporting on a calendar year basis, the receipt of a payment from a client in Year 1 for the delivery of services in Year 2 most likely increases:",
+    "options": {
+      "A": "net income for Year 1.",
+      "B": "liabilities as of 31 December of Year 1.",
+      "C": "cash flow from operating activities for Year 2."
+    },
+    "answer": "B",
+    "source_solution_page": 103,
+    "source_solution_number": 103,
+    "solution_preview": "Solution -103- A. Incorrect because there are situations when a company receives cash in advance and actually delivers the product or service later, perhaps over a period of time. In this case, the company would record a liability for unearned revenue when the cash is initially received, and revenue would be recognized"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 104,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € millions) about a manufacturing company's land reported under the revaluation model: Purchase price and fair value on 1 January Year 1 Fair value at initial revaluation on 31 December Year 1 All else being equal and ignoring taxes, the revaluation at 31 December Year 1 leads to a:",
+    "options": {
+      "A": "higher quick ratio.",
+      "B": "higher total asset turnover.",
+      "C": "lower debt-to-assets ratio."
+    },
+    "answer": "C",
+    "source_solution_page": 104,
+    "source_solution_number": 104,
+    "solution_preview": "Solution -104- A. Incorrect because the quick ratio is unaffected by the upward asset revaluation. Quick ratio = (cash + short-term marketable investments + receivables) / current liabilities. As an initial upward asset revaluation only affects the PP&E on the asset side and the surplus account in equity, neither the n"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 105,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "On the statement of cash flows, cash dividends paid may be classified as an operating activity under.",
+    "options": {
+      "A": "IFRS only.",
+      "B": "US GAAP only.",
+      "C": "both IFRS and US GAAP"
+    },
+    "answer": "A",
+    "source_solution_page": 105,
+    "source_solution_number": 105,
+    "solution_preview": "Solution -105- A. Correct because US GAAP classify dividends paid to stockholders as a financing activity, whereas IFRS allow companies to classify dividends paid as either an operating activity or a financing activity. B. Incorrect because US GAAP classify dividends paid to stockholders as a financing activity, wherea"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 106,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the converged accounting standards for revenue recognition, which of the following is the first of five steps in recognizing revenue?",
+    "options": {
+      "A": "Determine the transaction price",
+      "B": "Identify the contract with the customer",
+      "C": "Identify the distinct performance obligations in the contract"
+    },
+    "answer": "B",
+    "source_solution_page": 106,
+    "source_solution_number": 106,
+    "solution_preview": "Solution -106- A. Incorrect because this is the third of five steps in recognizing revenue according to the converged accounting standard for revenue recognition. B. Correct because this is the first of five steps in recognizing revenue according to the converged accounting standard for revenue recognition. The converg"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 107,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "The financial leverage ratio may be calculated as:",
+    "options": {
+      "A": "EBIT divided by interest payments.",
+      "B": "total debt divided by total shareholders' equity.",
+      "C": "average total assets divided by average shareholders' equity."
+    },
+    "answer": "C",
+    "source_solution_page": 107,
+    "source_solution_number": 107,
+    "solution_preview": "Solution -107- A. Incorrect because this defines the interest coverage ratio (instead of the financial leverage ratio). The interest coverage ratio measures the number of times a company’s EBIT could cover its interest payments. A higher interest coverage ratio indicates stronger solvency, offering greater assurance th"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 108,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is defined as how long a company can continue to pay its daily cash expenditures from its existing liquid assets without receiving additional cash inflow?",
+    "options": {
+      "A": "Cash conversion cycle",
+      "B": "Defensive interval ratio",
+      "C": "Fixed charge coverage"
+    },
+    "answer": "B",
+    "source_solution_page": 108,
+    "source_solution_number": 108,
+    "solution_preview": "Solution -108- A. Incorrect because this metric indicates the amount of time that elapses from the point when a company invests in working capital until the point at which the company collects cash. Consequently, the cash conversion cycle does not indicate the degree to which a company's liquid assets can cover daily c"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 109,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Accounting goodwill arising from acquisitions is:",
+    "options": {
+      "A": "expensed in the period it arises.",
+      "B": "capitalized and amortized over a finite period.",
+      "C": "capitalized and tested for impairment annually."
+    },
+    "answer": "C",
+    "source_solution_page": 109,
+    "source_solution_number": 109,
+    "solution_preview": "Solution -109- A. Incorrect because under both IFRS and US GAAP, accounting goodwill arising from acquisitions is capitalized. B. Incorrect because under both IFRS and US GAAP, accounting goodwill arising from acquisitions is capitalized. Goodwill is not amortised but is tested for impairment annually. If goodwill is d"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 110,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € millions) about a company: Net cash flow from operating activities (750) Total cash inflows 1,500 Total cash outflows 2,500 Net increase (decrease) in cash (1,000) On a common-size statement of cash flows presented using the indirect method, net operating cash flow is:",
+    "options": {
+      "A": "30%.",
+      "B": "50%.",
+      "C": "75%."
+    },
+    "answer": "B",
+    "source_solution_page": 10,
+    "source_solution_number": 110,
+    "solution_preview": "Solution -110- A. Incorrect because it computes the gross profit margin as cost of sales / sales. Current gross profit margin is 25% (300 / 1,200) and the forecasted gross profit margin is 24.1% (312 / 1,296) a decrease of approximately 1%. B. Correct because the gross profit for the current year is 900 (=1,200 — 300),"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 111,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company establishes a plan to dispose of one of its material lines of business and will have no further involvement in its operation. The income statement most likely reports the results of this line of business as:",
+    "options": {
+      "A": "discontinued operations.",
+      "B": "unusual or infrequent items.",
+      "C": "continuing operations until the actual sale is performed."
+    },
+    "answer": "A",
+    "source_solution_page": 111,
+    "source_solution_number": 111,
+    "solution_preview": "Solution -111- A. Correct because when a company disposes of or establishes a plan to dispose of one of its component operations and will have no further involvement in the operation, the income statement reports separately the effect of this disposal as a “discontinued” operation under both IFRS and US GAAP. Financial"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 112,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a company's equipment reported under the cost model: Carrying amount before impairment 2,000 Undiscounted expected future cash flows 1,800 Fair value 1,700 Value in use 1,500 Costs to sell The impairment loss (in € thousands) is:",
+    "options": {
+      "A": "300.",
+      "B": "350.",
+      "C": "500"
+    },
+    "answer": "B",
+    "source_solution_page": 112,
+    "source_solution_number": 112,
+    "solution_preview": "Solution -112- A. Incorrect because this is the impairment loss recognized under US GAAP instead of IFRS. Under US GAAP, assessing recoverability is separate from measuring the impairment loss. An asset's carrying amount is considered not recoverable when it exceeds the undiscounted expected future cash flows. If the a"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 113,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about PP&E that is abandoned and accounted for using the cost model: Carrying value ￡10 million Fair value at time of abandonment ￡1 million Assuming no impairment, the abandonment of PP&E on the financial statements will result in a:",
+    "options": {
+      "A": "decrease of ￡10 million in PP&E.",
+      "B": "loss of ￡1 million on the income statement.",
+      "C": "decrease of￡1 million on the cash flow statement."
+    },
+    "answer": "A",
+    "source_solution_page": 113,
+    "source_solution_number": 113,
+    "solution_preview": "Solution -113- A. Correct because when an asset is retired or abandoned, the accounting is similar to a sale, except that the company does not record cash proceeds. Assets are reduced by the carrying amount of the asset at the time of retirement or abandonment, and a loss equal to the asset's carrying amount is recorde"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 114,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company: ROE 15% Interest burden 0.85 EBIT margin 30% Total asset turnover 1.1 Financial leverage 1.25 The average tax rate is closest to:",
+    "options": {
+      "A": "43%.",
+      "B": "47%.",
+      "C": "57%."
+    },
+    "answer": "C",
+    "source_solution_page": 114,
+    "source_solution_number": 114,
+    "solution_preview": "Solution -114- A. Incorrect because it calculated the tax burden (42.78%, or = 43%) instead of the average tax rate. Tax burden reflects one minus the average tax rate, or how much of a company’s pretax profits it gets to keep. B. Incorrect because it mistook ROE for ROA in the calculation. ROA can be decomposed into T"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 115,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following disclosures is required for each class of PP&E carried under the cost model?",
+    "options": {
+      "A": "Remaining useful life",
+      "B": "Gross carrying amount",
+      "C": "Fair value and details of how it was obtained"
+    },
+    "answer": "B",
+    "source_solution_page": 115,
+    "source_solution_number": 115,
+    "solution_preview": "Solution -115- A. Incorrect because the estimated useful life, rather than the remaining useful life of the class, is required. Under IFRS, for each class of property, plant, and equipment, a company must disclose the useful lives (or, equivalently, the depreciation rate) used. B. Correct because under IFRS, for each c"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 116,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following components of change in the net pension asset or liability of a defined-benefit pension plan is recognized in other comprehensive income?",
+    "options": {
+      "A": "Employees 'service costs",
+      "B": "Actuarial gains and losses",
+      "C": "Net interest expense or income accrued on the beginning net pension asset or liability"
+    },
+    "answer": "B",
+    "source_solution_page": 116,
+    "source_solution_number": 116,
+    "solution_preview": "Solution -116- A. Incorrect because it is recognized in profit and loss instead of other comprehensive income. Under IFRS, the change in the net pension asset or liability each period is viewed as having three general components. Two of the components of this change are recognised as pension expense in profit and loss:"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 117,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company: Interest payments $30,000 Capital expenditures $82,000 Net borrowing $18,000 Income tax rate 40% Under U.S. GAAP, free cash flow to equity is most likely.",
+    "options": {
+      "A": "less than free cash flow to the firm.",
+      "B": "equal to free cash flow to the firm.",
+      "C": "greater than free cash flow to the firm."
+    },
+    "answer": "A",
+    "source_solution_page": 27,
+    "source_solution_number": 117,
+    "solution_preview": "Solution -117- A. Correct because an adverse audit opinion is issued when an auditor determines that the financial statements materially depart from accounting standards and are not fairly presented. B. Incorrect because a qualified audit opinion is one in which there is some scope limitation or exception to accounting"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 118,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A manufacturing company reporting under US GAAP using the FIFO inventory valuation method should measure its finished goods' inventory at the lower of.",
+    "options": {
+      "A": "cost and market value.",
+      "B": "cost and net realizable value.",
+      "C": "market value and net realizable value."
+    },
+    "answer": "B",
+    "source_solution_page": 118,
+    "source_solution_number": 118,
+    "solution_preview": "Solution -118- A. Incorrect because US GAAP used to specify the lower of cost or market to value inventories. For fiscal years beginning after December 15, 2016, inventories measured using other than LIFO and retail inventory methods are measured at the lower of cost or net realizable value. B. Correct because under US"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 119,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company reporting under US GAAP purchases an equity security issued by another company. If the equity security represents less than 1% of the outstanding equity of the issuing company and the acquiring company owns no other equity stake in the issuing company, the investment is most likely carried on the acquiring company's balance sheet at",
+    "options": {
+      "A": "amortized cost.",
+      "B": "fair value with any unrealized holding gains/losses recognized in the income statement.",
+      "C": "fair value with any unrealized holding gains/losses recognized in other comprehensive income."
+    },
+    "answer": "B",
+    "source_solution_page": 119,
+    "source_solution_number": 119,
+    "solution_preview": "Solution -119- A. Incorrect because under US GAAP, all investments in equity securities (other than investments giving rise to ownership positions that confer significant influence over the investee) are measured at fair value with unrealized holding gains or losses recognized in the income statement. B. Correct becaus"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 120,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's fiscal year ended 31 December. Net income €2,500,000 Weighted average common shares outstanding during the year 2,000,000 Convertible preferred shares outstanding 1,000,000 Dividend per convertible preferred share €1 One convertible preferred share is convertible into two common shares. If the tax rate is 40% and there are no other potentially dilutive securities outstanding, reported diluted EPS is closest to:",
+    "options": {
+      "A": "€0.38.",
+      "B": "€0.48.",
+      "C": "€0.63."
+    },
+    "answer": "C",
+    "source_solution_page": 120,
+    "source_solution_number": 120,
+    "solution_preview": "Solution -120- A. Incorrect because it subtracts the preferred dividends from net income in the diluted EPS calculation. Accordingly, Diluted EPS = (€2,500,000 — 1,000,000 x €1) = (2,000,000 + 2 x 1,000,000) = €1,500,000 = 4,000,000 = €0.375 = €0.38. B. Incorrect because it subtracts the preferred dividends multiplied "
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 121,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's fiscal year ended 31 December. Net income €5,000,000 Common dividends declared and paid €500,000 Weighted average common shares outstanding during the year 2,000,000 Convertible preferred shares outstanding 400,000 Dividend per convertible preferred share €2 One convertible preferred share is convertible into six common shares. If there are no other potentially dilutive securities outstanding, reported diluted EPS should be closest to:",
+    "options": {
+      "A": "€0.95",
+      "B": "€1.02.",
+      "C": "€1.14."
+    },
+    "answer": "C",
+    "source_solution_page": 121,
+    "source_solution_number": 121,
+    "solution_preview": "Solution -121- A. Incorrect because it subtracts the preferred dividends from net income in the diluted EPS calculation. The calculation becomes: Diluted EPS = (€5,000,000 — 400,000 x €2) = (2,000,000 + 6 x 400,000) = €4,200,000 = 4,400,000 = €0.95. B. Incorrect because it subtracts the common dividends from net income"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 122,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € millions) about a company: Cash and cash equivalents Total current assets Total non-current assets Revenue Applying vertical common-size analysis to the company's balance sheet, cash and cash equivalents are:",
+    "options": {
+      "A": "20%.",
+      "B": "25%.",
+      "C": "32%."
+    },
+    "answer": "B",
+    "source_solution_page": 122,
+    "source_solution_number": 122,
+    "solution_preview": "Solution -122- A. Incorrect because it states Cash and cash equivalents as percentage of Revenue instead of Total assets. Consequently, the calculation becomes Cash and cash equivalents / Revenue = 40 / 200 = 20%. Alternatively, double counting Cash and cash equivalents when calculating Total assets would produce the s"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 123,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in € thousands) about a company: Year 2 Year 1 Revenue 2,400 2,000 Cost of sales 1,800 1,400 Ending accounts payable Based only on this information, the payables turnover ratio for Year 2 is:",
+    "options": {
+      "A": "9.",
+      "B": "10.",
+      "C": "12"
+    },
+    "answer": "A",
+    "source_solution_page": 123,
+    "source_solution_number": 123,
+    "solution_preview": "Solution -123- A. Correct because Payables turnover = Purchases / Average trade payables; or = Purchases (proxied by cost of sales) / Average trade payables; or = 1,800 / [(180 + 220) / 2] = 1,800 / 200 = 9. The number of days of payables reflects the average number of days the company takes to pay its suppliers, and t"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 124,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company: Year 2 Year 1 Days of inventory on hand Days of sales outstanding Payables turnover Based only on the cash conversion cycle, the company's liquidity position from Year 1 to Year 2 has:",
+    "options": {
+      "A": "deteriorated.",
+      "B": "remained the same.",
+      "C": "improved."
+    },
+    "answer": "A",
+    "source_solution_page": 124,
+    "source_solution_number": 124,
+    "solution_preview": "Solution -124- A. Correct because, Cash conversion cycle (net operating cycle) (CCC) = DOH + DSO — Number of days of payables and this metric indicates the amount of time that elapses from the point when a company invests in working capital until the point at which the company collects cash. A shorter cash conversion c"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 125,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "The role of financial reporting is best described as:",
+    "options": {
+      "A": "making operating, investing, and financial decisions.",
+      "B": "providing information about a company's performance, financial position, and change in financial position.",
+      "C": "evaluating a company's past, current, and potential performance for the purpose of making economic decisions."
+    },
+    "answer": "B",
+    "source_solution_page": 125,
+    "source_solution_number": 125,
+    "solution_preview": "Solution -125- A. Incorrect because the role of financial statements issued by companies is to provide information about a company’s performance, financial position, and changes in financial position. The answer describes the role of management analysis: managers within a company perform financial analysis to make oper"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 126,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information (in $ millions) about a company: EBIT Net income Interest payments Lease payments The fixed charge coverage ratio is closest to:",
+    "options": {
+      "A": "1.2.",
+      "B": "1.6.",
+      "C": "2.0."
+    },
+    "answer": "C",
+    "source_solution_page": 126,
+    "source_solution_number": 126,
+    "solution_preview": "Solution -126- A. Incorrect because it uses Net income instead of EBIT. Accordingly, Fixed charge coverage ratio = (Net income + Lease payments) / (Interest payments + Lease payments) =(8 +4) / (6 + 4) =1.2. B. Incorrect because it omits Lease payments in the numerator. Accordingly, Fixed charge coverage ratio = EBIT /"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 127,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Under US GAAP, the recognition of a valuation allowance for deferred tax assets impacts",
+    "options": {
+      "A": "the effective tax rate only.",
+      "B": "the statutory tax rate only.",
+      "C": "both the effective tax rate and statutory tax rate."
+    },
+    "answer": "A",
+    "source_solution_page": 127,
+    "source_solution_number": 127,
+    "solution_preview": "Solution -127- A. Correct because, under US GAAP, a valuation allowance for deferred tax assets increases the effective tax rate when recognized (because it increases income tax expense). Under US GAAP, deferred tax assets are reduced by creating a valuation allowance. Establishing a valuation allowance reduces the def"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 128,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "A copyright, for which an active market exists, has a set finite life and is used in a company's operations over more than one fiscal period. Under U.S. GAAP, this copyright is reported using:",
+    "options": {
+      "A": "only the cost model.",
+      "B": "only the revaluation model.",
+      "C": "either the cost or the revaluation model."
+    },
+    "answer": "A",
+    "source_solution_page": 128,
+    "source_solution_number": 128,
+    "solution_preview": "Solution -128- A. Correct because, under US GAAP, companies are required to use the cost model to value intangible assets. IFRS allow companies to value intangible assets under a cost model or under a revaluation model. The revaluation model can only be selected when there is an active market for an intangible asset. B"
+  },
+  {
+    "source_subject": "财务报表",
+    "source_number": 129,
+    "subject": "FSA",
+    "concept": "Financial Statement Analysis Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to purchasing an asset using debt, leasing an asset is most likely to:",
+    "options": {
+      "A": "have a higher financing cost.",
+      "B": "require a greater down payment.",
+      "C": "reduce lessee's exposure to obsolescence."
+    },
+    "answer": "C",
+    "source_solution_page": 129,
+    "source_solution_number": 129,
+    "solution_preview": "Solution -129- A. Incorrect because there are several advantages to leasing an asset compared with purchasing it: Cost effectiveness: Leases are a form of secured borrowing; in the event of non-payment, the lessor simply repossesses the leased asset. As a result, the effective interest rate for a lease is typically low"
+  }
+]

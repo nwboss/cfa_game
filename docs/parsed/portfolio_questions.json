@@ -1,0 +1,920 @@
+[
+  {
+    "source_subject": "组合管理",
+    "source_number": 1,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about pension plans is most accurate?",
+    "options": {
+      "A": "Defined benefit plans typically have a low risk tolerance.",
+      "B": "Defined contribution plans typically have a low risk tolerance.",
+      "C": "The sponsor of a defined benefit plan specifies the obligation owed to participants."
+    },
+    "answer": "C",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Incorrect because the risk tolerance for defined benefit pension plans will vary with the maturity of the plan, but is typically quite high. B. Incorrect because defined contribution pension plans are managed for individual investors, therefore the risk tolerance of each plan varies with the individual."
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 3,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is least consistent with effective risk governance?",
+    "options": {
+      "A": "Taking an enterprise-wide view",
+      "B": "Defining the enterprise's risk tolerance",
+      "C": "Following a bottom-up process to direct risk management activities"
+    },
+    "answer": "C",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because to achieve the best results for an organization, risk governance should take an enterprise- wide view. B. Incorrect because good governance should include defining an organization’s risk tolerance and providing risk oversight. C. Correct because risk governance is the top-down (not bot"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 4,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "With regard to an investment policy statement, which of the following statements about return objectives is most accurate?",
+    "options": {
+      "A": "A return objective cannot be a required rate of return.",
+      "B": "Return objectives must be set independent of risk objectives.",
+      "C": "When setting a relative return objective, a good benchmark should be investable."
+    },
+    "answer": "C",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Incorrect because a return objective can be a required rate of return. The return objective could be a required return—that is, the amount the investor needs to earn to meet a particular future goal—such as a certain level of retirement income. B. Incorrect because the return objective must be consisten"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 6,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor who can lend and borrow at the risk-free rate builds a portfolio using the risk-free asset and the market portfolio. The risk-free rate is 3% and the expected market return is 15%. If the expected portfolio return is 18%, the investor's portfolio is:",
+    "options": {
+      "A": "a lending portfolio.",
+      "B": "a leveraged portfolio.",
+      "C": "the optimal risky portfolio."
+    },
+    "answer": "B",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Incorrect because a lending portfolio is a portfolio that has a positive investment in the risk-free asset. A portfolio’s expected return, E(R,), is calculated as: E(R,) = wyR; + (1 — w4)E(Ry), where w, is the proportion invested in the risk-free asset, returning Ry, and E(R,,) is the expected return on"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 8,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "A risk-neutral investor most likely seeks to maximize:",
+    "options": {
+      "A": "both risk and return.",
+      "B": "return irrespective of risk.",
+      "C": "return for a given level of risk."
+    },
+    "answer": "B",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because a risk-seeking investor would maximize both risk and return. A risk-neutral investor maximizes return irrespective of risk. That is, a risk-neutral investor deliberately seeks to maximize only return, not risk_ It is possible that a risk-neutral investor could end up maximizing risk by"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 9,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The market has a return of 8% and a standard deviation of returns of 12%. The risk-free rate is 2%. If a portfolio has a Sharpe ratio of 0.8, the portfolio's M2 alpha is closest to:",
+    "options": {
+      "A": "3.6%.",
+      "B": "5.6%.",
+      "C": "11.6%."
+    },
+    "answer": "A",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Correct because M2 provides a measure of portfolio return that is adjusted for the total risk of the portfolio and is computed as M? = [E(R,) — R{(0,/0,) + R;= SR x 0, + Rr, where SR = Sharpe ratio, 0,,= market standard deviation of returns, and R;= risk-free rate. Thus, M? = 0.8 x 0.12 + 0.02 = 0.116. "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 11,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Failing to act in pursuit of long-term goals in favor of short-term satisfaction best describes which of the following emotional biases?",
+    "options": {
+      "A": "Self-control bias",
+      "B": "Endowment bias",
+      "C": "Loss-aversion bias"
+    },
+    "answer": "A",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Correct because self-control bias is a bias in which people fail to act in pursuit of their long-term, overarching goals in favor of short-term satisfaction. B. Incorrect because endowment bias is an emotional bias in which people value an asset more when they own it than when they do not, and is not a"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 13,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following can best be explained by overconfidence when predicting companies' earnings growth rates?",
+    "options": {
+      "A": "Base-rate neglect",
+      "B": "The value anomaly",
+      "C": "The disposition effect"
+    },
+    "answer": "B",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because, in base-rate neglect, a phenomenon'’s rate of incidence in a larger population—its base rate—is neglected in favor of specific information. The specific, individual information may be misleading relative to the more appropriate base rate or general information. Base-rate neglect is c"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 14,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely developed by combining a client's investment objectives and constraints with long-term capital market expectations?",
+    "options": {
+      "A": "Risk budget",
+      "B": "Strategic asset allocation",
+      "C": "Investment policy statement"
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because risk budgeting is the process of deciding on the amount of risk to assume in a portfolio (the overall risk budget), and subdividing that risk over the sources of investment return (e.g, strategic asset allocation, tactical asset allocation, and security selection). Because the decisio"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 15,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The diversification ratio of a portfolio is best described as the ratio of the:",
+    "options": {
+      "A": "standard deviation of the equally weighted portfolio's returns to the average standard deviation of the individual securities' returns.",
+      "B": "standard deviation of the market-capitalization-weighted portfolio's returns to the standard deviation of the equally weighted portfolio's returns.",
+      "C": "average standard deviation of the individual securities' returns to the standard deviation of the market-capitalization- weighted portfolio's returns."
+    },
+    "answer": "A",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Correct because a simple measure of the value of diversification is calculated as the ratio of the standard deviation of the equally weighted portfolio to the standard deviation of the randomly selected security. This ratio may be referred to as the diversification ratio. In the example of the 5-stock "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 16,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "In regard to the asset allocation process, a top-down analysis most likely begins with an examination of:",
+    "options": {
+      "A": "macroeconomic growth.",
+      "B": "a company's board of directors.",
+      "C": "the expected growth of a company's competitors."
+    },
+    "answer": "A",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Correct because a top-down analysis begins with consideration of macroeconomic conditions. Based on the current and forecasted economic environment, analysts evaluate markets and industries with the purpose of investing in those that are expected to perform well. Finally, specific companies within thes"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 17,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a consequence of the illusion of control bias?",
+    "options": {
+      "A": "An investor's portfolio turnover is too low.",
+      "B": "The investor's portfolio contains concentrated positions in companies.",
+      "C": "An investor uses a simple forecasting model for portfolio construction."
+    },
+    "answer": "B",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because as a result of illusion of control bias, FMPs [financial market participants] may trade more than is prudent. Researchers have found that portfolio turnover is negatively correlated with investment returns. B. Correct because as a result of illusion of control bias, FMPs [financial ma"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 18,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is best classified as a non-financial risk?",
+    "options": {
+      "A": "Credit risk",
+      "B": "Liquidity risk",
+      "C": "Accounting risk"
+    },
+    "answer": "C",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because the second primary financial risk is credit risk. Credit risk is the risk of loss if one party fails to pay an amount owed on an obligation, such as a bond, loan, or derivative, to another party. B. Incorrect because liquidity risk is a financial risk and defined as the risk of a sign"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 19,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Portfolio rebalancing is best described as a process aimed at:",
+    "options": {
+      "A": "generating alpha.",
+      "B": "aligning portfolio weights with the tactical asset allocation decision.",
+      "C": "restoring the portfolio's original exposures to systematic risk factors."
+    },
+    "answer": "C",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because periodically, or when a certain threshold deviation from the policy weight (the bandwidth) has been breached, the portfolio should be rebalanced back to the policy weights. The risk—return profile of the strategic asset allocation depends on the expected returns and risks of the indiv"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 20,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The risk-return trade-off of a portfolio of only risky assets most likely improves when a risk-free asset is added to the portfolio because:",
+    "options": {
+      "A": "the risk-free asset is uncorrelated with the other assets in the portfolio.",
+      "B": "the lower return on the risk-free asset provides a diversification effect.",
+      "C": "the correlations among the risky assets decrease, providing a diversification effect."
+    },
+    "answer": "A",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Correct because an investor's portfolio improves if a risk-free asset is added to the mix. In other words, a combination of the risk-free asset and a risky asset can result in a better risk—return trade-off than an investment in only one type of asset because the risk-free asset has zero correlation wi"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 26,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about asset allocation is most accurate?",
+    "options": {
+      "A": "Investors should diversify their wealth between asset classes in order to eliminate systematic risk.",
+      "B": "Investors with a below-average risk tolerance should have an above-average weight in alternative investments.",
+      "C": "Adding asset classes with a low correlation to existing asset classes improves an investor's risk-return trade-off."
+    },
+    "answer": "C",
+    "source_solution_page": 26,
+    "source_solution_number": 26,
+    "solution_preview": "Solution -26- A. Incorrect because systematic risk is risk related to the economic system (e.g., risk related to business cycle) that cannot be eliminated by holding a diversified portfolio. Thus, dividing wealth between asset classes cannot eliminate the systematic risk. B. Incorrect because investors with below-avera"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 30,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following measures uses only systematic risk to evaluate portfolio performance?",
+    "options": {
+      "A": "M²",
+      "B": "Sharpe ratio",
+      "C": "Jensen's alpha"
+    },
+    "answer": "C",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because M2 provides a measure of portfolio return that is adjusted for the total risk of the portfolio relative to that of some benchmark. B. Incorrect because the Sharpe ratio measure is based on total risk. Total risk is relevant for an investor when he or she holds a portfolio that is not "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 31,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "When evaluating the return distribution of an asset class, the probability of extreme returns is best assessed by the distribution's:",
+    "options": {
+      "A": "kurtosis.",
+      "B": "variance.",
+      "C": "skewness."
+    },
+    "answer": "A",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Correct because In evaluating investments using only the mean (expected return) and variance (risk), we are implicitly making two important assumptions: 1) that the returns are normally distributed and can be fully characterized by their means and variances and 2) that markets are not only informationa"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 33,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most closely associated with representativeness bias?",
+    "options": {
+      "A": "Momentum",
+      "B": "The halo effect",
+      "C": "Bubbles and crashes"
+    },
+    "answer": "B",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Incorrect because representativeness bias pertains to sample-size neglect, where a small sample is believed to represent a population, or base-rate neglect, where specific information is seen to supercede an established trend. Momentum is attributable to the fear of missing out or recent trends in the "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 34,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about different types of investors is most accurate?",
+    "options": {
+      "A": "For banks, the liquidity of their investments is a paramount concern.",
+      "B": "For endowments, investment horizons are short due to their short-term spending needs.",
+      "C": "For insurance companies, the risk tolerance of their general and surplus accounts is typically the same."
+    },
+    "answer": "A",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Correct because liquidity is a paramount concern for banks that stand ready to meet depositor requests for withdrawals. B. Incorrect because most foundations and endowments are established with the intent of having perpetual lives. The large allocation to alternative investments primarily reflects the "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 35,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely undertaken during the risk budgeting process?",
+    "options": {
+      "A": "Assessing risk appetite",
+      "B": "Seting a limit for value at risk (VaR)",
+      "C": "Establishing a reserve to cover potential future losses"
+    },
+    "answer": "B",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Incorrect because it describes risk tolerance, not risk budgeting. Risk tolerance identifies the extent to which the organization is willing to experience losses or opportunity costs and to fail in meeting its objectives. Whereas risk tolerance focuses on the appetite for risk and what is and is not ac"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 36,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The portfolio approach to investing most likely.",
+    "options": {
+      "A": "prevents portfolio losses during market downturns.",
+      "B": "reduces the systematic risk of individual assets in a portfolio.",
+      "C": "helps avoid disastrous investment outcomes during normal market conditions."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because, although the portfolio approach helps avoid disasters by way of diversification, it does not necessarily provide downside protection (prevent losses) during market downturns. A major reason that portfolios can effectively reduce risk is that combining securities whose returns do not "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 37,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "A client's time horizon is most appropriately used by an investment adviser to determine the client's:",
+    "options": {
+      "A": "risk attitude.",
+      "B": "ability to take risk.",
+      "C": "willingness to take risk."
+    },
+    "answer": "B",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because the willingness to take risk, or risk attitude, is a more subjective factor based on the client's psychology and perhaps also his or her current circumstances. B. Correct because the ability to bear risk is measured mainly in terms of objective factors, such as time horizon, expected "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 38,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following sections of an investment policy statement most likely provides guidance on obtaining feedback on investment results?",
+    "options": {
+      "A": "Investment Guidelines",
+      "B": "Evaluation and Review",
+      "C": "Statement of Duties and Responsibilities"
+    },
+    "answer": "B",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because the Investment Guidelines section provides information about how policy should be executed (e.g., on the permissible use of leverage and derivatives) and on specific types of assets excluded from investment, if any. B. Correct because the Evaluation and Review section provides guidanc"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 39,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The security market line plots the expected return of a portfolio against a measure of the portfolio's:",
+    "options": {
+      "A": "total risk",
+      "B": "systematic risk.",
+      "C": "unsystematic risk."
+    },
+    "answer": "B",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because the security market line (SML) is a graphical representation of the capital asset pricing model with beta, reflecting systematic risk (not total risk), on the x-axis and expected return on the y-axis. The security market line applies to any security, efficient or not. Total risk and s"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 40,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst estimates the standard deviation of returns for the market portfolio to be 15% and the standard deviation of returns for a stock to be 25%. If the correlation of returns between the stock and the market portfolio is 0.6, the stock has:",
+    "options": {
+      "A": "less systematic risk than the market portfolio.",
+      "B": "the same systematic risk as the market portfolio.",
+      "C": "more systematic risk than the market portfolio."
+    },
+    "answer": "B",
+    "source_solution_page": 40,
+    "source_solution_number": 40,
+    "solution_preview": "Solution -40- A. Incorrect because the company has a beta equal to one, which is the same as the beta of the market portfolio. B. Correct because the amount of systematic risk for a company is measured by the stock's beta. p = pj, x 0; / Op, =060x025/0.15=0.15/0.15 = 1. Since the company’s beta equals the market portfo"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 41,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Risk-averse investors make investment decisions that maximize:",
+    "options": {
+      "A": "both return and risk.",
+      "B": "return irrespective of risk.",
+      "C": "return for the same amount of risk."
+    },
+    "answer": "C",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Incorrect because a risk-seeking investor would maximize both risk and return. B. Incorrect because a risk-neutral investor would maximize return irrespective of risk. C. Correct because risk-averse investors make investment decisions based on the risk—return trade-off, maximizing return for the same r"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 43,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following lines is plotted on a graph with the excess return of a security on the y-axis and the excess return of the market on the x-axis?",
+    "options": {
+      "A": "Capital market line",
+      "B": "Security market line",
+      "C": "Security characteristic line"
+    },
+    "answer": "C",
+    "source_solution_page": 43,
+    "source_solution_number": 43,
+    "solution_preview": "Solution -43- A. Incorrect because the capital market line is a special case of the capital allocation line, where the risky portfolio is the market portfolio. The capital market line is shown in Exhibit 3, where the standard deviation (o,,), or total risk, is on the x-axis and expected portfolio return, E(R,), is on t"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 44,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to capital market theory, the only type of risk that is priced is:",
+    "options": {
+      "A": "systematic risk.",
+      "B": "diversifiable risk.",
+      "C": "idiosyncratic risk."
+    },
+    "answer": "A",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Correct because systematic or non-diversifiable risk is priced and investors are compensated for holding assets or portfolios based only on that investments systematic risk. Investors do not receive any return for accepting nonsystematic or diversifiable risk. Pricing or valuing an asset is equivalent "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 45,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most accurate regarding an investment policy statement (IPS)?",
+    "options": {
+      "A": "Policies on sustainable investing require a separate IPS.",
+      "B": "Investment constraints can be determined by the client or by the law.",
+      "C": "Clients can specify different spending goals, but each goal must have the same risk tolerance and return objective."
+    },
+    "answer": "B",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Incorrect because although the IPS is sometimes complemented by a document outlining policy on sustainable investing policies on sustainable investing may also be integrated within the IPS itself. In the remainder of this reading, the integration of sustainable investing within the IPS will be our work"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 46,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor's ability to take risk:",
+    "options": {
+      "A": "is a function of risk tolerance.",
+      "B": "is typically assessed by a psychometric questionnaire.",
+      "C": "increases with the length of the investment horizon, all else being equal."
+    },
+    "answer": "C",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because a client's overall risk tolerance is a function of the client's ability to bear (accept) risk and his or her risk attitude’, which might be considered as the client's willingness to take risk,\" not the other way around. B. Incorrect because a willingness (not ability) to take risk may"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 47,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The capital market line most likely consists of portfolios that:",
+    "options": {
+      "A": "are fully diversified.",
+      "B": "have zero systematic risk.",
+      "C": "have nonsystematic risk equal to beta."
+    },
+    "answer": "A",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Correct because the capital market line (CML) does not apply to all securities or assets but only to portfolios on the efficient frontier. The efficient frontier gives optimal combinations of expected return and total risk. Total risk and systematic risk are equal only for efficient portfolios because "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 48,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The Markowitz efficient frontier is best described as a curve that.",
+    "options": {
+      "A": "lies above and to the left of the minimum-variance frontier.",
+      "B": "connects the minimum-variance portfolios for all possible returns.",
+      "C": "contains all portfolios of risky assets that rational, risk-averse investors will choose."
+    },
+    "answer": "C",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because the curve that lies above and fo the right of the global minimum-variance portfolio is referred to as the Markowitz efficient frontier because it contains all portfolios of risky assets that rational, risk-averse investors will choose. The efficient frontier is the upper part of the m"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 49,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following most likely affects a client's ability to take risk? The client's:",
+    "options": {
+      "A": "utility function",
+      "B": "degree of risk aversion",
+      "C": "level of wealth relative to liabilities"
+    },
+    "answer": "C",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because the client's utility function affects their willingness, not ability, to take risk. Utility is a measure of relative satisfaction from consumption of various goods and services or in the case of investments, the satisfaction that an investor derives from different portfolios. B. Incor"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 60,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The global minimum-variance portfolio is a portfolio that lies:",
+    "options": {
+      "A": "anywhere along the minimum-variance frontier.",
+      "B": "at the left-most point of the minimum-variance frontier.",
+      "C": "at the upper right-most point of the minimum-variance frontier."
+    },
+    "answer": "B",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because the entire collection of these minimum-variance portfolios is referred to as the minimum- variance frontier. This describes the minimum variance portfolio, but not the global minimum-variance portfolio. B. Correct because the left-most point on the minimum-variance frontier is the por"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 62,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following sections of an investment policy statement (IPS) most likely explain show and when the IPS should be reviewed?",
+    "options": {
+      "A": "Procedures",
+      "B": "Investment Guidelines",
+      "C": "Statement of Duties and Responsibilities"
+    },
+    "answer": "A",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Correct because the IPS should be reviewed on a regular basis to ensure that it remains consistent with the client's circumstances and requirements. The IPS should also be reviewed if the manager becomes aware of a material change in the client's circumstances, or on the initiative of the client when h"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 66,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "A portfolio consists of two securities with the following characteristics: Expected Return Security 1 Security 2 Standard 17% 6% Deviation of Returns 24% 12% If the portfolio has an expected return of 12.6% and the returns of the two securities are uncorrelated, the portfolio's standard deviation is closest to:",
+    "options": {
+      "A": "13.4%.",
+      "B": "15.2%.",
+      "C": "19.2%."
+    },
+    "answer": "B",
+    "source_solution_page": 66,
+    "source_solution_number": 66,
+    "solution_preview": "Solution -66- A. Incorrect because it uses an equally weighted portfolio of securities instead of deriving the securities’ weights from the portfolio's expected return. Given that the two securities’ returns are uncorrelated, it follows that the correlation between the two securities’ returns is 0. Thus, portfolio stan"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 68,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "If all investors have homogeneous expectations, the total risk and expected return of portfolios consisting of the risk-free asset and the optimal risky portfolio are plotted on the:",
+    "options": {
+      "A": "capital market line.",
+      "B": "security market line.",
+      "C": "security characteristic line."
+    },
+    "answer": "A",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Correct because the risk-free asset could be combined with a risky portfolio to create a capital allocation line (CAL). A specific CAL that uses the market portfolio as the optimal risky portfolio is known as the capital market line. When assuming homogeneous expectations, only one optimal portfolio ex"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 69,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "The risk-return profile of a portfolio's strategic asset allocation is most likely determined by the expected returns and risks of the individual asset classes and the:",
+    "options": {
+      "A": "correlations between those asset classes.",
+      "B": "use of security selection for each of those asset classes.",
+      "C": "allowable deviation of portfolio weights from policy weights for those asset classes."
+    },
+    "answer": "A",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Correct because the risk—return profile of the strategic asset allocation depends on the expected returns and risks of the individual asset classes, as well as the correlation between those asset classes. B. Incorrect because the risk—return profile of the strategic asset allocation depends on the expe"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 81,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about the security market line (SML) and a stock: Intercept of the SML Slope of the SML Stock's beta 2% 5% 1.3 According to capital market theory, if the analyst believes the stock will have a return of 7%, the stock is:",
+    "options": {
+      "A": "undervalued.",
+      "B": "properly valued.",
+      "C": "overvalued."
+    },
+    "answer": "C",
+    "source_solution_page": 81,
+    "source_solution_number": 81,
+    "solution_preview": "Solution -81- A. Incorrect because the analyst forecasts the return of the asset to be 7%, which is lower than the expected return of 8.5% according to the CAPM. Thus, the security plots below the SML and should be considered overvalued. This response would be chosen if the expected return of the asset was wrongly comp"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 83,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "When defining asset classes for a strategic asset allocation, which of the following pairwise correlations between asset class returns is most preferable?",
+    "options": {
+      "A": "0.0",
+      "B": "0.5",
+      "C": "1.0"
+    },
+    "answer": "A",
+    "source_solution_page": 83,
+    "source_solution_number": 83,
+    "solution_preview": "Solution -83- A. Correct because when defining asset classes, a number of criteria apply. Intuitively, an asset class should contain relatively homogeneous assets while providing diversification relative to other asset classes. In statistical terms, risk and return expectations should be similar and paired correlations"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 84,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to capital market theory, an efficient market does not reward investors for taking on:",
+    "options": {
+      "A": "market risk.",
+      "B": "systematic risk.",
+      "C": "idiosyncratic risk."
+    },
+    "answer": "C",
+    "source_solution_page": 84,
+    "source_solution_number": 84,
+    "solution_preview": "Solution -84- A. Incorrect because systematic risk, also known as non-diversifiable or market risk; is the risk that affects the entire market or economy. Systematic or non-diversifiable risk is priced and investors are compensated for holding assets or portfolios based only on that investment's systematic risk. Invest"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 85,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a legal and regulatory constraint in an investment policy statement?",
+    "options": {
+      "A": "A pension fund's decision to limit investments in real estate",
+      "B": "A taxable investor's requirement to avoid investments in securities generating interest income",
+      "C": "A public company director's restriction on trading the company's stock shortly before the publication of financial results"
+    },
+    "answer": "C",
+    "source_solution_page": 85,
+    "source_solution_number": 85,
+    "solution_preview": "Solution -85- A. Incorrect because there is no indication that the pension fund's decision to constrain investments in real estate is driven by legal and regulatory factors. Moreover, the word decision’ highlights that it is not an external requirement, which would be the case if it was required by law or regulation. B"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 86,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "When defining asset classes, the paired correlations of assets within an asset class should be.",
+    "options": {
+      "A": "negative",
+      "B": "zero.",
+      "C": "positive."
+    },
+    "answer": "C",
+    "source_solution_page": 86,
+    "source_solution_number": 86,
+    "solution_preview": "Solution -86- A. Incorrect because when defining asset classes paired correlations of assets should be relatively high within an asset class. B. Incorrect because when defining asset classes paired correlations of assets should be relatively high within an asset class. C. Correct because when defining asset classes an "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 87,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor gathers the following information about a security and the market: Security's beta 0.35 Standard deviation of the security's 12% Standard deviation of market returns 18% The correlation between the security's returns and the market's returns is closest to:",
+    "options": {
+      "A": "0.2.",
+      "B": "0.5.",
+      "C": "0.8"
+    },
+    "answer": "B",
+    "source_solution_page": 87,
+    "source_solution_number": 87,
+    "solution_preview": "Solution -87- A. Incorrect because it confuses 0; and o,,, and calculates p; ,, = B; x 0/0, = 0.35 x 0.12/0.18 = 0.233 = 0.2. This answer is also obtained if, as an additional mistake, variances are used; p; , = B; x 04/0, = 0.35 x (0.12)%(0.18)2 = 0.156 = 0.2. B. Correct because B; = p; , x 0/0, Where p; , denotes the"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 88,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "A bank determines that its value at risk (VaR) is ￡5 million at 5% for one day. The bank is expecting a minimum loss of ￡5 million once every:",
+    "options": {
+      "A": "5 business days",
+      "B": "13 business days.",
+      "C": "20 business days"
+    },
+    "answer": "C",
+    "source_solution_page": 88,
+    "source_solution_number": 88,
+    "solution_preview": "Solution -88- A. Incorrect because with a probability of 5% and a measurement period of one day, we can interpret the bank’s VaR as expecting a minimum loss of £5 million once every 20 business days. B. Incorrect because with a probability of 5% and a measurement period of one day, we can interpret the bank’s VaR as ex"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 89,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "A good risk management process should:",
+    "options": {
+      "A": "predict when a crisis will occur.",
+      "B": "consider the balance between expected returns and losses.",
+      "C": "only consider losses occurring from events that have a high likelihood."
+    },
+    "answer": "B",
+    "source_solution_page": 89,
+    "source_solution_number": 89,
+    "solution_preview": "Solution -89- A. Incorrect because risk management is not even about predicting risks. \"The Doctrine of No Surprises’ is a key mantra among many risk managers, but it does not mean they are expected to predict what will happen. For example, a risk manager of a bank would not have been expected to know that a real estat"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 91,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor has a 15-year time horizon but needs to withdraw funds from her portfolio in one year's time to pay for tuition fees. Which of the following investments is most suitable to cover the investor's liquidity requirement due to the tuition fees?",
+    "options": {
+      "A": "Commercial paper",
+      "B": "Private equity securities",
+      "C": "Large-capitalization stocks"
+    },
+    "answer": "A",
+    "source_solution_page": 91,
+    "source_solution_number": 91,
+    "solution_preview": "Solution -91- A. Correct because, although the investor has a time horizon of 15 years, she has liquidity needs in one year. When the client does have such a requirement, the manager should allocate part of the portfolio to cover the liability. This part of the portfolio will be invested in assets that are liquid—that "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 93,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information: Asset Market portfolio Standard Deviation of Returns 70% 35% Beta 1.8 1.0 The covariance between the returns of the asset and the market is closest to:",
+    "options": {
+      "A": "0.22.",
+      "B": "0.40.",
+      "C": "0.90."
+    },
+    "answer": "A",
+    "source_solution_page": 93,
+    "source_solution_number": 93,
+    "solution_preview": "Solution -93- A. Correct because, given the beta of an asset (B,), the covariance between the asset returns (R;) and the market portfolio returns (R,,) is given by: Cov(R;,R,) = Bix 0,2=1.8 x 0.352=0.22. B. Incorrect because it is the systematic variance of the portfolio; B? x 0,2 = 1.82 x 0.352 = 0.40. C. Incorrect be"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 94,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "A security with a beta of 1.5 has an expected return of 11% according to the CAPM. If the risk-free rate is 2%, the market risk premium is closest to:",
+    "options": {
+      "A": "4.0%.",
+      "B": "6.0%.",
+      "C": "7.3%."
+    },
+    "answer": "B",
+    "source_solution_page": 94,
+    "source_solution_number": 94,
+    "solution_preview": "Solution -94- A. Incorrect because it uses an incorrect CAPM equation to calculate the expected return of a security as E(R;) = Rf+ Bj x E(Ry,), such that E(R,,) = [E(R;) — Rfl/Bi = (0.11 — 0.02)/1.5 = 0.06 = 6%. Since the market risk premium is Rm— Ry, it follows that the market risk premium is calculated as 6% — 2% ="
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 96,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "For an equally weighted portfolio, an increase in the correlations between asset returns most likely decreases the:",
+    "options": {
+      "A": "portfolio's expected return.",
+      "B": "portfolio's standard deviation of returns.",
+      "C": "level of risk reduction provided by the portfolio."
+    },
+    "answer": "C",
+    "source_solution_page": 96,
+    "source_solution_number": 96,
+    "solution_preview": "Solution -96- A. Incorrect because the equally weighted portfolio's return is the same as the return on the randomly selected security. Thus, a portfolio's expected return is not influenced by the correlations between assets. The portfolio return varies with weights but is unaffected by the correlation coefficient. B. "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 97,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "An adviser gathers the following information about a client's retirement income needs: l The current balance of the client's retirement fund is $150,000. l The client plans to retire in 15 years' time. l $500,000 in today's money is needed to fund retirement. l No further retirement fund contributions will be made. Inflation is expected to average 2% per year over the next 15 years. Based only on the above information and ignoring taxes, the minimum annual rate of return required to meet the client's retirement income objective is closest to:",
+    "options": {
+      "A": "6.2%.",
+      "B": "8.4%.",
+      "C": "10.5%."
+    },
+    "answer": "C",
+    "source_solution_page": 97,
+    "source_solution_number": 97,
+    "solution_preview": "Solution -97- A. Incorrect because it adjusts for inflation in the wrong direction, i.e. it assumes that, in order to reach $500,000 in 15 years’ time, we must equate $500,000 to $150,000 x 1.025 x (1 + r)'S, which yields: r= [$500,000/($150,000 x 1.02\"9)]\"15 — 1 = 0.062 = 6.2%. Alternatively, after calculating the nom"
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 98,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "As the number of assets in an equally weighted portfolio becomes large, the portfolio's variance of returns most likely approaches:",
+    "options": {
+      "A": "Zero.",
+      "B": "the average variance of the individual assets 'returns.",
+      "C": "the average covariance between the individual assets' returns."
+    },
+    "answer": "C",
+    "source_solution_page": 98,
+    "source_solution_number": 98,
+    "solution_preview": "Solution -98- A. Incorrect because for portfolios with a large number of assets, covariance among the assets accounts for almost all of the portfolio’s risk. B. Incorrect because the contribution of the average variance of the individual assets to the total portfolio variance becomes negligible as the number of assets "
+  },
+  {
+    "source_subject": "组合管理",
+    "source_number": 99,
+    "subject": "Portfolio",
+    "concept": "Portfolio Management Imported Bank",
+    "difficulty": "Medium",
+    "content": "In risk management, which of the following should be taken into account when determining an enterprise's risk tolerance?",
+    "options": {
+      "A": "Management compensation",
+      "B": "The enterprise's value at risk (VaR)",
+      "C": "The government and regulatory landscape"
+    },
+    "answer": "C",
+    "source_solution_page": 99,
+    "source_solution_number": 99,
+    "solution_preview": "Solution -99- A. Incorrect because, in the context of risk management, certain factors should not determine risk tolerance, but in many cases they do. Personal motivations, beliefs, and agendas of board members (the agency problem); company size; whether the market environment seems stable; short-term pressures; and ma"
+  }
+]

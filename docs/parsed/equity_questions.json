@@ -1,0 +1,1855 @@
+[
+  {
+    "source_subject": "股权投资",
+    "source_number": 1,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A firm reports negative earnings for the year just ended. The price multiple of the firm's stock that is least likely to be meaningful is:",
+    "options": {
+      "A": "trailing price to earnings.",
+      "B": "price to cash flow.",
+      "C": "leading price to earnings."
+    },
+    "answer": "A",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Correct. Negative earnings in the last year result in a negative ratio of trailing price to earnings and are not meaningful. Practitioners may use the ratio of (1) current price to cash flow or (2) leading price to earnings by replacing last year’s loss with forecasted earnings. B. Incorrect. Alternativ"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 3,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor writes a put option on FTSE 100 Index futures. Which of the following best describes the investor's position with respect to the put contract and her exposure to the underlying index future, respectively?",
+    "options": {
+      "A": "Long, short",
+      "B": "Short, long",
+      "C": "Short, short"
+    },
+    "answer": "B",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect. The investor has a short position in the put contract, not a long position, because she suffers a loss when the quoted price of the contract increases. The investor has a long exposure to the underlying index future, not a short position, because she benefits when its quoted price increases ("
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 4,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following financial intermediaries is most likely to provide liquidity service to its clients?",
+    "options": {
+      "A": "Brokers",
+      "B": "Dealers",
+      "C": "Exchanges"
+    },
+    "answer": "B",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Incorrect. Brokers are agents who fill orders for their clients. They do not trade with their clients. B. Correct. The service that dealers provide is liquidity. Liquidity is the ability to buy or sell with low transaction costs when investors want to trade. By allowing their clients to trade when they "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 6,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Depreciation expense is best used in forecasting:",
+    "options": {
+      "A": "growth capital expenditure only.",
+      "B": "maintenance capital expenditure only.",
+      "C": "both growth capital expenditure and maintenance capital expenditure."
+    },
+    "answer": "B",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Incorrect because depreciation expense can serve as the basis for maintenance capital expenditures, as it is management's estimate of the cost of fixed assets expensed on the income statement in a manner that tracks its use. Growth capital expenditure forecasts are more discretionary and are tied to man"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 8,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about scenario analysis is most accurate?",
+    "options": {
+      "A": "Scenario analysis provides a point estimate forecast",
+      "B": "Forecast scenarios can be compared to forecasts implied by current valuations",
+      "C": "Generic risk factors in scenario analysis are assumed to affect all companies in the same way"
+    },
+    "answer": "B",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because rather than develop single point estimate forecasts, analysts make several forecast scenarios that vary based on different outcomes with respect of key risk factors. B. Correct because investors compare these scenarios with other analysts’ (e.g., sell-side analysts) forecasts for a com"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 9,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which financial statement forecasting approach is best suited for companies in highly cyclical industries?",
+    "options": {
+      "A": "Historical results",
+      "B": "Management guidance",
+      "C": "Analyst's discretionary forecasts"
+    },
+    "answer": "C",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Incorrect because historical results are best suited for companies’ relative insensitivity to changes in macroeconomic factors. Using historical results may be appropriate for companies operating in industries where the analyst does not expect the industry structure (e.g., Porter's Five Forces, PESTLE i"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 10,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Downside and upside risk factors are most likely included in:",
+    "options": {
+      "A": "an initial company research report only.",
+      "B": "a subsequent company research report only.",
+      "C": "both initial and subsequent research reports."
+    },
+    "answer": "C",
+    "source_solution_page": 10,
+    "source_solution_number": 10,
+    "solution_preview": "Solution -10- A. Incorrect because downside and upside risk factors are part of the company research report element \"Risks\" which is not only part of the initial company research report elements but also listed amongst the five elements for the subsequent company research report: 1. Front Matter, 2. Recommendation, 3. "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 11,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A natural resources company having access to cheap energy most likely will be able to sell its output:",
+    "options": {
+      "A": "at market price.",
+      "B": "above market price.",
+      "C": "at a price unilaterally set by management."
+    },
+    "answer": "A",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Correct because in the most competitive markets, where firms are selling nearly identical products, firms are price takers—that is, price is dictated by the forces of supply and demand—and all firms generally sell at the same price, i.e. the prevailing market price. Other attributes of highly competiti"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 12,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor considers the following certificates of deposit (CDs) available for purchase at face value: CD Interest Rate 2.2% 3.3% 4.4% If each CD has the same maturity and default risk, the opportunity cost of investing in CD 1 is closest to:",
+    "options": {
+      "A": "Debt issuances",
+      "B": "Share repurchases",
+      "C": "Positive net working capital"
+    },
+    "answer": "A",
+    "source_solution_page": 12,
+    "source_solution_number": 12,
+    "solution_preview": "Solution -12- A. Correct because issuing debt will raise money for a company and so is a source of capital, not a use. B. Incorrect because share repurchases are a use, not a source, of capital. In other words, a company will need to use its resources (capital) to repurchase the shares. C. Incorrect because a positive "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 13,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Clearing instructions for an order most likely indicate:",
+    "options": {
+      "A": "how to fill the order.",
+      "B": "when the order may be filled.",
+      "C": "how to arrange the settlement of the trade."
+    },
+    "answer": "C",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because execution instructions indicate how to fill the order. B. Incorrect because validity instructions indicate when the order may be filled. C. Correct because clearing instructions indicate how to arrange the final settlement of the trade. Equity Investments = compare execution, validity"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 14,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about forecasting selling, general and administrative (SG&A)expenses is most accurate?",
+    "options": {
+      "A": "General corporate costs are mostly variable costs",
+      "B": "Selling and distribution expenses can be modeled as a percentage of sales",
+      "C": "Overall SG&A expenses have a more direct relationship with revenues than cost of goods sold"
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because general corporate costs are more fixed costs and might be better modeled using a fixed growth rate based on expected wage inflation. B. Correct because selling and distribution expenses often have a large variable component and can be modeled as a percentage of sales. C. Incorrect bec"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 15,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Preference shares most likely rank above common shares with respect to:",
+    "options": {
+      "A": "voting rights",
+      "B": "sharing in the operating performance of the company.",
+      "C": "the distribution of the company's net assets upon liquidation."
+    },
+    "answer": "C",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because preference shares do not have any voting rights, unless explicitly allowed for at issuance. B. Incorrect because preference shareholders generally do not share in the operating performance of the company. C. Correct because preference shares (or preferred stock) rank above common shar"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 16,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A free-cash-flow-to-equity model is a(n):",
+    "options": {
+      "A": "multiplier model.",
+      "B": "present value model.",
+      "C": "asset-based valuation model."
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because a FCFE model is an example of a present value model, while multiplier models are based chiefly on share price multiples or enterprise value multiples. B. Correct because present value models include free-cash-flow-to-equity models. C. Incorrect because a FCFE model is an example of a "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 17,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about an equal-weighted index composed of three securities: Security Beginning of Period End of Period Price Total Dividends Price (€) (€) (€) The price return of the index is closest to:",
+    "options": {
+      "A": "20%",
+      "B": "27%.",
+      "C": "38%."
+    },
+    "answer": "B",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because 20% is the price return for a price-weighted index. « Summation of end of period price for the three securities = (18+15+21) = 54. + Summation of beginning of period price for the three securities = (20+10+15) = 45. » Price return = (54/45) -1=0.2 = 20%. B. Correct because 26.67% is t"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 18,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A limit order book (in € per share) has the following order prices: Bids Asks 48.20 48.00 47.85 47.70 A sell order is behind the market at a price of.",
+    "options": {
+      "A": "€47.70.",
+      "B": "€48.00.",
+      "C": "€48.20."
+    },
+    "answer": "C",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because a sell order at 47.70 would not be described as behind the market. Instead it would be the best offer at the market. A buy order at 47.70 would be described as behind the market. B. Incorrect because the lowest ask in the market is the best offer. A sell order at 48.00 would be the be"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 19,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, the preference share with the lowest certainty of future cash flows and the greatest potential risk for investors is most likely.",
+    "options": {
+      "A": "putable with non-cumulative dividends.",
+      "B": "non-callable with cumulative dividends.",
+      "C": "callable with non-cumulative dividends."
+    },
+    "answer": "C",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because from an investor's point of view, putable common or preference shares are less risky than their callable or non-callable counterparts. They do not expose the investor to the greatest potential risk. Also, dividends on cumulative preference shares accrue so that if the company decides "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 20,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The index weighting method that under represents securities that constitute the largest fraction of the target market value is most likely the:",
+    "options": {
+      "A": "price-weighting method.",
+      "B": "equal-weighting method.",
+      "C": "market-capitalization-weighting method."
+    },
+    "answer": "B",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Incorrect because the value of the price-weighted index is determined by dividing the sum of the security values by the divisor, which is typically set at inception to equal the initial number of securities in the index. The constituent that has the highest price, also has the highest weighting and thu"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 30,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, a reverse stock split results in:",
+    "options": {
+      "A": "a decrease in the number of shares and an increase in the share price.",
+      "B": "an increase in the number of shares and a decrease in the share price.",
+      "C": "an increase in the number of shares and an increase in the share price."
+    },
+    "answer": "A",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Correct because a reverse stock split involves a reduction in the number of shares outstanding with a corresponding increase in share price. B. Incorrect because this describes a stock split, not a reverse stock split. A stock split involves an increase in the number of shares outstanding with a conseq"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 31,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, which of the following has the same effect on shareholders' wealth as a cash dividend?",
+    "options": {
+      "A": "A stock split",
+      "B": "A stock dividend",
+      "C": "A share repurchase"
+    },
+    "answer": "C",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because in contrast to stock dividends and stock splits, share repurchases are an alternative to cash dividend payments. B. Incorrect because in contrast to stock dividends and stock splits, share repurchases are an alternative to cash dividend payments. C. Correct because a share repurchase "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 33,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, which of the following are equivalent to stock dividends in terms of the economic effect on the company and shareholders?",
+    "options": {
+      "A": "Stock splits",
+      "B": "Cash dividends",
+      "C": "Share repurchases"
+    },
+    "answer": "A",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Correct because a stock dividend divides the “pie” (the market value of shareholders’ equity) into smaller pieces without affecting the value of the pie or any shareholder's proportional ownership in the company. Thus, stock dividends are not relevant for valuation. Stock splits and reverse stock split"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 34,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Asset-based valuation most likely uses estimates of the company's:",
+    "options": {
+      "A": "assets only.",
+      "B": "assets and liabilities only.",
+      "C": "assets, liabilities and projected cash flow."
+    },
+    "answer": "B",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Incorrect because an asset-based valuation of a company uses estimates of the market or fair value of the company's assets and liabilities. B. Correct because an asset-based valuation of a company uses estimates of the market or fair value of the company's assets and liabilities. C. Incorrect because a"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 35,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The dividend discount model assumes that dividends are paid:",
+    "options": {
+      "A": "quarterly.",
+      "B": "half yearly.",
+      "C": "at the end of each year."
+    },
+    "answer": "C",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Incorrect because according to the dividend discount model, each year's dividend D;, is the expected dividend in year t, assumed to be paid at the end of the year, not at the beginning of each year. B. Incorrect because according to the dividend discount model, each year's dividend D, is the expected d"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 36,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company and its common stock: Forward P/E Required rate of return 12% Dividend growth rate 4% Using the Gordon growth model, the company's dividend payout ratio is closest to:",
+    "options": {
+      "A": "8%.",
+      "B": "33%.",
+      "C": "64%."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because it confuses the dividend payout ratio with the dividend yield in the Gordon growth model equation resulting in: D/Py=r—g=0.12-0.04 =0.08 = 8%. B. Incorrect because it confuses the dividend payout ratio as the dividend growth rate divided by the required rate of return, resulting in p "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 37,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Asset-based valuation models are most appropriate for companies with a high proportion of.",
+    "options": {
+      "A": "illiquid assets.",
+      "B": "current assets.",
+      "C": "intangible assets."
+    },
+    "answer": "B",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because illiquid assets would not have easily determinable market (fair) values and would be very difficult to analyze using asset valuation methods. B. Correct because asset-based valuations work well for companies that do have a high proportion of current assets and current liabilities. C. "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 38,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Both equity and fixed income indexes can be categorized according to the:",
+    "options": {
+      "A": "currency of payments.",
+      "B": "issuer's economic sector.",
+      "C": "degree of inflation protection."
+    },
+    "answer": "B",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because this feature is specific to fixed income indexes. B. Correct because both equity and fixed income indexes can be constructed according to sector. Similar to equities, fixed-income securities can be categorized according to the issuer's economic sector, the issuer's geographic region, "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 39,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Trading by arbitrageurs most likely.",
+    "options": {
+      "A": "reduces liquidity.",
+      "B": "increases pricing discrepancies.",
+      "C": "contributes to market efficiency."
+    },
+    "answer": "C",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because arbitrageurs provide liquidity to buyers and sellers who arrive at different markets at the same time. They move liquidity across markets. Arbitrageurs provide liquidity to the markets because they make it easier for buyers and sellers to trade when and where they want to trade. B. In"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 41,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Decreased market efficiency is most likely associated with an increase in:",
+    "options": {
+      "A": "transaction costs.",
+      "B": "financial disclosure.",
+      "C": "the number of market participants."
+    },
+    "answer": "A",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Correct because an increase in transaction costs will increase the price discrepancy between market price and efficient price. Higher transaction costs make it more expensive for traders to exploit market inefficiencies, thereby decreasing market efficiency. Inefficiencies may also be unexploitable if "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 44,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "As time passes after inception, the value of the price version of an index is:",
+    "options": {
+      "A": "less than the value of the total return version.",
+      "B": "equal to the value of the total return version.",
+      "C": "greater than the value of the total return version."
+    },
+    "answer": "A",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Correct because at inception, the values of the price and total return versions of an index are equal. As time passes, however, the value of the total return index will exceed the value of the price return index. B. Incorrect because at inception, the values of the price and total return versions of an"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 45,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to behavioral finance, which of the following is least likely a behavioral bias used to explain pricing anomalies?",
+    "options": {
+      "A": "Risk aversion",
+      "B": "Loss aversion",
+      "C": "Overconfidence"
+    },
+    "answer": "A",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Correct because behavioral finance allows for the possibility that the dislike for risk is not symmetrical, in contrast to the more general models where researchers assume that investors do not like risk (risk aversion), whether the risk is that returns are higher than expected or lower than expected. "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 46,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Companies issue equity securities for which of the following purpose(s)?",
+    "options": {
+      "A": "Making acquisitions only",
+      "B": "Ensuring that debt covenants are met only",
+      "C": "Both making acquisitions and ensuring that debt covenants are met"
+    },
+    "answer": "C",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because companies issue equity to both make acquisitions and ensure that debt covenants are met. B. Incorrect because companies issue equity to both make acquisitions and ensure that debt covenants are met. C. Correct because companies issue equity to both make acquisitions and ensure that de"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 48,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Convertible preference shares most likely.",
+    "options": {
+      "A": "are riskier than the underlying common shares for investors.",
+      "B": "allow investors to benefit from a rise in the price of the common shares.",
+      "C": "are issued primarily by companies of lower risk and used as a financing option."
+    },
+    "answer": "B",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because preference shares (or preferred stock) rank above common shares with respect to the payment of dividends and the distribution of the company’s net assets upon liquidation. Their [convertible preference shares'] price is less volatile than the underlying common shares because the divid"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 49,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Industries whose revenues and profits are least affected by fluctuations in the overall economy are most likely:",
+    "options": {
+      "A": "growth industries.",
+      "B": "cyclical industries.",
+      "C": "defensive industries."
+    },
+    "answer": "C",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because growth industries would include industries with specific demand dynamics that are so strong that they override the significance of broad economic or other external factors and generate growth regardless of overall economic conditions, although their rates of growth may slow during an "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 60,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An increase in shares held by controlling shareholders most likely impacts the constituent weightings of a(n):",
+    "options": {
+      "A": "price-weighted index.",
+      "B": "equal-weighted index.",
+      "C": "float-adjusted market-capitalization-weighted index."
+    },
+    "answer": "C",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because in price weighting, the weight on each constituent security is determined by dividing its price by the sum of all the prices of the constituent securities, which means the lower free float (due to increased weight of controlling shareholders) has no impact on constituent weights. B. I"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 62,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Over time, which of the following indexes most likely has portfolio weights that shift away from securities that have increased in relative value and toward securities that have fallen in relative value? A:",
+    "options": {
+      "A": "price-weighted index",
+      "B": "fundamentally weighted index",
+      "C": "market-capitalization-weighted index"
+    },
+    "answer": "B",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Incorrect because the main disadvantage of price weighting is that it results in arbitrary weights for each security. It does not have a contrarian effect. B. Correct because fundamentally weighted indexes generally will have a contrarian effect’ in that the portfolio weights will shift away from secur"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 63,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following data for three companies in the same industry (in millions): Company Enterprise Value Earnings Before Interest, Taxes, (EV) Depreciation, &Amortization (EBITDA) $100 $8 $150 $10 $200 $15 Based on enterprise value multiples, which of the three companies is likely the most undervalued?",
+    "options": {
+      "A": "Company 1",
+      "B": "Company 2",
+      "C": "Company 3"
+    },
+    "answer": "A",
+    "source_solution_page": 63,
+    "source_solution_number": 63,
+    "solution_preview": "Solution -63- A. Correct because EV is often viewed as the cost of a takeover and EBITDA is a proxy for operating cash flow. Companies with relatively low EV/EBITDA multiples are likely to be undervalued. Company 1 has the lowest EV/EBITDA multiple among the three. Company 1: EV/EBITDA = 100,000,000 / 8,000,000 = 12.5;"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 67,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Fundamental analysis most likely.",
+    "options": {
+      "A": "uses stock price patterns to trade.",
+      "B": "is an input for passive portfolio management.",
+      "C": "helps participants understand the value implications of information."
+    },
+    "answer": "C",
+    "source_solution_page": 67,
+    "source_solution_number": 67,
+    "solution_preview": "Solution -67- A. Incorrect because fundamental analysis involves the estimation of an asset's value using company data, such as earnings and sales forecasts and not stock price patterns. Instead, technical analysis is the use of price patterns in attempt to profit from them. B. Incorrect because fundamental analysis is"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 68,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is considered an external influence on industry growth?",
+    "options": {
+      "A": "Social trends",
+      "B": "Barriers to entry",
+      "C": "Industry concentration"
+    },
+    "answer": "A",
+    "source_solution_page": 68,
+    "source_solution_number": 68,
+    "solution_preview": "Solution -68- A. Correct because external factors affecting an industry's growth include macroeconomic, technological, demographic, governmental, and social influences. B. Incorrect because barriers to entry are considered internal factors affecting an industry, while external factors affecting an industry's growth inc"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 69,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a weak-form efficient market, which of the following information is reflected in security prices?",
+    "options": {
+      "A": "Historical prices only",
+      "B": "Historical prices and historical trading volumes only",
+      "C": "Historical prices, historical trading volumes, and current earnings"
+    },
+    "answer": "B",
+    "source_solution_page": 69,
+    "source_solution_number": 69,
+    "solution_preview": "Solution -69- A. Incorrect because in the weak-form efficient market hypothesis, security prices fully reflect all past market data, which refers to all historical price and trading volume information. This answer is incomplete as it does not include trading volume information. B. Correct because in the weak-form effic"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 81,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Industry classification systems are developed and used by:",
+    "options": {
+      "A": "commercial entities only.",
+      "B": "governmental agencies only.",
+      "C": "both commercial entities and governmental agencies."
+    },
+    "answer": "C",
+    "source_solution_page": 81,
+    "source_solution_number": 81,
+    "solution_preview": "Solution -81- A. Incorrect because industry classification systems are developed and used by both commercial entities and various governmental agencies. B. Incorrect because industry classification systems are developed and used by both commercial entities and various governmental agencies. C. Correct because industry "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 82,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor gathers the following information about a company and its common stock: Current dividend per share (D0) $1.00 Dividend payout ratio 60% ROE 12% If the required rate of return is 10%, using the Gordon growth model, the intrinsic value per share of the stock is closest to:",
+    "options": {
+      "A": "$14.56.",
+      "B": "$19.23.",
+      "C": "$20.15."
+    },
+    "answer": "C",
+    "source_solution_page": 82,
+    "source_solution_number": 82,
+    "solution_preview": "Solution -82- A. Incorrect because, if ROE is used instead of the required rate of return, the intrinsic value = $1.048/(0.12 — 0.048) = $1.048/0.072 = $14.56. B. Incorrect because, if D; is used instead of D;, the intrinsic value = $1.00/(0.10 — 0.048) = $1.00/0.052 ~ $19.23. C. Correct because intrinsic value = V, = "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 83,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the efficient market hypothesis, if market prices reflect private information, the market is most likely",
+    "options": {
+      "A": "strong-form efficient.",
+      "B": "weak-form efficient only.",
+      "C": "semi-strong-form efficient, but not strong-form efficient."
+    },
+    "answer": "A",
+    "source_solution_page": 83,
+    "source_solution_number": 83,
+    "solution_preview": "Solution -83- A. Correct because in the case of a strong-form efficient market, insiders would not be able to earn abnormal returns from trading on the basis of private information. Market prices reflect private information under strong form market efficiency. B. Incorrect because it is possible to earn abnormal profit"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 84,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The Global Industry Classification Standard's broadest level of classification is a(n):",
+    "options": {
+      "A": "sector.",
+      "B": "industry.",
+      "C": "industry group."
+    },
+    "answer": "A",
+    "source_solution_page": 84,
+    "source_solution_number": 84,
+    "solution_preview": "Solution -84- A. Correct because in the GICS each company is assigned to a sub-industry according to its principal business activity. Each sub-industry belongs to a particular industry; each industry belongs to an industry group; and each group belongs to a sector. In June 2009, the GICS classification structure compri"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 85,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In which of the following forms of market efficiency are investors able to consistently outperform the market using fundamental analysis?",
+    "options": {
+      "A": "Weak-form market efficiency",
+      "B": "Semi-strong-form market efficiency",
+      "C": "Strong-form market efficiency"
+    },
+    "answer": "A",
+    "source_solution_page": 85,
+    "source_solution_number": 85,
+    "solution_preview": "Solution -85- A. Correct because in the weak form of market efficiency, market prices reflect all past market data; however, it does not incorporate all public information. Therefore, investors may use fundamental analysis to outperform the market. B. Incorrect because in a semi-strong market, all public information - "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 86,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following indexes are regularly rebalanced by the index provider?",
+    "options": {
+      "A": "Price-weighted indexes only",
+      "B": "Equal-weighted indexes only",
+      "C": "Both price-weighted indexes and equal-weighted indexes"
+    },
+    "answer": "B",
+    "source_solution_page": 86,
+    "source_solution_number": 86,
+    "solution_preview": "Solution -86- A. Incorrect because price-weighted indexes are not rebalanced because the weight of each constituent security is determined by its price. B. Correct because rebalancing is necessary because the weights of the constituent securities change as their market prices change. The weights of the securities in th"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 87,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following best describes an industry-level force in a thorough industry analysis?",
+    "options": {
+      "A": "Threat of new entrants",
+      "B": "Demographic influences",
+      "C": "Technological influences"
+    },
+    "answer": "A",
+    "source_solution_page": 87,
+    "source_solution_number": 87,
+    "solution_preview": "Solution -87- A. Correct because industry-level forces driving industry competition include: threat of new entrants, substitution threats, customer and supplier bargaining forces, the competitive forces in the industry (rivalry), life-cycle issues, and business-cycle considerations. B. Incorrect because macro forces (r"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 88,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a price-weighted index composed of three stocks: Stock Outstanding Beginning of Dividends per End of Period Shares Period Price Share Price 10,000 $25.00 $2.00 $20.00 40,000 $10.00 $0.50 $13.50 50,000 $10.00 $0.00 $14.00 The index's price return is closest to:",
+    "options": {
+      "A": "5.6%.",
+      "B": "11.1%.",
+      "C": "25.2%."
+    },
+    "answer": "A",
+    "source_solution_page": 88,
+    "source_solution_number": 88,
+    "solution_preview": "Solution -88- A. Correct because it is the price return for the price-weighted index of the three stocks and is computed as follows: The price return of an index is expressed as PR, = ERI: \"VPRIo _ VPRIz _ 4 x VeRIo VeRIo where: Very = value of the price return index at the end of the period (EOP) = sum of prices at EO"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 89,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Commercial industry classification systems are most likely updated:",
+    "options": {
+      "A": "less frequently than government classification systems.",
+      "B": "as frequently as government classification systems.",
+      "C": "more frequently than government classification systems."
+    },
+    "answer": "C",
+    "source_solution_page": 89,
+    "source_solution_number": 89,
+    "solution_preview": "Solution -89- A. Incorrect because most government and commercial classification systems are reviewed and, if necessary, updated from time to time. Generally, commercial classification systems are adjusted more frequently than government classification systems, which may be updated only every five years or so. B. Incor"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 90,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company's net income available to ordinary shareholders divided by the average total book value of equity is best described the:",
+    "options": {
+      "A": "company's intrinsic value.",
+      "B": "company's return on equity.",
+      "C": "minimum required rate of return of investors in the company's equity."
+    },
+    "answer": "B",
+    "source_solution_page": 90,
+    "source_solution_number": 90,
+    "solution_preview": "Solution -90- A. Incorrect because intrinsic value refers to the true value of an asset. And a primary means to estimate a company’s true or intrinsic value is the present value of its future projected cash flows. B. Correct because return on equity (ROE) is computed as net income available to ordinary shareholders (i."
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 91,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A world equity index is most likely considered a:",
+    "options": {
+      "A": "style index",
+      "B": "sector index.",
+      "C": "multi-market index."
+    },
+    "answer": "C",
+    "source_solution_page": 91,
+    "source_solution_number": 91,
+    "solution_preview": "Solution -91- A. Incorrect because style indexes represent groups of securities classified according to market capitalization, value, growth, or a combination of these characteristics. They are intended to reflect the investing styles of certain investors, such as the growth investor, value investor, and small-cap inve"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 93,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A three-stage dividend discount model is most appropriate for valuing a company that is:",
+    "options": {
+      "A": "mature.",
+      "B": "transitioning to maturity.",
+      "C": "young and entering the growth phase."
+    },
+    "answer": "C",
+    "source_solution_page": 93,
+    "source_solution_number": 93,
+    "solution_preview": "Solution -93- A. Incorrect because one can make the case that a three-stage DDM would be most appropriate for a fairly young company, one that is just entering the growth phase, which would not be characteristic of a mature company. B. Incorrect because one can make the case that a three-stage DDM would be most appropr"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 94,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company's management is most likely able to directly influence the company's:",
+    "options": {
+      "A": "book value.",
+      "B": "market value.",
+      "C": "intrinsic value."
+    },
+    "answer": "A",
+    "source_solution_page": 94,
+    "source_solution_number": 94,
+    "solution_preview": "Solution -94- A. Correct because management's decisions directly influence a company's net income, they also directly influence its book value of equity. B. Incorrect because management actions can only indirectly affect the market value of its equity. The market value of the company's equity reflects the collective an"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 95,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In contrast to the market value of an equity security, intrinsic value is most likely.",
+    "options": {
+      "A": "not known with certainty.",
+      "B": "constant throughout the life of the security.",
+      "C": "determined by the intersection of supply and demand."
+    },
+    "answer": "A",
+    "source_solution_page": 95,
+    "source_solution_number": 95,
+    "solution_preview": "Solution -95- A. Correct because market value is the price at which an asset can currently be bought or sold. Intrinsic value (sometimes called fundamental value) is, broadly speaking, the value that would be placed on it by investors if they had a complete understanding of the asset's investment characteristics. Intri"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 96,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Short sellers are most likely exposed to:",
+    "options": {
+      "A": "unlimited gains and limited losses.",
+      "B": "limited gains and unlimited losses.",
+      "C": "unlimited gains and unlimited losses."
+    },
+    "answer": "B",
+    "source_solution_page": 96,
+    "source_solution_number": 96,
+    "solution_preview": "Solution -96- A. Incorrect because the potential gains on a short position are limited to no more than 100 percent whereas the potential losses are unbounded. B. Correct because short sellers create short positions in securities by borrowing securities from security lenders who are long holders. The short sellers then "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 97,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In which markets are government bills most likely traded?",
+    "options": {
+      "A": "Money markets",
+      "B": "Capital markets",
+      "C": "Alternative investment markets"
+    },
+    "answer": "A",
+    "source_solution_page": 97,
+    "source_solution_number": 97,
+    "solution_preview": "Solution -97- A. Correct because money markets trade debt instruments maturing in one year or less. The most common such instruments are repurchase agreements, negotiable certificates of deposit, government bills. B. Incorrect because capital markets trade instruments of longer duration, such as bonds and equities. Whe"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 98,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Enterprise value is most likely associated with:",
+    "options": {
+      "A": "multiplier models.",
+      "B": "present value models.",
+      "C": "asset-based valuation models."
+    },
+    "answer": "A",
+    "source_solution_page": 98,
+    "source_solution_number": 98,
+    "solution_preview": "Solution -98- A. Correct because multiplier models are based chiefly on share price multiples or enterprise value multiples. Enterprise value (EV) multiples have the form (Enterprise value)/(Value of a fundamental variable). Two possible choices for the denominator are earnings before interest, taxes, depreciation, and"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 99,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A characteristic of real assets is that they most likely:",
+    "options": {
+      "A": "trade in liquid markets.",
+      "B": "are inexpensive to manage.",
+      "C": "are unique assets with different attributes."
+    },
+    "answer": "C",
+    "source_solution_page": 99,
+    "source_solution_number": 99,
+    "solution_preview": "Solution -99- A. Incorrect because real assets tend to trade in very illiquid markets. B. Incorrect because investments in real assets generally require substantial management to ensure that the assets are maintained and used efficiently. Investment managers investing in such assets must either hire personnel to manage"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 100,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a European investor believes the US equity market will decline in the next three months, the transaction most likely to allow the investor to profit from this view is the purchase of a:",
+    "options": {
+      "A": "put option.",
+      "B": "call option.",
+      "C": "currency swap"
+    },
+    "answer": "A",
+    "source_solution_page": 100,
+    "source_solution_number": 100,
+    "solution_preview": "Solution -100- A. Correct because option holders generally will exercise call options if the strike price is below the market price of the underlying instrument, in which case, they will be able to buy at a lower price than the market price. Similarly, they will exercise put options if the strike price is above the und"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 101,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If the ability of clients to identify competent agents increases, the need for regulation most likely.",
+    "options": {
+      "A": "Decreases",
+      "B": "remains the same.",
+      "C": "increases."
+    },
+    "answer": "A",
+    "source_solution_page": 101,
+    "source_solution_number": 101,
+    "solution_preview": "Solution -101- A. Correct because regulation would not be necessary if customers could identify competent agents and effectively measure their performance. Therefore an increase in client ability to identify competent agents would reduce the need for regulation. B. Incorrect because the clients’ difficulty in identifyi"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 102,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following book value information about a company and its common shares: Inventories €20 million Net fixed assets €80 million Total assets €150 million Total liabilities €90 million Shares outstanding 4 million The analyst estimates the market value of net fixed assets to be 125% of book value and the market value of inventories to be 90% of book value. If the stock is currently trading at €19.50 per share, the asset-based value per share is most likely.",
+    "options": {
+      "A": "less than the market price.",
+      "B": "equal to the market price.",
+      "C": "greater than the market price."
+    },
+    "answer": "B",
+    "source_solution_page": 102,
+    "source_solution_number": 102,
+    "solution_preview": "Solution -102- A. Incorrect because the unadjusted, not adjusted, asset-based value per share is less than the market price: (Total assets — total liabilities) / shares outstanding = (150 — 90) / 4 = 15.00. B. Correct because the asset-based per share value is: market value of assets less market value of liabilities = "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 103,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The book value of a company's equity is:",
+    "options": {
+      "A": "the present value of its future cash flows.",
+      "B": "the difference between its total assets and total liabilities.",
+      "C": "its share price multiplied by the number of outstanding shares."
+    },
+    "answer": "B",
+    "source_solution_page": 103,
+    "source_solution_number": 103,
+    "solution_preview": "Solution -103- A. Incorrect because intrinsic value is often defined as the present value of all expected future cash flows of the asset. B. Correct because the book value of a company’s equity is the difference between its total assets and total liabilities. C. Incorrect because this the total market value of equity ("
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 104,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company's ROE most likely decreases if shareholders' equity increases at:",
+    "options": {
+      "A": "a lower rate than net income.",
+      "B": "the same rate as net income.",
+      "C": "a higher rate than net income."
+    },
+    "answer": "C",
+    "source_solution_page": 104,
+    "source_solution_number": 104,
+    "solution_preview": "Solution -104- A. Incorrect because ROE can increase if net income increases at a faster rate than shareholders’ equity or if net income decreases at a slower rate than shareholders’ equity. If shareholder equity increases at a faster rate than net income increases, then ROE will decrease, not increase. B. Incorrect be"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 105,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An equity index representing groups of securities classified on the basis of market capitalization is most likely a:",
+    "options": {
+      "A": "style index",
+      "B": "sector index.",
+      "C": "multi-market index."
+    },
+    "answer": "A",
+    "source_solution_page": 105,
+    "source_solution_number": 105,
+    "solution_preview": "Solution -105- A. Correct because style indexes represent groups of securities classified according to market capitalization, value, growth, or a combination of these characteristics. They are intended to reflect the investing styles of certain investors, such as the growth investor, value investor, or small-cap invest"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 106,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about common shares: Company Peer Group Dividend payout ratio 40% 50% Estimated future dividend growth rate 5% 4% If the investor's required rate of return is 9%, the company's justified forward P/E is:",
+    "options": {
+      "A": "less than the peer group's justified forward P/E.",
+      "B": "the same as the peer group's justified forward P/E.",
+      "C": "greater than the peer group's justified forward P/E."
+    },
+    "answer": "B",
+    "source_solution_page": 106,
+    "source_solution_number": 106,
+    "solution_preview": "Solution -106- A. Incorrect because the company's justified forward P/E is not less than the peer group's justified forward P/E, but is the same. The company's justified forward PI/E=p /(r—g)=0.40/ (0.09 — 0.05) = 10.0. The peer group's justified forward P/E = 0.50 / (0.09 — 0.04) = 10.0. The candidate may select this "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 107,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's shares: Dividend payable per share $0.50 Ex-date 20 August Closing share price on 19 August $29.00 All else being equal, at the beginning of trading on 20 August, the company's shares will most likely trade at",
+    "options": {
+      "A": "$28.50",
+      "B": "$29.00.",
+      "C": "$29.50."
+    },
+    "answer": "A",
+    "source_solution_page": 107,
+    "source_solution_number": 107,
+    "solution_preview": "Solution -107- A. Correct because the ex-dividend date (or ex-date) is the first date that a share trades without (i.e, 'ex’) the dividend. Because buyers of a company’s shares on the ex-dividend date are no longer eligible to receive the upcoming dividend, all else being equal, on that day the company's share price im"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 108,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company's dividend payment chronology. Ex-dividend date 2 August Holder-of-record date 5 August 5 August The last date an investor can purchase the company's stock and be entitled to receive the dividend is most likely:",
+    "options": {
+      "A": "1 August.",
+      "B": "2 August",
+      "C": "4 August."
+    },
+    "answer": "A",
+    "source_solution_page": 108,
+    "source_solution_number": 108,
+    "solution_preview": "Solution -108- A. Correct because the ex-dividend date (or ex-date) is the first date that a share trades without (i.e, 'ex’) the dividend. Thus, an investor will be able to receive the company’s dividend if he purchases shares no later than on 1 August, one business day before ex-date of 2 August. B. Incorrect because"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 109,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The January effect is an example of.",
+    "options": {
+      "A": "loss aversion.",
+      "B": "an earnings surprise.",
+      "C": "a market pricing anomaly."
+    },
+    "answer": "C",
+    "source_solution_page": 109,
+    "source_solution_number": 109,
+    "solution_preview": "Solution -109- A. Incorrect because loss aversion refers to the tendency of people to dislike losses more than they like comparable gains. Some argue that behavioral theories of loss aversion can explain observed overreaction in markets. Thus loss aversion is related to behavioral finance and is not a market anomaly. B"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 110,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor gathers the following data regarding three stocks: Stock Expected Rate of Return Investor's Required Rate of Return 9% 9% 13% 11% 15% 16% All else being equal, the investor should purchase:",
+    "options": {
+      "A": "Stock 1.",
+      "B": "Stock 2.",
+      "C": "Stock 3."
+    },
+    "answer": "B",
+    "source_solution_page": 110,
+    "source_solution_number": 110,
+    "solution_preview": "Solution -110- A. Incorrect because the expected rate of return for Stock 1 is equal to the investor's required rate of return. If investors require a higher rate of return on equity than the company’s cost of equity, they would sell their shares and invest their funds elsewhere resulting in a decline in the company’s "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 111,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Behavioral finance:",
+    "options": {
+      "A": "suggests that behavioral biases only affect novice investors.",
+      "B": "provides a possible explanation for a number of pricing anomalies.",
+      "C": "relies on the assumption that people consider all available information in decision-making."
+    },
+    "answer": "B",
+    "source_solution_page": 111,
+    "source_solution_number": 111,
+    "solution_preview": "Solution -111- A. Incorrect because behavioral biases can affect all market participants, from the novice investor to the most experienced investment manager. B. Correct because the focus of much of the work in this area is on the behavioral biases that affect investment decisions. The behavior of individuals, in parti"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 112,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers and estimates the following information about a company's stock: Current dividend per share (D0) $4 Current EPS $5 Dividend growth rate 4% If the estimated stock value using the Gordon growth model is $92 per share, the required return on this stock is closest to:",
+    "options": {
+      "A": "8.35%",
+      "B": "8.52%.",
+      "C": "9.44%."
+    },
+    "answer": "B",
+    "source_solution_page": 112,
+    "source_solution_number": 112,
+    "solution_preview": "Solution -112- A. Incorrect because it incorrectly uses D, instead of D;: r=9%4/%92 + 4% = 8.348%, which is closest to 8.35%. B. Correct because the Gordon growth model is V, = D; / (r— g), where Vj is current value, D; is next year's dividend (Dy x (1 + @)), ris required return and g is growth rate. Solving this equat"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 113,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The first date that a share trades without the declared dividend is the:",
+    "options": {
+      "A": "ex-date.",
+      "B": "payable date.",
+      "C": "declaration date."
+    },
+    "answer": "A",
+    "source_solution_page": 113,
+    "source_solution_number": 113,
+    "solution_preview": "Solution -113- A. Correct because the ex-dividend date (or ex-date), the first date that a share trades without (i.e_, “ex”) the dividend. B. Incorrect because payment date (or payable date), which is the day that the company actually mails out (or electronically transfers) a dividend payment to shareholders. C. Incorr"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 114,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A $25 par value non-callable, non-convertible preferred share pays an annual dividend rate of 5%. If the required rate of return is 4%, the preferred share's intrinsic value is closest to:",
+    "options": {
+      "A": "$25.25",
+      "B": "$26.00.",
+      "C": "$31.25."
+    },
+    "answer": "C",
+    "source_solution_page": 114,
+    "source_solution_number": 114,
+    "solution_preview": "Solution -114- A. Incorrect because it is equal to the par value + 1% (the difference between the 5% dividend and the 4% required return). 25 x (1 + (0.05 — 0.04)) = $25.25. Also, if a candidate mistakenly calculates V,= (25 x 0.04) / 0.05 = $20.00, which is closest to this answer choice. B. Incorrect because it is the"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 115,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor buys a security on margin posting 50% of the initial price as equity. All else being equal, if the price declines 25%, the investor's new leverage ratio is closest to:",
+    "options": {
+      "A": "2.",
+      "B": "3.",
+      "C": "4."
+    },
+    "answer": "B",
+    "source_solution_page": 115,
+    "source_solution_number": 115,
+    "solution_preview": "Solution -115- A. Incorrect because 2 is the starting leverage before the price change, 1/0.5 = 2. B. Correct because the leverage ratio is defined as the ratio of the value of the position to the value of the equity investment in it. The leverage ratio indicates how many times larger a position is than the equity that"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 116,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "When using a multiplier model, the fundamental variable is stated on:",
+    "options": {
+      "A": "a trailing basis only.",
+      "B": "a forward basis only.",
+      "C": "either a forward basis or a trailing basis."
+    },
+    "answer": "C",
+    "source_solution_page": 116,
+    "source_solution_number": 116,
+    "solution_preview": "Solution -116- A. Incorrect because the fundamental variable may be stated on a forward basis (e.g., forecasted EPS for the next year) or a trailing basis (e.g., EPS for the past year), as long as the usage is consistent across companies being examined. B. Incorrect because the fundamental variable may be stated on a f"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 117,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "For a security position purchased on margin, the leverage ratio is the ratio of the value of the position to:",
+    "options": {
+      "A": "the value of equity in the position.",
+      "B": "the amount of the margin loan in the position.",
+      "C": "the amount of the margin loan plus equity in the position."
+    },
+    "answer": "A",
+    "source_solution_page": 117,
+    "source_solution_number": 117,
+    "solution_preview": "Solution -117- A. Correct because the leverage ratio is the ratio of the value of the position to the value of the equity investment in it. B. Incorrect because the leverage ratio is the ratio of the value of the position to the value of the equity investment in it. C. Incorrect because the leverage ratio is the ratio "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 118,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A non-callable, non-convertible perpetual preferred share pays a level dividend of $1.20 with a current market price of $20. If an investor has a required rate of return of 6%, the preferred shares are most likely.",
+    "options": {
+      "A": "undervalued.",
+      "B": "fairly valued.",
+      "C": "overvalued."
+    },
+    "answer": "B",
+    "source_solution_page": 118,
+    "source_solution_number": 118,
+    "solution_preview": "Solution -118- A. Incorrect because the market price equals the calculated intrinsic value, implying the shares are not undervalued. B. Correct because the market price is equal to the calculated value based on the stated rate of return. Since the preferred share pays a perpetual level dividend, its value is V, = Dg/r "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 119,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Broker 1 has a minimum margin requirement of 62.5% and Broker 2 has a maximum leverage ratio of 1.6. The maximum financial leverage possible with Broker 1 is:",
+    "options": {
+      "A": "less than the maximum financial leverage with Broker 2.",
+      "B": "equal to the maximum financial leverage with Broker 2.",
+      "C": "greater than the maximum financial leverage with Broker 2."
+    },
+    "answer": "B",
+    "source_solution_page": 119,
+    "source_solution_number": 119,
+    "solution_preview": "Solution -119- A. Incorrect because the leverage ratios with the two brokers are the same at both firms given Broker 1's margin requirement and Broker 2's maximum leverage ratio. Leverage Ratio = 100% / margin requirement: Broker 1 leverage ratio = 100% / 62.5% = 1.6 = Broker 2's leverage ratio. B. Correct because the "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 120,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If securities are purchased on margin with a maximum leverage ratio of 1.75, the minimum margin requirement is closest to:",
+    "options": {
+      "A": "43%.",
+      "B": "57%.",
+      "C": "75%."
+    },
+    "answer": "B",
+    "source_solution_page": 120,
+    "source_solution_number": 120,
+    "solution_preview": "Solution -120- A. Incorrect because it is (1 — the minimum margin requirement): 1 —(1/ 1.75) = 43%. B. Correct because the maximum leverage ratio associated with a position financed by the minimum margin requirement is one divided by the minimum margin requirement. Or, MLR = 1 / MMR and MMR = 1 / MLR. In this case: the"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 121,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following market anomalies is best described as a time-series anomaly?",
+    "options": {
+      "A": "Size effect",
+      "B": "Momentum",
+      "C": "Initial Public Offerings"
+    },
+    "answer": "B",
+    "source_solution_page": 121,
+    "source_solution_number": 121,
+    "solution_preview": "Solution -121- A. Incorrect because the size effect is a cross-sectional anomaly, not a time-series anomaly. Two of the most researched cross-sectional anomalies in financial markets are the size effect and the value effect. The size effect results from the observation that equities of small-cap companies tend to outpe"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 122,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company: Dividend payout ratio 40% Required rate of return on equity 15% Return on equity 20% The justified forward P/E ratio for the company's stock is closest to:",
+    "options": {
+      "A": "5.7.",
+      "B": "8.0.",
+      "C": "13.3"
+    },
+    "answer": "C",
+    "source_solution_page": 122,
+    "source_solution_number": 122,
+    "solution_preview": "Solution -122- A. Incorrect because dividend payout ratio instead of retention ratio is used to calculate g = 0.40 x 20% = 8%, so the P/E ratio = 0.40/(0.15-0.08) =5.7. B. Incorrect because the denominator is calculated as return on equity — required rate of return on equity, hence the P/E ratio = 0.40 / (0.20 — 0.15) "
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 123,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A trader uses margin to purchase a stock for $50 by posting 30% equity. If the first margin call occurs when the price falls below $43.75, the maintenance margin requirement is closest to.",
+    "options": {
+      "A": "13%",
+      "B": "18%",
+      "C": "20%"
+    },
+    "answer": "C",
+    "source_solution_page": 123,
+    "source_solution_number": 123,
+    "solution_preview": "Solution -123- A. Incorrect because it uses the relative change in stock price as the margin requirement. Margin requirement = (50 — 43.75) 1 50 = 12.5% = 13%. B. Incorrect because it divides by the initial price instead of the last price. (Initial equity + actual price - initial price)/ (initial price) = (15 + 43.75 —"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 124,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A trader buys a stock on margin with the following conditions: Purchase price per share $50 Equity per share $25 Maintenance margin requirement 25% If the share price declines, the highest price at which the trader will receive a margin call is closest to:",
+    "options": {
+      "A": "$12.50.",
+      "B": "$33.33.",
+      "C": "$37.50."
+    },
+    "answer": "B",
+    "source_solution_page": 124,
+    "source_solution_number": 124,
+    "solution_preview": "Solution -124- A. Incorrect because at a share price of $12.50 and a margin loan of $25, equity will be negative. $12.50 is 25% of the current price of $50 per share. B. Correct because the original equity of $25 indicates a margin loan of $25 ($50 — $25). At a stock price of $33.33, equity will equal $33.33 less the $"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 125,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The observation that a large-capitalization company's stock price is inflated after the company releases unexpected good news at year end is most likely related to the:",
+    "options": {
+      "A": "value effect",
+      "B": "overreaction effect.",
+      "C": "turn-of-the-year effect."
+    },
+    "answer": "B",
+    "source_solution_page": 125,
+    "source_solution_number": 125,
+    "solution_preview": "Solution -125- A. Incorrect because the value effect is a market anomaly that value stocks, which are generally referred to as stocks that have below-average price-to-earnings (P/E) and market-to-book (M/B) ratios, and above-average dividend yields, have consistently outperformed growth stocks over long periods of time"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 126,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Order matching rules in order-driven trading systems are used to:",
+    "options": {
+      "A": "match buy orders to sell orders.",
+      "B": "determine the prices at which the orders submitted by dealers are matched.",
+      "C": "determine the prices at which the orders submitted by customers are matched."
+    },
+    "answer": "A",
+    "source_solution_page": 126,
+    "source_solution_number": 126,
+    "solution_preview": "Solution -126- A. Correct because the order matching rules match buy orders to sell orders. B. Incorrect because the trade pricing rules (not the order matching rules) determine the prices at which the matched trades take place, regardless of who submits the order, the customer or dealer. C. Incorrect because the trade"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 127,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is an objective of market regulation?",
+    "options": {
+      "A": "Controlling agency problems only",
+      "B": "Ensuring that long-term liabilities are funded only",
+      "C": "Both controlling agency problems and ensuring that long-term liabilities are funded"
+    },
+    "answer": "C",
+    "source_solution_page": 127,
+    "source_solution_number": 127,
+    "solution_preview": "Solution -127- A. Incorrect because the objectives of market regulation are to control agency problems and ensure that long-term liabilities are funded. Therefore, an objective of market regulation is not to control agency problems only. B. Incorrect because the objectives of market regulation are to control agency pro"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 128,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a company and its historical price multiples: Current Historical EPS $3.00 --Cash flow per share $4.00 --Book value per share $40.00 --P/B --0.6 P/E --12.0 P/CF --8.0 Based only on this information, if the share price is $30, the company's shares are most likely overvalued based on:",
+    "options": {
+      "A": "P/B.",
+      "B": "P/F",
+      "C": "P/CE"
+    },
+    "answer": "A",
+    "source_solution_page": 128,
+    "source_solution_number": 128,
+    "solution_preview": "Solution -128- A. Correct because the P/B value for the company is $30/$40 = 0.75, which is above the benchmark ratio of 0.6, indicating the shares are overvalued based on P/B (i.e. the ratio is higher than the benchmark). Both the P/E and P/CF ratios for the company are below their benchmarks, and therefore are not ov"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 129,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Porter's five determinants of the intensity of competition in an industry do not include the",
+    "options": {
+      "A": "power of buyers.",
+      "B": "threat of substitutes.",
+      "C": "position of a company in its life-cycle stage."
+    },
+    "answer": "C",
+    "source_solution_page": 129,
+    "source_solution_number": 129,
+    "solution_preview": "Solution -129- A. Incorrect because power of buyers is part of the five forces. B. Incorrect because threat of substitutes is part of the five forces. C. Correct because the position of a company in its life-cycle stage is not part of Porter's five forces. The five forces are: threat of entry, power of suppliers, power"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 130,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A trader reports the following information about an equity investment which was sold after 1 year: Number of shares purchased 2,000 Leverage ratio Purchase price per share $12.00 Sale price per share $9.50 Call money rate per year 3% The trader's equity value as a result of the trade is closest to:",
+    "options": {
+      "A": "$460.",
+      "B": "$2,520.",
+      "C": "$3,000."
+    },
+    "answer": "B",
+    "source_solution_page": 130,
+    "source_solution_number": 130,
+    "solution_preview": "Solution -130- A. Incorrect because it uses the leverage ratio debt / equity invested instead of dividing the total equity investment by the leverage ratio. The incorrect answer is calculated as follows: Proceeds on sale — payoff amount borrowed — payoff loan interest Amount paid to purchase shares = $12 x 2,000 = $24,"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 131,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a security's intrinsic value is $55 per share and is currently selling for $50 per share, the security is:",
+    "options": {
+      "A": "undervalued.",
+      "B": "fairly valued.",
+      "C": "overvalued."
+    },
+    "answer": "A",
+    "source_solution_page": 131,
+    "source_solution_number": 131,
+    "solution_preview": "Solution -131- A. Correct because the security's market price is less than its intrinsic value, indicating that it is undervalued. The dividend discount model can be used to estimate an asset's intrinsic value. B. Incorrect because the security’s market price is less than its intrinsic value, indicating that it is unde"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 132,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Convertible preference shares:",
+    "options": {
+      "A": "are popular in financing venture capital and private equity transactions.",
+      "B": "are subject to more price volatility than the underlying common shares.",
+      "C": "do not increase in value due to an increase in price of the underlying common shares."
+    },
+    "answer": "A",
+    "source_solution_page": 132,
+    "source_solution_number": 132,
+    "solution_preview": "Solution -132- A. Correct because the use of convertible preference shares is a popular financing option in venture capital and private equity transactions in which the issuing companies are considered to be of higher risk and when it may be years before the issuing company ‘goes public’ (i.e, issues common shares to t"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 133,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If the price of a stock bought on 30% margin increases by 40%, the return on equity to the buyer is closest to:",
+    "options": {
+      "A": "52%.",
+      "B": "75%",
+      "C": "133%"
+    },
+    "answer": "C",
+    "source_solution_page": 133,
+    "source_solution_number": 133,
+    "solution_preview": "Solution -133- A. Incorrect because it calculates return on equity as unleveraged return x (1 + margin) = 40% x (1 + 30%) = 52%. B. Incorrect because it calculates return on equity as margin / return = 30%/40% = 75%. In other words, it incorrectly swaps the numerator and denominator in the correct solution (40%/30% bec"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 134,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The size effect anomaly results when it is observed that on a risk-adjusted basis small cap companies tend to:",
+    "options": {
+      "A": "underperform equities of large-cap companies.",
+      "B": "perform in line with equities of large-cap companies.",
+      "C": "outperform equities of large-cap companies."
+    },
+    "answer": "C",
+    "source_solution_page": 134,
+    "source_solution_number": 134,
+    "solution_preview": "Solution -134- A. Incorrect because the size effect results from the observation that equities of small-cap companies tend to outperform equities of large-cap companies on a risk-adjusted basis. B. Incorrect because the size effect results from the observation that equities of small-cap companies tend to outperform equ"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 135,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Within Porter's five forces framework, the power of buyers within an industry is most likely influenced by the:",
+    "options": {
+      "A": "industry concentration.",
+      "B": "availability of lower priced alternative brands.",
+      "C": "number of customers for the industry's products."
+    },
+    "answer": "C",
+    "source_solution_page": 135,
+    "source_solution_number": 135,
+    "solution_preview": "Solution -135- A. Incorrect because the degree of industry concentration most likely explains the bargaining power of suppliers, which is a different Porter force. B. Incorrect because the availability of lower priced alternative brands most likely explains the threat of substitution, a different Porter force. C. Corre"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 136,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor purchases 1,000 shares of a non-dividend paying stock on margin and sells them after one year as follows: Purchase price per share $25 Sale price per share $20 Annual call money rate 5% Leverage ratio Ignoring commissions, the investor's holding period return is closest to:",
+    "options": {
+      "A": "-45%.",
+      "B": "-40%.",
+      "C": "-23%."
+    },
+    "answer": "A",
+    "source_solution_page": 136,
+    "source_solution_number": 136,
+    "solution_preview": "Solution -136- A. Correct because this is the return on investment to the investor. Total purchase price = $25/share x 1,000 shares = $25,000 Leverage ratio of 2 indicates buyer's equity of 1/2 Buyer's equity = 1/2 x $25,000 = $12,500 Borrowed money = $25,000 — $12,500 = $12,500 Interest on borrowed money = 5% x $12,50"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 137,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a market-capitalization-weighted index and one of its four constituent stocks: Total Market Capitalization (in $billions) Stock Index If the stock price is $30 per share and the index value is 100, the stock's weight in the index is closest to:",
+    "options": {
+      "A": "25%.",
+      "B": "30%.",
+      "C": "35%."
+    },
+    "answer": "C",
+    "source_solution_page": 137,
+    "source_solution_number": 137,
+    "solution_preview": "Solution -137- A. Incorrect because 25% is the stock's weight using equal-weighted method: 1 stock / 4 stocks = 25%. B. Incorrect because this is the stock's weight using the price-weighted method: stock's price / index value = $30 / 100 = 30%. C. Correct because the stock's weight in a market-capitalization-weighted i"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 138,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The beginning value for an index is 1540 and the ending value is 1575. If the income for the period is 55, the total return of the index is closest to:",
+    "options": {
+      "A": "1.3%",
+      "B": "2.2%.",
+      "C": "5.8%."
+    },
+    "answer": "C",
+    "source_solution_page": 138,
+    "source_solution_number": 138,
+    "solution_preview": "Solution -138- A. Incorrect because the beginning and ending index values were reversed in the calculation: (1540 — 1575 + 55) / 1575 =20/ 1575 = 1.3%. B. Incorrect because the income is not taken into account: (1575-1540) / 1540 = 35/ 1540 = 2.2%. C. Correct because the total return of an index is the price appreciati"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 139,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If investors can successfully predict future asset prices based on past prices, markets are most likely.",
+    "options": {
+      "A": "inefficient.",
+      "B": "weak-form efficient only.",
+      "C": "semi-strong-form efficient."
+    },
+    "answer": "A",
+    "source_solution_page": 139,
+    "source_solution_number": 139,
+    "solution_preview": "Solution -139- A. Correct because under all forms of market efficiency past trading data are already reflected in current prices and investors cannot predict future price changes by extrapolating prices or patterns of prices from the past. Therefore, if investors can predict future asset prices based on past prices, ma"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 140,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company's current dividend (D0) of $3 per share is expected to grow 20% per year for three years, then 5% per year thereafter. If the required rate of return is 10%, using a multistage dividend discount model, the intrinsic value of the stock at the end of Year 3 is closest to:",
+    "options": {
+      "A": "$81.79",
+      "B": "$92.53.",
+      "C": "$108.86."
+    },
+    "answer": "C",
+    "source_solution_page": 140,
+    "source_solution_number": 140,
+    "solution_preview": "Solution -140- A. Incorrect because it is the present value of the terminal value at the end of Year 3; $108.8640/(1.10)° = $81.7911 ~ $81.79. B. Incorrect because it is the current intrinsic value, which includes the present values of the dividends for the first three years, plus the present value of the terminal valu"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 141,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A disadvantage of an equal-weighted index is that.",
+    "options": {
+      "A": "maintaining equal weights requires frequent reconstitution of the index.",
+      "B": "securities that represent a relatively large fraction of the target market value are underrepresented.",
+      "C": "securities that represent a relatively small fraction of the target market value are underrepresented."
+    },
+    "answer": "B",
+    "source_solution_page": 141,
+    "source_solution_number": 141,
+    "solution_preview": "Solution -141- A. Incorrect because an equal weighted index requires frequent rebalancing, not reconstitution, when its constituent securities’ prices change. Equal weighting has a number of disadvantages. After the index is constructed and the prices of constituent securities change, the index is no longer equally wei"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 143,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In contrast to a public company, a company that has gone private most likely.",
+    "options": {
+      "A": "faces greater regulatory costs.",
+      "B": "focuses more on short-term results.",
+      "C": "lacks an active secondary market for its equity."
+    },
+    "answer": "C",
+    "source_solution_page": 143,
+    "source_solution_number": 143,
+    "solution_preview": "Solution -143- A. Incorrect because private companies have lower regulatory costs: by 'going private,\" management can adopt a more long-term focus and can eliminate certain costs that are necessary to operate a publicly traded company — such as the cost of meeting regulatory and stock exchange requirements. B. Incorrec"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 144,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about an equal-weighted index composed of three stocks: Stock Beginning-of-Period Price End-of-Period Price $10 $8 $20 $24 $30 $30 If there is a 2% return from dividends for each of the three stocks, the total return of the index is:",
+    "options": {
+      "A": "0%",
+      "B": "2%.",
+      "C": "6%."
+    },
+    "answer": "B",
+    "source_solution_page": 144,
+    "source_solution_number": 144,
+    "solution_preview": "Solution -144- A. Incorrect because dividends are not accounted for. It is simply the price return of the index. Price return for Stock 1=(%$8-%10)/ $10 =-0.20 = -20%. Price return for Stock 2 = ($24 — $20) / $20 = 0.20 = 20%. Price return for Stock 3 = ($30 — $30) / $30 = 0.00 = 0%. The price return of the index = —20"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 145,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following factors would most likely increase market efficiency? Limits on:",
+    "options": {
+      "A": "short selling",
+      "B": "transaction costs",
+      "C": "trading by foreign investors"
+    },
+    "answer": "B",
+    "source_solution_page": 145,
+    "source_solution_number": 145,
+    "solution_preview": "Solution -145- A. Incorrect because restrictions on short selling limit arbitrage trading, which impedes market efficiency. B. Correct because transaction costs are incurred in trading to exploit any perceived market inefficiency. If there are limits on transaction costs, more investors would be encouraged to trade. Th"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 146,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following index weighting schemes most likely causes a bias in the index when high-priced stocks split?",
+    "options": {
+      "A": "Price weighted",
+      "B": "Equal weighted",
+      "C": "Value weighted"
+    },
+    "answer": "A",
+    "source_solution_page": 146,
+    "source_solution_number": 146,
+    "solution_preview": "Solution -146- A. Correct because when a company's shares split, their price declines and their weight in a price-weighted index is reduced, regardless of the importance of the stock. B. Incorrect because each stock's percentage price change has equal weight in an equal-weighted index, and a split has no influence on t"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 147,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In the secondary market, funds flow from:",
+    "options": {
+      "A": "traders to traders.",
+      "B": "issuers to investors.",
+      "C": "investors to issuers."
+    },
+    "answer": "A",
+    "source_solution_page": 147,
+    "source_solution_number": 147,
+    "solution_preview": "Solution -147- A. Correct because when investors sell securities to others, they trade in the secondary market. In the secondary market, funds flow between traders. B. Incorrect because in the secondary market, funds flow between traders, while in the primary market, funds flow to the issuer of the security from the pu"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 148,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "When issuers sell securities to investors:",
+    "options": {
+      "A": "they trade in the primary market.",
+      "B": "they trade in the secondary market.",
+      "C": "funds flow between the primary and the secondary market."
+    },
+    "answer": "A",
+    "source_solution_page": 148,
+    "source_solution_number": 148,
+    "solution_preview": "Solution -148- A. Correct because when issuers sell securities to investors, practitioners say that they trade in the primary market. B. Incorrect because when issuers sell securities to investors, practitioners say that they trade in the primary market. When investors sell those securities to others, they trade in the"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 149,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a well-functioning financial system, changes in asset prices primarily reflect changes in",
+    "options": {
+      "A": "execution costs.",
+      "B": "the demand for liquidity.",
+      "C": "fundamental asset values."
+    },
+    "answer": "C",
+    "source_solution_page": 149,
+    "source_solution_number": 149,
+    "solution_preview": "Solution -149- A. Incorrect because well functioning financial systems are characterized by liquid markets in which the costs of trading are low (operationally efficient markets) and therefore execution costs would not impact asset prices. B. Incorrect because well functioning financial systems are characterized by pri"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 150,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "When a company raises common equity capital in the public market, the company most likely.",
+    "options": {
+      "A": "moves money from the present to the future.",
+      "B": "agrees to make scheduled distributions in the future.",
+      "C": "is required to meet regulatory reporting requirements."
+    },
+    "answer": "C",
+    "source_solution_page": 150,
+    "source_solution_number": 150,
+    "solution_preview": "Solution -150- A. Incorrect because companies often raise money for projects by selling (issuing) ownership interests (e.g., corporate common stock or partnership interests). Although these equity instruments legally represent ownership in companies rather than loans to the companies, selling equity to raise capital is"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 151,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Preference shares are less risky than common shares because preference shares have:",
+    "options": {
+      "A": "fixed dividends.",
+      "B": "a guaranteed return if a company is liquidated.",
+      "C": "a larger portion of total return based on future price return."
+    },
+    "answer": "A",
+    "source_solution_page": 151,
+    "source_solution_number": 151,
+    "solution_preview": "Solution -151- A. Correct because dividends on preference shares are known and fixed, and they account for a large portion of the preference shares’ total return. Therefore, there is less uncertainty about future cash flows. B. Incorrect because the amount preference shareholders will receive if the company is liquidat"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 152,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The Gordon growth model assumes a dividend growth rate:",
+    "options": {
+      "A": "less than the required rate of return.",
+      "B": "equal to the required rate of return.",
+      "C": "greater than the required rate of return."
+    },
+    "answer": "A",
+    "source_solution_page": 152,
+    "source_solution_number": 152,
+    "solution_preview": "Solution -152- A. Correct because the Gordon growth model assumes that the growth rate cannot be greater than the required rate of return. Also, the dividend growth rate is strictly less than the required rate of return. B. Incorrect because the Gordon growth model assumes that the growth rate cannot be greater than th"
+  },
+  {
+    "source_subject": "股权投资",
+    "source_number": 153,
+    "subject": "Equity",
+    "concept": "Equity Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Private equity securities most likely.",
+    "options": {
+      "A": "are listed on public exchanges.",
+      "B": "are illiquid and difficult to trade.",
+      "C": "have easily available financial information."
+    },
+    "answer": "B",
+    "source_solution_page": 153,
+    "source_solution_number": 153,
+    "solution_preview": "Solution -153- A. Incorrect because private equity securities are issued primarily to institutional investors via non-public offerings, such as private placements. Because they are not listed on public exchanges, there is no active secondary market for these securities. B. Correct because private equity securities do n"
+  }
+]

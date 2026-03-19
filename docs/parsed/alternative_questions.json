@@ -1,0 +1,563 @@
+[
+  {
+    "source_subject": "另类投资",
+    "source_number": 1,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to centralized cryptocurrency exchanges, decentralized exchanges are:",
+    "options": {
+      "A": "less likely to be regulated and less susceptible to attacks from hackers.",
+      "B": "less likely to be regulated and more susceptible to attacks from hackers.",
+      "C": "more likely to be regulated and less susceptible to attacks from hackers."
+    },
+    "answer": "A",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Correct because decentralized exchanges lack a centralized control mechanism and operate on a distributed platform without central coordination or control. This comes with the benefit that should one of the computers on the network be attacked, the exchange remains operational since there are numerous o"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 3,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The correlation of cryptocurrencies with traditional assets has been:",
+    "options": {
+      "A": "decreasing.",
+      "B": "steady.",
+      "C": "increasing."
+    },
+    "answer": "C",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because the correlation of cryptocurrencies with traditional assets is on the rise. B. Incorrect because the correlation of cryptocurrencies with traditional assets is on the rise. C. Correct because the correlation of cryptocurrencies with traditional assets is on the rise. Alternative Invest"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 4,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a major driver of bitcoin returns?",
+    "options": {
+      "A": "Increased market adoption",
+      "B": "The prospect of underlying cash flow generation",
+      "C": "Consistently high correlation with traditional asset classes"
+    },
+    "answer": "A",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Correct because in practice, prices (or returns) of cryptocurrencies are driven more by market adoption, network effects, technological advancement, regulatory development, and general market risk appetite. B. Incorrect because bitcoin and other cryptocurrency values are based solely on asset appreciati"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 6,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to traditional financial assets, digital assets:",
+    "options": {
+      "A": "can be invested in through indirect investment vehicles such as ETF s.",
+      "B": "are generally recorded in private ledgers maintained by central intermediaries.",
+      "C": "do not have an inherent value based on underlying assets or on potential cash flows."
+    },
+    "answer": "C",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Incorrect because the main similarity (not difference) between these asset types is the emergence of indirect investment vehicles such as exchange-traded funds (ETFs) and hedge funds that invest both in traditional financial assets and in digital assets. B. Incorrect because one key difference between d"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 8,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Venture capital is best classified as a sub-category of:",
+    "options": {
+      "A": "real estate.",
+      "B": "hedge funds.",
+      "C": "private equity."
+    },
+    "answer": "C",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Incorrect because real estate investments are made in buildings or land, either directly or indirectly. Although some venture capital investments may have a real estate component, venture capital is broadly considered a type of private equity investing, and is best classified as such. B. Incorrect becau"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 9,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A leveraged loan is best defined as a loan:",
+    "options": {
+      "A": "that is itself levered.",
+      "B": "to mature companies in financial difficulty.",
+      "C": "that comes with warrants or conversion rights."
+    },
+    "answer": "A",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Correct because a leveraged loan is a loan that is itself levered. Private debt firms that invest in leveraged loans first borrow money to finance the debt and then extend it to another borrower. By using leverage, a private debt firm can enhance the return on its loan portfolio. B. Incorrect because in"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 10,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "From the perspective of a private equity firm, an advantage of exiting a portfolio company through a special purpose acquisition company (SPAC)most likely include:",
+    "options": {
+      "A": "floating valuation.",
+      "B": "flexibility of the transaction structure.",
+      "C": "lower deal risk due to restrictions on redemption s."
+    },
+    "answer": "B",
+    "source_solution_page": 10,
+    "source_solution_number": 10,
+    "solution_preview": "Solution -10- A. Incorrect because advantages of a SPAC exit include fixed valuation with lower volatility of share pricing. B. Correct because advantages of a SPAC exit include: a. extended time for public disclosure on company prospects to build investor interest, b. fixed valuation with lower volatility of share pri"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 11,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to private equity, the growth capital strategy is also known as:",
+    "options": {
+      "A": "venture capital.",
+      "B": "recapitalization.",
+      "C": "minority equity investing."
+    },
+    "answer": "C",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Incorrect because venture capital is a different private equity strategy from growth capital. Venture capital (VC) entails investing in or providing financing to private companies with high growth potential. Typically these are start-ups or young companies, but venture capital can be provided at a vari"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 13,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Hedge funds are most likely to place restrictions on:",
+    "options": {
+      "A": "redemption s.",
+      "B": "the use of leverage.",
+      "C": "the use of derivatives."
+    },
+    "answer": "A",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Correct because alternative investments often have many of the following characteristics. Restrictions on redemptions (i.e, lockups’ and 'gates’). As such, restrictions on redemptions are typically imposed [by hedge funds]. Investors may be required to keep their money in the hedge fund for a minimum p"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 14,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Crude oil is categorized as:",
+    "options": {
+      "A": "a soft commodity.",
+      "B": "a hard commodity",
+      "C": "neither a soft commodity nor a hard commodity."
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because oll is categorized as a hard, not a soft, commodity. Commodities are considered either ‘hard’ (those mined, such as copper, or extracted, such as oil) or 'soft' (those grown over a period of time, such as livestock, grains, and cash crops, such as coffee). B. Correct because commoditi"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 15,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared with direct investing, co-investing in alternative investments most likely offers:",
+    "options": {
+      "A": "reduced control over the investment selection process.",
+      "B": "the same level of control over the investment selection process.",
+      "C": "higher control over the investment selection process."
+    },
+    "answer": "A",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Correct because co-investing offers reduced control over the investment selection process compared with direct investing. B. Incorrect because co-investing offers reduced control over the investment selection process compared with direct investing. C. Incorrect because co-investing offers reduced contr"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 16,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following methods of investing in alternative investments provides the most flexibility to the investor?",
+    "options": {
+      "A": "Co-investing",
+      "B": "Fund investing",
+      "C": "Direct investing"
+    },
+    "answer": "C",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because direct investing provides the greatest amount of flexibility for the investor and grants the highest level of control over how the asset is managed. B. Incorrect because direct investing provides the greatest amount of flexibility for the investor and grants the highest level of contr"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 17,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is best classified as a commodity?",
+    "options": {
+      "A": "Livestock",
+      "B": "Timberland",
+      "C": "Agricultural land"
+    },
+    "answer": "A",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Correct because commodity investments may involve investing in actual physical commodities or in producers of commodities. Commodities are considered either 'hard' (those mined, such as copper, or extracted, such as oil) or 'soft’ (those grown over a period of time, such as livestock, grains, and cash "
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 18,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Investors in greenfield infrastructure projects typically:",
+    "options": {
+      "A": "rely on the assets' financial and operating history.",
+      "B": "invest alongside strategic investors or developers.",
+      "C": "have lower development risk than investors in brownfield projects."
+    },
+    "answer": "B",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because it is for brownfield, not greenfield, investors that, typically, some of the assets’ financial and operating history is available. B. Correct because greenfield investors typically invest alongside strategic investors or developers who specialize in developing the underlying assets. C"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 19,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a hedge fund: Beginning-of-year assets under management (AUM) $500 million Annual return before fees 22% Management fee, based on end-of-year AUM before fees 2% Incentive fee 15% Hard hurdle rate 10% The incentive fee (in $ millions) based on returns net of management fees is closest to:",
+    "options": {
+      "A": "7.2.",
+      "B": "13.0.",
+      "C": "14.7."
+    },
+    "answer": "A",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Correct because End-of-year AUM = $500 million x 22% = $610 million. Management fee = $610 million x 2% = $12.2 million. The hurdle rate is a minimum rate of return, typically 8%, that the GP must exceed in order to earn the performance fee. GPs typically receive 20% of the total profit of the private "
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 20,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A hedge fund strategy that seeks to influence a company's policies through the purchase of equity is best described as a(n):",
+    "options": {
+      "A": "activist strategy.",
+      "B": "market-neutral strategy.",
+      "C": "merger arbitrage strategy."
+    },
+    "answer": "A",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Correct because event-driven strategies, which include \"activist\", seek to profit from defined catalyst events, typically those that involve changes in corporate structure, such as an acquisition or restructuring. In activist strategies, hedge fund managers secure sufficient equity holdings to allow th"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 30,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following hedge fund mechanisms is most likely used to impose a temporary restriction on redemptions if needed?",
+    "options": {
+      "A": "Gate",
+      "B": "Notice period",
+      "C": "Lockup period"
+    },
+    "answer": "A",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Correct because in addition to lockup periods, funds sometimes impose a gate, which limits or restricts redemptions for a period of time. B. Incorrect because notice periods provide an opportunity for the hedge fund manager to liquidate a position in an orderly fashion without magnifying the losses. C."
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 31,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following infrastructure investments most likely have the highest risk?",
+    "options": {
+      "A": "Brownfield investments with the majority of their return from current yield.",
+      "B": "Brownfield investments with the majority of their return from capital appreciation.",
+      "C": "Greenfield investments with the majority of their return from capital appreciation."
+    },
+    "answer": "C",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because infrastructure funds with a lower-risk profile invest in Brownfield assets with mitigated risks and with high weighting to current yield. Investing in existing infrastructure assets may be referred to as brownfield investment. B. Incorrect because infrastructure funds with a medium-ri"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 33,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "The benefits of adding investments in infrastructure assets to a portfolio most likely include:",
+    "options": {
+      "A": "inflation protection only.",
+      "B": "low correlation with existing portfolio assets only.",
+      "C": "both inflation protection and low correlation with existing portfolio assets."
+    },
+    "answer": "C",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Incorrect because investing in infrastructure may add an income stream, increase portfolio diversification by adding an asset class with typically low correlation with existing investments, and offer some protection against inflation. Low exposure to short-term GDP growth issues may also be a factor. B"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 34,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In co-investing, the investor invests in alternative assets indirectly through a fund but also has the:",
+    "options": {
+      "A": "right to invest directly in the same assets alongside the fund.",
+      "B": "obligation to invest directly in the same assets alongside the fund.",
+      "C": "right to invest in the general partner's fund management company."
+    },
+    "answer": "A",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Correct because in co-investing, the investor invests in assets indirectly through the fund but also possesses rights (known as co-investment rights) to invest directly in the same assets. Through co-investing, an investor is able to make an investment alongside a fund when the fund identifies deals; t"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 35,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A disadvantage of direct real estate investing is:",
+    "options": {
+      "A": "a lack of control.",
+      "B": "unfavorable tax rules.",
+      "C": "the time required to manage the property."
+    },
+    "answer": "C",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Incorrect because this is a benefit of direct investing. There are distinct benefits to owning real estate directly. Control: Only the owner decides when to buy or sell, when and how much to spend on capital projects (subject to lease terms and regulatory requirements), whom to select as tenants based "
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 36,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about private debt is most accurate? Mezzanine debt:",
+    "options": {
+      "A": "is subordinated to equity in a borrower's capital structure.",
+      "B": "is less risky than senior secured debt issued by the same company.",
+      "C": "may include additional features such as warrants to provide equity participation to lenders."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because in private debt, mezzanine debt refers to private credit that is subordinated to senior secured debt but is senior to equity in the borrower's capital structure. B. Incorrect because mezzanine debt is more risky, not less, than senior secured debt. Because of its typically junior rank"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 37,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about private equity performance evaluation is most accurate?",
+    "options": {
+      "A": "Private equity fund management fees are based on capital called.",
+      "B": "Cash flows are frequently described in terms of the J-curve effect.",
+      "C": "Managers have no discretion on the timing of the distribution of proceeds."
+    },
+    "answer": "B",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because private equity includes a substantive initial capital commitment promise, followed by high initial fee drag (calculated on total committed capital, not the capital actually called), followed by the identification of longer-term growth or turnaround opportunities, and an eventual posit"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 38,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most likely a primary exit strategy for a company held by a private equity fund's portfolio?",
+    "options": {
+      "A": "IPO",
+      "B": "Management buy-in",
+      "C": "Management buyout"
+    },
+    "answer": "A",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Correct because key private equity investment strategies include leveraged buyouts (e.g., MBOs and MBIs) and venture capital. Primary exit strategies include trade sale, IPO, and recapitalization. B. Incorrect because key private equity investment strategies include leveraged buyouts (e.g., MBOs and MB"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 39,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "A hedge fund that seeks to profit from a view on overall market direction as influenced by economic trends best describes a:",
+    "options": {
+      "A": "macro hedge fund.",
+      "B": "multi-strategy hedge fund.",
+      "C": "market-neutral hedge fund."
+    },
+    "answer": "A",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Correct because macro hedge funds use long and short positions to profit from a view on the overall direction of the market as it is influenced by major economic trends and events. B. Incorrect because a multi-strategy hedge fund is an example of a relative value strategy, which seeks to profit from a "
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 41,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared with fund investing in alternative investments, the co-investing method most likely has:",
+    "options": {
+      "A": "lower management fees.",
+      "B": "the same level of management fees.",
+      "C": "higher management fees."
+    },
+    "answer": "A",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Correct because one of the advantages of co-investing is that it has reduced management fees. In co-investing, investors co-invest an additional amount into that same investment often without paying management fees on the capital they used for the direct investment (a co-investment, in this case). B. I"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 44,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following hedge funds most likely have a beta close to zero?",
+    "options": {
+      "A": "Short-biased funds",
+      "B": "Market-neutral funds",
+      "C": "Fundamental long/short growth funds"
+    },
+    "answer": "B",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Incorrect because the beta in these types of funds is most often negative given the short bias. These strategies use quantitative (technical) and fundamental analysis to focus the bulk of their portfolio on shorting overvalued equity securities (against limited or no long-side exposures). B. Correct be"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 46,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst collects the following information about a hedge fund: Assets under management $1.5 billion, beginning of year Annual return 20% Management fee 2%, based on year-end valuation Incentive fee 20%, calculated net of management fees If the incentive fee is calculated on returns in excess of a 6% hurdle rate, total annual fees earned by the fund manager are closest to:",
+    "options": {
+      "A": "$34,800,000.",
+      "B": "$70,800,000.",
+      "C": "$78,000,000."
+    },
+    "answer": "B",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because it fails to add the management fee to the incentive fee. The incentive fee is calculated as [$1,800,000,000 —- $1,500,000,000 — ($1,500,000,000 x 6%) — $36,000,000] x 20% = $34,800,000. B. Correct because the hurdle rate is a minimum rate of return, typically 8%, that the GP must exce"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 47,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "What is the most likely effect of a redemption fee on the returns of the remaining investors in a hedge fund? A redemption fee:",
+    "options": {
+      "A": "reduces investor returns.",
+      "B": "has no effect on investor returns.",
+      "C": "enhances investor returns."
+    },
+    "answer": "C",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Incorrect because the fee increases [not decreases] the value of the hedge fund by the fee amount. A redemption fee may be charged, typically payable to the fund itself (rather than the manager). This is to protect remaining investors in the fund, particularly in circumstances where the redemption take"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 48,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a commodity's storage cost is equal to its convenience yield, its futures prices will be greater than its spot price if the risk-free rate is:",
+    "options": {
+      "A": "negative.",
+      "B": "zero.",
+      "C": "positive."
+    },
+    "answer": "C",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because the futures price can be formalized in the following form: Futures price = Spot price(1 +r) + Storage costs — Convenience yield, where ris the period's short-term risk-free interest rate. Thus, if Storage costs = Convenience yield, then Futures price = Spot price(1 + r). If r < 0, the"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 49,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about a hedge fund: Beginning-of-year assets under management (AUM) €200 million Management fee, based on end-of-year AUM before fees 1.5% Incentive fee 20% Hard hurdle rate 5% Annual return before fees 15% If the incentive fee is based on returns net of management fees, total fees for the year are closest to:",
+    "options": {
+      "A": "€6.8 million.",
+      "B": "€7.5 million.",
+      "C": "€8.8 million."
+    },
+    "answer": "A",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Correct because the partnership agreement usually specifies that the performance fee is eamed only after the fund achieves a return known as a hurdle rate. The hurdle rate is a minimum rate of return, typically 8%, that the GP must exceed in order to earn the performance fee. GPs typically receive 20% "
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 50,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "In the private debt market, venture debt:",
+    "options": {
+      "A": "entails buying the debt of mature companies in financial difficulty.",
+      "B": "provides capital to early-stage companies that may be generating little cash flow.",
+      "C": "entails buying the debt of mature companies in financial difficulty and provides capital to early-stage companies that may be generating little cash flow."
+    },
+    "answer": "B",
+    "source_solution_page": 50,
+    "source_solution_number": 50,
+    "solution_preview": "Solution -50- A. Incorrect because this refers to distressed debt. Involvement in distressed debt typically entails buying the debt of mature companies in financial difficulty. B. Correct because this is the definition of venture debt. Venture debt is private debt funding that provides venture capital backing to start-"
+  },
+  {
+    "source_subject": "另类投资",
+    "source_number": 60,
+    "subject": "Alternative",
+    "concept": "Alternative Investments Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, which of the following types of private debt is most likely to have the lowest level of risk?",
+    "options": {
+      "A": "Mezzanine debt",
+      "B": "Unitranche debt",
+      "C": "Infrastructure debt"
+    },
+    "answer": "C",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because, private debt investments vary in risk and return, with senior private debt providing a steadier yield and moderate risk and mezzanine private debt carrying higher growth potential, equity upside, and higher risk. B. Incorrect because, unitranche debt is a blend of secured and unsecur"
+  }
+]

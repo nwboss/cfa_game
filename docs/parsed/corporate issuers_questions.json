@@ -1,0 +1,614 @@
+[
+  {
+    "source_subject": "公司发行人",
+    "source_number": 1,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "If a corporation is financed with both debt and equity, which of the following must the corporation pay?",
+    "options": {
+      "A": "Interest only",
+      "B": "Dividends only",
+      "C": "Both interest and dividends"
+    },
+    "answer": "A",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Correct because debt must be repaid on a pre-specified date in the future with interest. B. Incorrect because equity investors (shareholders) have a right to receive any distributions of profits, known as dividends. However, while shareholder have the right to receive dividends, the corporation is not r"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 3,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "\"Economic\" profit is best described as the return to a firm's owners:",
+    "options": {
+      "A": "in the form of retained earnings and distributions to the owners.",
+      "B": "after corporate taxes and taxes on distributions have been paid.",
+      "C": "in excess of what they could have earned elsewhere on different investments."
+    },
+    "answer": "C",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because an issuer's income statement distinguishes between its financial income or net income once fixed obligations have been met and its ‘economic’ profit, or return to a firm's owners in excess of what they could have earned elsewhere on different investments, known as their required rate o"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 4,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "The purchase of which of the following shares most likely requires investors to be accredited?",
+    "options": {
+      "A": "Public company shares only",
+      "B": "Private company shares only",
+      "C": "Both public company shares and private company shares"
+    },
+    "answer": "B",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Incorrect because private company investors may be limited to qualified or so-called accredited investors or sophisticated investors, or those deemed to be able and willing by regulatory authorities to assume the greater risk of a non-public offering. B. Correct because private company investors may be "
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 6,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Private companies most likely have:",
+    "options": {
+      "A": "less share price transparency compared to public companies.",
+      "B": "similar share price transparency as public companies.",
+      "C": "Greater share price transparency compared to public companies."
+    },
+    "answer": "A",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Correct because in contrast to public companies the shares of a private company are not listed (do not trade on an exchange), so no visible company valuation or share price transparency exists. B. Incorrect because private companies typically have less share price transparency than public companies. C. "
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 8,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following would most likely be included on a company's \"financial\" balance sheet?",
+    "options": {
+      "A": "Short-term debt obligations",
+      "B": "Relationships with customers",
+      "C": "Relationships with key suppliers"
+    },
+    "answer": "A",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Correct because short-term debt is included in a company’s financial balance sheet. B. Incorrect because contracts with customers and other intangible assets are excluded from a company's financial balance sheet but are included on the issuer's broader \"economic\" balance sheet. C. Incorrect because agre"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 9,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is a recommended procedure for complying with the Standard relating to preservation of confidentiality? Procedure 1 Disclose to authorized fellow employees only information that will improve service to the client Procedure 2 Encourage the adoption of standard confidentiality procedures utilized by leading firms in the industry",
+    "options": {
+      "A": "tiered pricing.",
+      "B": "dynamic pricing.",
+      "C": "value-based pricing."
+    },
+    "answer": "A",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Correct because tiered pricing is charging different prices to different buyers, often based on volume purchased but also based on product features (e.g, base versus premium trims of vehicles). B. Incorrect because dynamic pricing is charging different prices at different times and for different types o"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 11,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following pricing models is most likely used when a firm willingly sacrifices margins to build market share?",
+    "options": {
+      "A": "Dynamic pricing",
+      "B": "Freemium pricing",
+      "C": "Penetration pricing"
+    },
+    "answer": "C",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Incorrect because penetration pricing, rather than dynamic pricing, is used. Dynamic pricing charges different prices at different times. Specific examples include off-peak pricing (e.g., for hotel rooms, advertising, airline tickets, electricity, or matinee movie tickets), ‘surge’ pricing, and ‘conges"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 13,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company manufacturing and selling a product using someone else's brand name in return for a royalty most likely operates:",
+    "options": {
+      "A": "under a franchise model.",
+      "B": "as a contract manufacturer.",
+      "C": "under a licensing arrangement."
+    },
+    "answer": "C",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because under a franchise model distributers or retailers have a tightly defined and often exclusive relationship with the parent company. B. Incorrect because private label or contract manufacturers produce goods to be marketed by others. C. Correct because a company will produce a product u"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 14,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "When analyzing a company, analysts should",
+    "options": {
+      "A": "ignore the company's business model.",
+      "B": "develop their own understanding of the company's business model.",
+      "C": "rely on management's description of the company's business model."
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because a clearly described business model helps the analyst understand a business: how it operates, its strategy, target customers, key partners, prospects, risks, and financial profile. B. Correct because a clearly described business model helps the analyst understand a business: how it ope"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 15,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is best categorized as a drag on liquidity?",
+    "options": {
+      "A": "Insufficient credit lines",
+      "B": "Uncollected receivables",
+      "C": "Early payments to vendors"
+    },
+    "answer": "B",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because a pull on liquidity is when disbursements are paid too quickly or trade credit availability is limited, requiring companies to expend funds before they receive funds from sales that could cover the liability. Major pulls on payments include: Reduced credit limits. If a company has a h"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 16,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following combination of factors most likely increases a company's ability to support debt in its capital structure?",
+    "options": {
+      "A": "High revenue, low cash flow volatility, and a low level of fungible assets",
+      "B": "High revenue, low operating leverage, and a high level of fungible assets",
+      "C": "Low cash flow volatility, operating leverage, and a low level of fungible assets"
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because an increased ability to support debt is indicated by high revenue, low cash flow volatility, and greater (not lower) fungible assets. B. Correct because an increased ability to support debt is indicated by high revenue, low operating leverage, and greater fungible assets. C. Incorrect"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 17,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Modigliani-Miller propositions, if a company's debt-to-equity ratio increases, which of the following costs is most likely to exhibit the largest increase?",
+    "options": {
+      "A": "WACC",
+      "B": "Cost of debt",
+      "C": "Cost of equity"
+    },
+    "answer": "C",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Incorrect because according to the Modigliani-Miller propositions, an increase in the debt to equity ratio either has no effect on the WACC (Proposition 1) or (all else being equal) decreases the WACC (Proposition Il). According to MM Proposition |, the value of the company remains unchanged or constan"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 18,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "At which stage in its life cycle would a typical company most likely have more debt than equity in its capital structure?",
+    "options": {
+      "A": "Start-up stage",
+      "B": "Growth stage",
+      "C": "Mature stage"
+    },
+    "answer": "C",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Incorrect because at this early stage, debt capital is typically not available or available only at a high cost. From the perspective of an early-stage issuer, debt may be an attractive way to reduce or avoid the dilution associated with equity issuance. However, with cash flows that are negative and u"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 19,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to a publicly listed company, a conflict of interest due to information asymmetry is most likely to occur between shareholders and:",
+    "options": {
+      "A": "creditors.",
+      "B": "managers.",
+      "C": "customers."
+    },
+    "answer": "B",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because information asymmetry, applies between managers and shareholders. Conflicts of interest between shareholders and creditors arise typically due to a divergence in risk tolerance regarding the company's investments that exists between shareholders and creditors. B. Correct because compa"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 20,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to going concern projects, expansion projects most likely involve:",
+    "options": {
+      "A": "greater uncertainty only.",
+      "B": "greater amounts of capital only.",
+      "C": "both greater uncertainty and greater amounts of capital."
+    },
+    "answer": "C",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Incorrect because expansion projects typically involve greater uncertainty, time, and amounts of capital than going concern projects. B. Incorrect because expansion projects typically involve greater uncertainty, time, and amounts of capital than going concemn projects. C. Correct because expansion pro"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 26,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following mature companies is most likely to use the greatest amount of leverage in its capital structure?",
+    "options": {
+      "A": "Mining company",
+      "B": "Software company",
+      "C": "Shipping company"
+    },
+    "answer": "C",
+    "source_solution_page": 26,
+    "source_solution_number": 26,
+    "solution_preview": "Solution -26- A. Incorrect because a mining company will be more likely to raise equity funding than debt funding. In cyclical sectors, such as mining and minerals, and many industrials, revenues and cash flows vary widely through the economic cycle, which limits debt capacity. As a result, businesses in cyclical secto"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 30,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Modigliani-Miller Proposition I without taxes, when a firm increases the proportion of debt in its capital structure, the firm value:",
+    "options": {
+      "A": "decreases.",
+      "B": "remains unchanged.",
+      "C": "increases."
+    },
+    "answer": "B",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Incorrect because, according to the MM Proposition | without taxes, the firm value is not affected by the company's capital structure. It is determined solely by the firm's expected future cash flows. B. Correct because Modigliani and Miller proved that changing the capital structure does not affect fi"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 31,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to liquidity management, which of the following activities most likely provides access to a primary source of liquidity?",
+    "options": {
+      "A": "Liquidating obsolete assets",
+      "B": "Creating an effective cash management system",
+      "C": "Negotiating new debt contracts that delay principal repayment"
+    },
+    "answer": "B",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because the main difference between the primary and secondary sources of liquidity is that using a primary source is not likely to affect the normal operations of the company. However, liquidating assets, which depends on the degree to which short-term and/or long-term assets can be liquidate"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 33,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to Modigliani and Miller's Proposition II without taxes:",
+    "options": {
+      "A": "the cost of bankruptcy is high.",
+      "B": "a company's cost of equity is a linear function of its debt-to-assets ratio.",
+      "C": "substituting equity with lower-cost debt capital results in an unchanged overall WACC."
+    },
+    "answer": "C",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Incorrect because Modigliani and Miller did not assume away the possibility of bankruptcy. They simply assumed there was no cost to bankruptcy. B. Incorrect because MM Proposition II without taxes tells us that a company’s cost of equity is a linear function of its debt-to-equity ratio not debt-to-asse"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 34,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "According to the Modigliani and Miller Proposition I with taxes, the value of a levered company is greater than the value of the unlevered company by an amount equal to the:",
+    "options": {
+      "A": "value of the debt.",
+      "B": "after-tax interest paid.",
+      "C": "tax rate multiplied by the value of the debt."
+    },
+    "answer": "C",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Incorrect because the savings are equal to the tax rate multiplied by the value of the debt, not the value of the debt. Modigliani and Miller show that in the presence of corporate taxes (but not personal taxes), the value of the levered company is greater than that of the all-equity company by an amou"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 35,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "In a limited partnership, business operations are the responsibility of:",
+    "options": {
+      "A": "the general partner only.",
+      "B": "the limited partners only.",
+      "C": "both the general partner and the limited partners."
+    },
+    "answer": "A",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Correct because key features of limited partnerships include: « GP operates the business, having unlimited liability, « LPs have limited liability but lack control over business operations. B. Incorrect because key features of limited partnerships include: = GP operates the business, having unlimited l"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 36,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is considered a capital allocation pitfall? Basing investment decisions on:",
+    "options": {
+      "A": "opportunity costs.",
+      "B": "after-tax cash flows.",
+      "C": "short-run accounting numbers."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because not identifying the economic alternatives (real and financial) that are the opportunity costs is probably the biggest failure by companies in their analyses. Basing investments decisions on opportunity costs is the correct approach and hence not a capital allocation pitfall. B. Incorr"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 37,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is defined as the sensitivity of a firm's operating profit to a change in its revenues?",
+    "options": {
+      "A": "Total leverage",
+      "B": "Financial leverage",
+      "C": "Operating leverage"
+    },
+    "answer": "C",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because an approach is to consider profit sensitivity by looking at the change in net income in relation to change in revenues to capture total leverage of the business. B. Incorrect because financial leverage reflects the variability of profits introduced by interest charges—that is, the sen"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 38,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Proxy voting is best described as permitting:",
+    "options": {
+      "A": "different voting rights for multiple share classes.",
+      "B": "shareholders to cast all of their votes for one board nominee.",
+      "C": "shareholders to vote their shares when absent from meetings."
+    },
+    "answer": "C",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because it describes dual classes of common equity, not proxy voting. Proxy voting is a process that enables shareholders who are unable to attend a meeting to authorize another individual (for example, another shareholder or director) to vote on their behalf. B. Incorrect because it describe"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 39,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Owners have limited liability in a:",
+    "options": {
+      "A": "corporation.",
+      "B": "sole proprietorship.",
+      "C": "general partnership."
+    },
+    "answer": "A",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Correct because owners in a corporation have limited liability. B. Incorrect because in a sole proprietorship the owner has unlimited liability and retains all risk associated with the business, meaning she can be held financially responsible for all debt the business owes. C. Incorrect because a gener"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 41,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Subsequent to making a capital investment, a company reacts to poor financial results from the project by abandoning it. This action alone best exemplifies the exercise of a:",
+    "options": {
+      "A": "sizing option.",
+      "B": "timing option",
+      "C": "flexibility option."
+    },
+    "answer": "A",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Correct because sizing options encompass abandonment or expansion of capacity. If after investing the company can abandon the investment if the financial results are disappointing, it has an abandonment option. At some future date, if the cash flow from abandoning an investment exceeds the present valu"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 43,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about corporations is most accurate?",
+    "options": {
+      "A": "Upside return potential is unlimited for both equity holders and debtholders",
+      "B": "Equity is riskier than debt from the perspective of both investors and issuers",
+      "C": "Losses for both equity holders and debtholders are limited to their initial investment"
+    },
+    "answer": "C",
+    "source_solution_page": 43,
+    "source_solution_number": 43,
+    "solution_preview": "Solution -43- A. Incorrect because upside return potential is capped for debtholders while it is unlimited for equityholders. If the corporation is successful, there is theoretically no limit to how much equity owners could make from their investment. No matter how profitable the company becomes, however, bondholders w"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 44,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to ESG implementation, which of the following is most likely a social factor?",
+    "options": {
+      "A": "Board composition",
+      "B": "Pollution prevention",
+      "C": "Management of human capital"
+    },
+    "answer": "C",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Incorrect because governance factors have long been recognized in investment analysis. Many performance indicators can help evaluate risks arising from governance issues such as ownership structure, board independence and composition. Thus, board composition is a matter of governance and not a social f"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 45,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Double taxation of profits is most likely a concern for owners in:",
+    "options": {
+      "A": "corporations.",
+      "B": "limited partnerships.",
+      "C": "general partnerships."
+    },
+    "answer": "A",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Correct because tax disadvantage for owners in countries with double taxation is a key feature of corporations. In most countries, corporations are taxed directly on their profits. In many countries, shareholders pay an additional tax on distributions (dividends) that are passed on to them. Economists "
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 46,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is an example of a secondary source of liquidity for a company?",
+    "options": {
+      "A": "Short-term funds",
+      "B": "Liquidating assets",
+      "C": "Effective cash management"
+    },
+    "answer": "B",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because primary sources of liquidity represent the most readily accessible resources available to the company. These can be cash held or near-cash securities and include the following: Short-term funds, which can include items such as trade credit, bank lines of credit, and short-term investm"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 47,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following committees of a board of directors oversees the development of the company's conflict of interest policy?",
+    "options": {
+      "A": "Risk committee",
+      "B": "Governance committee",
+      "C": "Remuneration committee"
+    },
+    "answer": "B",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Incorrect because it is the governance committee, not the risk committee, that has the responsibility to oversee the development of governance policies, including a conflict of interest policy. In summary, key oversight functions of the risk committee include + determining company risk profile, * ensur"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 48,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company with a required rate of return of 12% is considering a capital project with the following cash flows (in millions): Initial Outlay Year 1 Year 2 Cash flow -£150 £8 £175 The expected IRR for this project is most likely.",
+    "options": {
+      "A": "less than 12%.",
+      "B": "equal to 12%.",
+      "C": "greater than 12%."
+    },
+    "answer": "A",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Correct because the IRR is the discount rate that makes the present value of the future after-tax cash flows equal that investment outlay or 3\", CF; = (1 + IRR)! = Outlay, where IRR is the internal rate of return. Solved using the following calculator inputs: CF, = -150, CF; = 8, CF, = 175, Calculate I"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 49,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, if interest on debt is tax deductible, an increase in the company's marginal tax rate will:",
+    "options": {
+      "A": "decrease the company's WACC.",
+      "B": "not affect the company's WACC.",
+      "C": "increase the company's WACC."
+    },
+    "answer": "A",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Correct because the marginal cost of debt financing is the cost of debt after considering the allowable deduction for interest on debt. If interest can be deducted in full, the tax deductibility of debt reduces the effective marginal cost of debt to reflect the income shielded from taxation (often refe"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 60,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to those of public companies, share issuances of private companies most likely.",
+    "options": {
+      "A": "raise larger amounts of capital.",
+      "B": "include a larger number of investors.",
+      "C": "include investors with longer holding periods."
+    },
+    "answer": "C",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Incorrect because private companies usually raise less cash compared to public companies. In contrast, private companies finance much smaller amounts in the primary market (private debt or equity) with far fewer investors who have much longer holding periods. B. Incorrect because the number of investor"
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 62,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "A company is deciding whether to invest in one of two mutually exclusive projects with positive NPVs. If Project 1 has a higher NPV but a lower IRR than Project 2, the company should:",
+    "options": {
+      "A": "prefer Project 1.",
+      "B": "prefer Project 2.",
+      "C": "be indifferent between Project 1 and Project 2."
+    },
+    "answer": "A",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Correct because when the choice is between two mutually exclusive projects and the NPV and IRR rank the two projects differently, the NPV criterion is strongly preferred. ._. As a practical matter, once a corporation has the data to calculate the NPV, it is fairly trivial to then calculate the IRR and "
+  },
+  {
+    "source_subject": "公司发行人",
+    "source_number": 63,
+    "subject": "Corporate Issuers",
+    "concept": "Corporate Issuers Imported Bank",
+    "difficulty": "Medium",
+    "content": "Compared to private corporations, which of the following is a typical characteristic of public corporations?",
+    "options": {
+      "A": "A government is a shareholder",
+      "B": "Shares are listed on a stock exchange",
+      "C": "Transfer of ownership between investors is more difficult"
+    },
+    "answer": "B",
+    "source_solution_page": 65,
+    "source_solution_number": 63,
+    "solution_preview": "Solution -63- A. Incorrect because expansion projects are those that increase business size, usually by investing in the development of new products or services and/or acquiring other companies. The investment in new technology to meet improved safety standards is not an expansion project. B. Correct because regulatory"
+  }
+]

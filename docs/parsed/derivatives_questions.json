@@ -1,0 +1,597 @@
+[
+  {
+    "source_subject": "衍生品",
+    "source_number": 1,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "All, else held equal, the value of a European call option is best characterized as having a:",
+    "options": {
+      "A": "negative relationship with the price of the underlying.",
+      "B": "negative relationship with the volatility of the underlying.",
+      "C": "positive relationship with the time to expiration."
+    },
+    "answer": "C",
+    "source_solution_page": 1,
+    "source_solution_number": 1,
+    "solution_preview": "Solution -1- A. Incorrect. The value of a European call option is directly related to the price of the underlying. B. Incorrect. The value of a European call option is directly related to the volatility of the underlying. C. Correct. The value of a European call option is directly related to the time to expiration. Tha"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 3,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "The value of a European put is directly related to the:",
+    "options": {
+      "A": "risk-free rate.",
+      "B": "exercise price.",
+      "C": "value of the underlying."
+    },
+    "answer": "B",
+    "source_solution_page": 3,
+    "source_solution_number": 3,
+    "solution_preview": "Solution -3- A. Incorrect because \"[t]he value of a European put is inversely related to the risk-free interest rate.\" B. Correct because \"[t]he value of a European put option is directly related to the exercise price.\" C. Incorrect because \"[t]he value of a European put option is inversely related to the value of the "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 4,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor gathers the following information about a call option: Option premium $5 Exercise price $25 Price of the underlying at initiation $15 At expiration, if the price of the underlying is $30, the value of the call option to the call seller is:",
+    "options": {
+      "A": "-$5.",
+      "B": "$0.",
+      "C": "$10."
+    },
+    "answer": "A",
+    "source_solution_page": 4,
+    "source_solution_number": 4,
+    "solution_preview": "Solution -4- A. Correct because —c; = —Max(0,S— X) (payoff to the call seller), where —c is the call value at expiration for the call seller, St is the price of the underlying at expiration, and X is the strike price. Therefore, the Correct calculation yields: —$5 = —-Max(0,$30 — $25). B. Incorrect because the call val"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 6,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Two-year and three-year government benchmark zero-coupon bonds are priced at 96 and 93 (per 100 face value), respectively. The implied one-year forward rate in two years' time is closest to:",
+    "options": {
+      "A": "3.00%.",
+      "B": "3.23%.",
+      "C": "3.36%."
+    },
+    "answer": "B",
+    "source_solution_page": 6,
+    "source_solution_number": 6,
+    "solution_preview": "Solution -6- A. Incorrect because it calculates the equivalent zero rate as: Z,=(100—-DF;)/ 2; or = (100 — 96) / 2 = 2.0000% Z3=(100—-DF3)/ 3; or=(100-93)/ 3 = 2.3333% Accordingly, (1.020000) x (1 + IFR; 4)\" = (1.023333)% (1 +1FR,4) = (1.023333) / (1.020000) (1 +1FR;4) = (1.071646 / 1.04040) 1 +IFR; = 1.030033 IFR, 1 ="
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 8,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor takes a long position in a risk-free bond and in a forward contract on a non-dividend-paying stock. The forward contract is priced at £50. The annual risk-free rate is 10%. A nine-month put option on the stock with an exercise price of £47 trades at £4. The price of a nine-month call option on the stock with an exercise price of £47 is closest to:",
+    "options": {
+      "A": "£6.79.",
+      "B": "£7.22.",
+      "C": "£7.30."
+    },
+    "answer": "A",
+    "source_solution_page": 8,
+    "source_solution_number": 8,
+    "solution_preview": "Solution -8- A. Correct because a long put and a short call are equivalent to a long risk-free bond and short forward position: py —Cp =[X=Fg(M)](1+r)-T as calculated below: Po — Co = [X—Fo(T)I(1+1)\" (4) Rearranging for c,: Co = Po — X—Fo(MI(1+1) 7 po = put = £4 X = exercise price = £47 Fo(T) = forward = £50 r = risk-f"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 9,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most accurate?",
+    "options": {
+      "A": "A forward contract is traded on an organized exchange.",
+      "B": "Forward contracts are more transparent than futures contracts.",
+      "C": "The buyer of a forward contract agrees to buy the underlying asset at a fixed price on a future date."
+    },
+    "answer": "C",
+    "source_solution_page": 9,
+    "source_solution_number": 9,
+    "solution_preview": "Solution -9- A. Incorrect because this is a characteristic of a futures contract and not a forward contract. A futures contract is a standardized derivative contract created and traded on a futures exchange in which two parties agree that one party, the buyer, will purchase an underlying asset from the other party, the"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 11,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is equal to the greater of zero or the present value of the exercise price minus the spot price?",
+    "options": {
+      "A": "The lower bound of a put option",
+      "B": "The lower bound of a call option",
+      "C": "The upper bound of a put option"
+    },
+    "answer": "A",
+    "source_solution_page": 11,
+    "source_solution_number": 11,
+    "solution_preview": "Solution -11- A. Correct because a put option buyer will exercise only if the spot price, St, is below X at maturity. The exercise price, X, therefore represents the upper bound on the put value. The lower bound is the present value of the exercise price minus the spot price or zero, whichever is greater. B. Incorrect "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 13,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following derivatives most likely requires a payment to be made at the initiation of the contract? A(n):",
+    "options": {
+      "A": "swap",
+      "B": "option",
+      "C": "Forward"
+    },
+    "answer": "B",
+    "source_solution_page": 13,
+    "source_solution_number": 13,
+    "solution_preview": "Solution -13- A. Incorrect because as with futures and forwards, no money changes hands at the start; thus, the value of a swap when initiated must be zero. B. Correct because an option is a derivative contract in which one party, the buyer, pays a sum of money to the other party, the seller or writer, and receives the"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 14,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Basis risk is best described as a(n):",
+    "options": {
+      "A": "investor's inability to meet a margin call due to a lack of funds.",
+      "B": "potential divergence between the expected value of a derivative and its underlying.",
+      "C": "divergence in the cash flow timing of a derivative versus that of an underlying transaction."
+    },
+    "answer": "B",
+    "source_solution_page": 14,
+    "source_solution_number": 14,
+    "solution_preview": "Solution -14- A. Incorrect because a related risk that can arise for both hedgers and risk takers is liquidity risk, or a divergence in the cash flow timing of a derivative versus that of an underlying transaction. The daily settlement of gains and losses in the futures market can give rise to liquidity risk. If an inv"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 15,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following derivative contracts is best described as a contingent claim?",
+    "options": {
+      "A": "A swap contract",
+      "B": "A forward contract",
+      "C": "An option contract"
+    },
+    "answer": "C",
+    "source_solution_page": 15,
+    "source_solution_number": 15,
+    "solution_preview": "Solution -15- A. Incorrect because derivative contracts can be classified as either firm commitments or contingent claims. Firm commitments include forward contracts, futures contracts, and swaps involving a periodic exchange of cash flows and an option is the primary contingent claim. B. Incorrect because derivative c"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 16,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "An investor buys a call option for $4 that has an exercise price of $27. At expiration, if the stock price is $22, the call option payoff is:",
+    "options": {
+      "A": "negative.",
+      "B": "zero.",
+      "C": "positive."
+    },
+    "answer": "B",
+    "source_solution_page": 16,
+    "source_solution_number": 16,
+    "solution_preview": "Solution -16- A. Incorrect because it is the call buyer's profit, not the payoff. That is, 1 = Max(0,Sy — X) — cg, where cis the premium, S;is the stock price at expiration, and X is the strike (or exercise) price. In this case, 1 = Max(0,$22 — $27) — $4 = —$4, and thus negative. B. Correct because c; = Max(0,S; — X), "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 17,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following derivatives have a non-linear payoff?",
+    "options": {
+      "A": "Contingent claims only",
+      "B": "Forward commitments only",
+      "C": "Both contingent claims and forward commitments"
+    },
+    "answer": "A",
+    "source_solution_page": 17,
+    "source_solution_number": 17,
+    "solution_preview": "Solution -17- A. Correct because asymmetric payoff profile is a common feature of contingent claims, which are sometimes referred to as non-linear derivatives. B. Incorrect because since the derivative price is a linear function of the underlying, firm [forward] commitments are also referred to as linear derivatives. C"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 18,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "The potential divergence between the expected value of a derivative instrument versus an underlying or hedged transaction best describes:",
+    "options": {
+      "A": "basis risk.",
+      "B": "liquidity risk.",
+      "C": "systemic risk."
+    },
+    "answer": "A",
+    "source_solution_page": 18,
+    "source_solution_number": 18,
+    "solution_preview": "Solution -18- A. Correct because basis risk is the potential divergence between the expected value of a derivative instrument versus an underlying or hedged transaction. B. Incorrect because liquidity risk is the potential divergence between the cash flow timing of a derivative instrument versus an underlying or hedged"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 19,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "With respect to hedge accounting designation types, a:",
+    "options": {
+      "A": "foreign exchange forward to hedge forecasted sales is an example of a fair value hedge.",
+      "B": "commodity futures contract used to hedge inventory is an example of a cash flow hedge.",
+      "C": "currency forward to offset the foreign exchange risk of equity of a foreign operation is an example of a net investment hedge."
+    },
+    "answer": "C",
+    "source_solution_page": 19,
+    "source_solution_number": 19,
+    "solution_preview": "Solution -19- A. Incorrect because FX forward to hedge forecasted sales absorbs variable cash flow of floating-rate asset or liability (forecasted transaction) and is an example of a cash flow hedge. B. Incorrect because commodity futures used to hedge inventory offsets fluctuation in fair value of an asset or liabilit"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 20,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements about derivatives is most accurate?",
+    "options": {
+      "A": "Derivatives reduce the efficiency of price discovery for the underlying",
+      "B": "Transaction cost of derivatives are greater than the transaction cost of the underlying",
+      "C": "Excessive risk taking and use of leverage in derivative markets may contribute to market stress"
+    },
+    "answer": "C",
+    "source_solution_page": 20,
+    "source_solution_number": 20,
+    "solution_preview": "Solution -20- A. Incorrect because derivative instrument prices serve a price discovery function beyond the underlying cash or spot market. For example, futures prices are often seen as revealing information about the direction of cash markets in the future, although they cannot be strictly considered an unbiased forec"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 30,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "The value of a forward contract at initiation is most likely equal to:",
+    "options": {
+      "A": "zero.",
+      "B": "the spot price minus the forward price.",
+      "C": "the forward price minus the spot price."
+    },
+    "answer": "A",
+    "source_solution_page": 30,
+    "source_solution_number": 30,
+    "solution_preview": "Solution -30- A. Correct because neither the long nor the short pays anything to the other at the initiation date of a forward contract, the value of a forward contract when initiated is zero. B. Incorrect because the value of a forward contract at expiration is the spot price of the underlying minus the forward price "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 31,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following derivatives realize a gain as the market reference rate rises above the initial fixed rate?",
+    "options": {
+      "A": "Long forward rate agreements only",
+      "B": "Short interest rate futures contracts only",
+      "C": "Both long forward rate agreements and short interest rate futures contracts"
+    },
+    "answer": "C",
+    "source_solution_page": 31,
+    "source_solution_number": 31,
+    "solution_preview": "Solution -31- A. Incorrect because short interest rate futures contracts also gain from a rising market reference rate. B. Incorrect because long forward rate agreements also gain from a rising market reference rate. C. Correct because realizing a gain on the FRA contract as rates rise. Note that this would be equivale"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 33,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following statements is most accurate? A standard interest rate swap has:",
+    "options": {
+      "A": "a symmetric payoff profile.",
+      "B": "the principal cash flow exchanged upfront.",
+      "C": "periodic settlements that occur at the beginning of each period."
+    },
+    "answer": "A",
+    "source_solution_page": 33,
+    "source_solution_number": 33,
+    "solution_preview": "Solution -33- A. Correct because other similarities between interest rate forwards and swaps include the symmetric payoff profile and the fact that no cash flow is exchanged upfront. The symmetric payoff profile of a swap means that the swap has zero value to both parties at contract inception. B. Incorrect because oth"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 34,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "The upper bound of a call price is the:",
+    "options": {
+      "A": "exercise price.",
+      "B": "price of the underlying.",
+      "C": "underlying's price minus the present value of the exercise price."
+    },
+    "answer": "B",
+    "source_solution_page": 34,
+    "source_solution_number": 34,
+    "solution_preview": "Solution -34- A. Incorrect because this distractor is the upper bound of a put value and not a call price. The exercise price, X, therefore represents the upper bound on the put value. B. Correct because the call buyer will not pay more for the right to purchase an underlying than the price of that underlying, which is"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 35,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "The following portfolios contain a company's stock and a derivative on the stock: Portfolio Securities Stock and a short futures position Stock and a short call option position Stock and a short warrant position The portfolio containing a derivative acting as a firm commitment to hedge the stock is most likely:",
+    "options": {
+      "A": "Portfolio 1.",
+      "B": "Portfolio 2.",
+      "C": "Portfolio 3."
+    },
+    "answer": "A",
+    "source_solution_page": 35,
+    "source_solution_number": 35,
+    "solution_preview": "Solution -35- A. Correct because the buyer of a derivative enters a contract whose value changes in a way similar to a long position in the underlying. Thus a short futures position hedges the exposure to the underlying: Use of a derivative to offset or neutralize existing or anticipated exposure to an underlying is re"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 36,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "A futures contract's:",
+    "options": {
+      "A": "mark-to-market is not settled until maturity.",
+      "B": "price remains fixed until the contract matures.",
+      "C": "variation margin reduces counterparty credit risk."
+    },
+    "answer": "C",
+    "source_solution_page": 36,
+    "source_solution_number": 36,
+    "solution_preview": "Solution -36- A. Incorrect because forward (not future) contract MTM is not settled until maturity. B. Incorrect because the forward price, Fy(T), is constant until the contract matures, whereas the futures price, f(T), fluctuates daily based upon market changes. C. Correct because the daily settlement mechanism resets"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 37,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "A stock with a dividend yield of 3% is trading in the spot market at $50. If the annual risk-free rate is 5%, the 6-month forward price of the stock is closest to:",
+    "options": {
+      "A": "$49.50.",
+      "B": "$50.50.",
+      "C": "$51.27."
+    },
+    "answer": "B",
+    "source_solution_page": 37,
+    "source_solution_number": 37,
+    "solution_preview": "Solution -37- A. Incorrect because the risk-free rate and the dividend yield were reversed. # F(T) = $50e(0.03-005)05 = $49 50249 = $49.50. B. Correct because the forward price is: F(T) = Spe’ -0T where ris the risk-free rate, i is the dividend yield, and T is the time period. Fo(T) = $50e(0.05-0.03)0.5 =$50.50251 = $5"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 38,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "If the net cost of carry is zero, the forward price of a commodity is most likely:",
+    "options": {
+      "A": "less than the commodity's spot price compounded at the risk-free rate over the life of the contract.",
+      "B": "equal to the commodity's spot price compounded at the risk-free rate over the life of the contract.",
+      "C": "greater than the commodity's spot price compounded at the risk-free rate over the life of the contract."
+    },
+    "answer": "B",
+    "source_solution_page": 38,
+    "source_solution_number": 38,
+    "solution_preview": "Solution -38- A. Incorrect because when benefits exceed the costs, then the forward transaction would return less than the spot transaction. The formula adjusts the forward price downward by the expression — (y — 8)(1 +r) to reflect this net loss over the spot transaction. In other words, acquiring the asset in the for"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 39,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Long futures contracts are more attractive than long forward positions for the same underlying and maturity when futures prices and interest rates are:",
+    "options": {
+      "A": "negatively correlated.",
+      "B": "uncorrelated.",
+      "C": "positively correlated."
+    },
+    "answer": "C",
+    "source_solution_page": 39,
+    "source_solution_number": 39,
+    "solution_preview": "Solution -39- A. Incorrect because the different patterns of cash flows for forwards and futures can lead to a difference in the pricing of forwards versus futures and if futures prices are positively correlated with interest rates, long futures contracts are more attractive than long forward positions for the same und"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 41,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "From the fixed-rate receiver's perspective, if the market reference rate increases, the value of a swap contract:",
+    "options": {
+      "A": "decreases.",
+      "B": "stays the same.",
+      "C": "Increases."
+    },
+    "answer": "A",
+    "source_solution_page": 41,
+    "source_solution_number": 41,
+    "solution_preview": "Solution -41- A. Correct because the fixed-rate receiver pays the market reference rate and receives the par swap par rate. If the market reference rate increases, they are paying more and the value of the contract decreases to them. Another interpretation of an interest rate swap is that the fixed-rate payer (floating"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 42,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information: l The current spot price of crude oil is $120 per barrel. l The risk-free rate is 3% with annual compounding. l A futures contract has 182 days until settlement. l The storage cost is $5 per barrel, payable at the end of the futures contract. Based on 365 days per year, the futures price per barrel of crude oil is closest to:",
+    "options": {
+      "A": "$126.78.",
+      "B": "$126.86.",
+      "C": "$126.93."
+    },
+    "answer": "A",
+    "source_solution_page": 42,
+    "source_solution_number": 42,
+    "solution_preview": "Solution -42- A. Correct because the futures price for a commodity with known storage cost amounts may be determined [as J HoT) = [Sp + PVo(C)] x (1 +1)\". PV(C) = $5x(1 + 3%)-182/365_ fo(T) = [$120 + $5x(1 + 3%) 182/365]x (1 + 3%)182/365 = $126.781768 ~ $126.78. B. Incorrect because it doesn't discount the storage cost"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 44,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following is most accurate regarding a call option replication strategy?",
+    "options": {
+      "A": "The strategy requires adjustment over the life of the option contract based on the likelihood of exercise",
+      "B": "If the call option is exercised, the strategy requires purchasing the underlying from the proceeds of the loan",
+      "C": "At inception, the strategy requires buying long a forward contract on the underlying and borrowing at the risk free rate"
+    },
+    "answer": "A",
+    "source_solution_page": 44,
+    "source_solution_number": 44,
+    "solution_preview": "Solution -44- A. Correct because the non-linear payoff profile of an option requires that the replicating transaction be adjusted as this likelihood changes, while the replicating trades for a forward commitment remain constant. Also, as in the case of the call option, the asymmetric payoff profile requires adjustment "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 45,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst collects the following information: Current stock price €26 Gross return from an up move 1.10 Gross return from a down move 0.75 Call and put exercise price €22 Based on a one-period binomial pricing model, which of the following has the largest payoff?",
+    "options": {
+      "A": "Put option following an up move",
+      "B": "Put option following a down move",
+      "C": "Call option following a down move"
+    },
+    "answer": "B",
+    "source_solution_page": 45,
+    "source_solution_number": 45,
+    "solution_preview": "Solution -45- A. Incorrect because the payoff of a put option following an up move is p;* = Max (0, X — S;\") where X is the exercise price and S;'is the price after an up move. In this case, S;¥ = €26(1.10) = €28.60. So, p,* = Max(0, €22 -€28.60) = €0, which is less than the payoff of a put option following a down move"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 46,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "A $10 million interest rate swap with annual payments has a fixed swap rate of 1.95%. The implied forward rates are: Year Implied Forward Rate (%) 0.50 1.15 1.35 The periodic settlement value in Year 3 for the fixed-rate payer is expected to be closest to:",
+    "options": {
+      "A": "-$95,000.",
+      "B": "-$60,000.",
+      "C": "$60,000."
+    },
+    "answer": "B",
+    "source_solution_page": 46,
+    "source_solution_number": 46,
+    "solution_preview": "Solution -46- A. Incorrect because an average of the first 3 yearly settlement values is used: = (MRR - s,) x Notional amount x Period # ([0.0050 + 0.0115 + 0.0135)/3 — 0.0195) x $10,000,000 x 1 = (0.0100 — 0.0195) x $10,000,000 x 1 =-$95,000. B. Correct because the periodic settlement value = (MRR — s,) x Notional amo"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 47,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following best describes put-call-forward parity?",
+    "options": {
+      "A": "The present value of the exercise price plus the call price equals the put price plus the underlying price.",
+      "B": "The underlying price plus the call price equals the present value of the exercise price plus the put price.",
+      "C": "The call price minus the put price equals the present value of the exercise price minus the underlying price."
+    },
+    "answer": "A",
+    "source_solution_page": 47,
+    "source_solution_number": 47,
+    "solution_preview": "Solution -47- A. Correct because the put price plus the underlying price equals the call price plus the present value of the exercise price. Rearranged, this is as follows: The present value of the exercise price plus the call price equals the put price plus the underlying price. B. Incorrect because, as described in t"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 48,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Consider a put option selling for $2 in which the exercise price is $45. What is the profit for a put buyer if the price of the underlying at expiration is $41?",
+    "options": {
+      "A": "-$2",
+      "B": "$2",
+      "C": "$4"
+    },
+    "answer": "B",
+    "source_solution_page": 48,
+    "source_solution_number": 48,
+    "solution_preview": "Solution -48- A. Incorrect because this is the put seller's profit. The put’s value at expiration = —p; = —Max(0,X — S7), where pris the value of the put at expiration, X is the exercise price, and Sy is the price of the underlying at expiration. In this case, —Max(0,45 — 41) =—%$4. The put seller's profit = 1 = —p; + "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 49,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Based on put-call parity, which of the following is equivalent to a long position in the underlying asset?",
+    "options": {
+      "A": "Long call, long put, and short bond",
+      "B": "Long put, short call, and long bond",
+      "C": "Long call, short put, and long bond"
+    },
+    "answer": "C",
+    "source_solution_page": 49,
+    "source_solution_number": 49,
+    "solution_preview": "Solution -49- A. Incorrect because as described in the rationale for the correct answer, the payoff on a long asset can be mimicked using a long call, short put, and a long bond. B. Incorrect because as described in the rationale for the correct answer, the payoff on a long asset can be mimicked using a long call, shor"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 50,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "An analyst gathers the following information about an underlying: Current price of underlying asset $16.0 End of period upward price $22.0 End of period downward price $12.0 Risk-free rate 4.0% Using a one-period binomial model, the risk-neutral probability of a price increase is closest to:",
+    "options": {
+      "A": "0.38.",
+      "B": "0.46.",
+      "C": "0.54."
+    },
+    "answer": "B",
+    "source_solution_page": 50,
+    "source_solution_number": 50,
+    "solution_preview": "Solution -50- A. Incorrect because this is the expected return of an upward price move, i.e. S;“/S;—1=%$22/$16-1=1375-1 =0.375 = 0.38. Instead, the risk neutral probability is equal to 0.46, as described in the response rationale for the correct answer. B. Correct because the risk-neutral probability (17) is the comput"
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 60,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "All else being equal, the cost of carry on a dividend-paying stock is:",
+    "options": {
+      "A": "lower than the cost of carry on a stock with no dividends.",
+      "B": "the same as the cost of carry on a stock with no dividends.",
+      "C": "higher than the cost of carry on a stock with no dividends."
+    },
+    "answer": "A",
+    "source_solution_page": 60,
+    "source_solution_number": 60,
+    "solution_preview": "Solution -60- A. Correct because the benefit of the dividend reduces the costs associated with carrying the stock. The cost of carry is the net of the costs and benefits related to owning an underlying asset for a specific period. The cost of carry is the opportunity cost plus other costs of ownership less benefits of "
+  },
+  {
+    "source_subject": "衍生品",
+    "source_number": 62,
+    "subject": "Derivatives",
+    "concept": "Derivatives Imported Bank",
+    "difficulty": "Medium",
+    "content": "Which of the following interest rate derivatives most likely has the largest convexity bias?",
+    "options": {
+      "A": "Forward rate agreement on a 1-month market reference rate",
+      "B": "Forward rate agreement on a 3-month market reference rate",
+      "C": "Interest rate futures contract on a 3-month market reference rate"
+    },
+    "answer": "B",
+    "source_solution_page": 62,
+    "source_solution_number": 62,
+    "solution_preview": "Solution -62- A. Incorrect because the discounting feature of the FRA, which is not present in the futures contract, leads to a convexity bias that is greater for longer discounting periods. Since the length of the discounting period depends on the maturity of the underlying market reference rate, 1-month market refere"
+  }
+]
